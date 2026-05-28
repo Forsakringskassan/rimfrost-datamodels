@@ -25,7 +25,7 @@ Dataleveranser lagras i två delar.
 Payload lagras i **S3** som:
 > UTF-8-kodade bytes som representerar ett JSON-LD dokument.
 
-Payload innehåller själva domändatan och identifierar vilken 
+Payload innehåller själva domändatan och identifierar vilken
 schemafamilj som används via `typeId`.
 
 ## Payload-format (JSON-LD)
@@ -35,34 +35,37 @@ Payload följer JSON-LD `@graph`-format:
 ```json
 {
   "@context": {
-    "@vocab":  "http://data.fk.se/vocab/",
-    "meta":    "http://data.fk.se/meta/",
-    "common":  "http://data.fk.se/common/",
-    "fk":      "http://data.fk.se/fk/"
+    "@vocab": "http://data.fk.se/vocab/",
+    "meta": "http://data.fk.se/meta/",
+    "common": "http://data.fk.se/common/",
+    "fk": "http://data.fk.se/fk/"
   },
-  "@graph": [{
-    "@id":           "meta:<uuid>",
-    "@type":         "fk:Yrkande",
-    "meta:typeId":   "urn:mimer:typ:Yrkande:1.0",
-    "meta:version": 1,
-    "common:from": "2025-04-22T14:26:00+02:00",
-    "common:tom":  "2025-04-23T14:26:00+02:00"
-  }],
-  "rawData": { }
+  "@graph": [
+    {
+      "@id": "meta:<uuid>",
+      "@type": "fk:Yrkande",
+      "meta:typeId": "urn:mimer:typ:Yrkande:1.0",
+      "meta:version": 1,
+      "common:from": "2025-04-22T14:26:00+02:00",
+      "common:tom": "2025-04-23T14:26:00+02:00"
+    }
+  ],
+  "rawData": {}
 }
 ```
 
 ### Prefix
 
-| Prefix  | Ansvar                                        | Exempel                 |
-|---------|-----------------------------------------------|-------------------------|
-| meta:   | Teknisk metadata om noden                     | meta:version            |
-| common: | Generiska återanvändbara datatyper            | common:from, common:tom |
-| fk:      | Verksamhetsdata — domänspecifika fält och typer | fk:yrkan                |
+| Prefix  | Ansvar                                          | Exempel                 |
+|---------|-------------------------------------------------|-------------------------|
+| meta:   | Teknisk metadata om noden                       | meta:version            |
+| common: | Generiska återanvändbara datatyper              | common:from, common:tom |
+| fk:     | Verksamhetsdata — domänspecifika fält och typer | fk:yrkan                |
 
 ### Graf-noder
 
 Objekt med `id`-fält och som är registrerade i `TypeRegistry` taggas med:
+
 - `@id` → `meta:<uuid>`
 - `@type` → `fk:KlassNamn`
 - `meta:typeId` → `urn:mimer:typ:KlassNamn:schemafamilj`
@@ -74,9 +77,9 @@ Värde-objekt utan `id`-fält, prefix-mappas men får inga JSON-LD-nyckelord.
 `rawData` innehåller producentens originaldata orörd — inga prefix, inga JSON-LD-nyckelord.
 
 ### Placeholders
+
 Idag används placeholder-URL:er i `@context` exemplevis som: `http://data.fk.se/fk/`, de är inte
 kopplade till en riktig server och tjänar bara som platshållare under utveckling just nu.
-
 
 ## Metadata
 
@@ -92,6 +95,7 @@ Metadata innehåller exempelvis:
   "createdAt": "2025-04-22T14:26:00+02:00"
 }
 ```
+
 Fullständig metadatastruktur definieras av `Datalverans`-DTO:n.
 
 ---
@@ -104,7 +108,6 @@ Repositoryt innehåller tre typer av moduler:
 - **Versionerade modellfamiljer**
 - **Versionerade codecs**
 
-
 ## Legacy-modeller
 
 Denna modul innehåller äldre datamodeller från tidigare implementation.
@@ -112,13 +115,11 @@ Denna modul innehåller äldre datamodeller från tidigare implementation.
 Dessa modeller saknar formell schemafamilj-versionering och betraktas
 som legacy.
 
-
 ## Modellfamiljer
 
 Varje modul representerar en **schemafamilj**.
 
 Modeller inom samma schemafamilj delar samma semantiska kontrakt.
-
 
 ## Codec
 
@@ -139,16 +140,19 @@ rådatalagret.
 ## Ändringar i codec vid modellförändringar
 
 ### Ny klass läggs till
+
 - Registrera i `CodecRegistries.createTypeRegistry()`
 - Om polymorfisk subklass: registrera i `CodecRegistries.createVariantRegistry()`
 - Om polymorfisk basklass: lägg till i `VariantInjectingSerializerModifier`
 
 ### Befintlig klass tas bort
+
 - Ta bort från `CodecRegistries.createTypeRegistry()`
 - Om polymorfisk subklass: ta bort från `CodecRegistries.createVariantRegistry()`
 - Om polymorfisk basklass: ta bort från `VariantInjectingSerializerModifier`
 
 ### Fält läggs till/tas bort
+
 - `FieldToClassMapBuilder` hanterar detta automatiskt via reflection
 - Om fältet är ett objekt/array, verifiera att klassen är registrerad i TypeRegistry
 
@@ -161,7 +165,6 @@ Datamodeller organiseras i **schemafamiljer** i.e. **models-v1**, **models-v2** 
 En schemafamilj representerar en **version av datamodellerna**.
 
 Payload identifierar schemafamiljen via `typeId`
-
 
 ## Identifiering av typer `(@type)` och `(typeId)`
 
@@ -181,6 +184,7 @@ Det långsiktiga målet är att `@type` expanderas till ett realiserat IRI-forma
 `https://data.fk.se/typ/Yrkande`.
 
 Detta gör det möjligt att:
+
 - ge typer en stabil semantisk identifierare
 - publicera dokumentation eller metadata för typer
 - använda identifierarna i semantiska sammanhang
@@ -191,10 +195,10 @@ Format: `urn:fk:typ:<TypNamn>:<SchemaFamilj>`
 (t.ex. `urn:fk:typ:Yrkande:1.0`)
 
 `meta:typeId` är ett internt fält som codec använder för att:
+
 - avgöra vilken schemafamilj payloaden tillhör (1.0, 2.0 etc.)
 - välja rätt modellversion vid deserialisering
 - möjliggöra replay av historisk data oavsett aktuell modellversion
-
 
 ### Varför två fält?
 
@@ -225,7 +229,6 @@ fält som inte ingår i basmodellen.
 
 Systemet använder tre typer av versioner.
 
-
 ## 1) Artifact-version (SemVer)
 
 Versionen på biblioteken.
@@ -234,7 +237,6 @@ Artifact-versionen används för dependecy management.
 
 I nuläget publiceras `models-v1` och `codec-v1` med samma artifact-version
 för att det ska vara tydligt vilka som hör ihop.
-
 
 ## 2) Modellversion (schemafamilj)
 
@@ -245,7 +247,6 @@ kontrakt. Detta betyder att om vi har ex: `models-v1: 1.0.0` och `models-v1: 1.6
 så implementerar båda schemafamilj **1.0**.
 
 Breaking changes i modellen kräver ny schemafamilj.
-
 
 ## 3) Transportversion
 
@@ -283,7 +284,6 @@ Det innebär att:
 - wrappern kan utvecklas självständigt
 - payloadens modell styrs alltid av `@type` och `typeId`
 
-
 ## Bakåtkompatibla ändringar
 
 Inom samma transport-major tillåts endast bakåtkompatibla förändringar.
@@ -291,6 +291,7 @@ Inom samma transport-major tillåts endast bakåtkompatibla förändringar.
 ex: `1.0` -> `1.1`
 
 Det kan till exempel vara:
+
 - nya optional fält
 - nya metadatafält
 - signering som optional funktion
@@ -315,6 +316,7 @@ Breaking changes i wrappern kräver en ny transport-major.
 ex: `1.x` -> `2.0`
 
 Det kan tillexempel vara:
+
 - signering görs obligatorisk
 - fält tas bort
 - fält ändrar betydelse
@@ -339,13 +341,16 @@ Breaking changes är tillåtna eftersom ingen produktionsdata lagras permanent.
 # Produktionsstart
 
 När systemet börjar lagra verklig data:
+
 - `models-v1` -> `1.0.0`,
 - `codec-v1` -> `1.0.0`
 
 Schemafamilj:
+
 - `typeId.../1.0`
 
 TransportVersion:
+
 - 1.0
 
 Från denna punkt måste historiska payloads kunna läsas och replayas.
@@ -357,10 +362,12 @@ Från denna punkt måste historiska payloads kunna läsas och replayas.
 Breaking changes i modeller kräver en ny schemafamilj.
 
 ex:
+
 - `models-v2`
 - `codec-v2`
 
 Payload använder då:
+
 - `typeId.../2.0`
 
 Flera schemafamiljer kan då existera parallelt.
@@ -375,6 +382,7 @@ Om vi bara hade en modul `models` skulle en server inte kunna stödja
 flera schemafamiljer samtidigt.
 
 Genom separata moduler kan systemet:
+
 - ha `models-v1` och `models-v2` på classpath samtidigt.
 - välja rätt modellfamilj baserat på payload `typeId`
 - köra migrering och replay i samma process
@@ -387,6 +395,7 @@ Genom separata moduler kan systemet:
 Payload lagras i rådatalagret i sin urpsrungliga form.
 
 Vid replay:
+
 1. bytes läses från S3
 2. payload deserialiseras
 3. `typeId` identifierar schemafamilj
@@ -397,9 +406,27 @@ Detta gör att historiska payloads alltid kan återprocessas
 
 ---
 
+# Fixtures och testdata
+
+I bland datamodellerna hittar vi paketet "fixtures". Detta paket innehåller precis det, Fixtures för flera klasser som
+är tänkta att snabbt och enkelt skapa fram testobjekt. Istället för att behöva manuellt skapa ett helt Yrkande-objekt med
+alla tillhörande länkade klasser så går det helt enkelt att kalla på YrkandeFixture och få en sådan skapad.
+
+```java
+import se.fk.mimer.datamodel.fixtures.YrkandeFixture;
+
+Yrkande yrkande = YrkandeFixture.createYrkande();
+
+```
+
+Fixtures är inte kompletta än men det finns trots det många klasser att enkelt skapa testobjekt för.
+
+---
+
 # Sammanfattning
 
 Arkitekturen bygger på följande principer
+
 - payload lagras som JSON-LD i rådatalagret
 - schemafamiljer identifieras via `typeId`
 - transportversion styr wrapperkontrakt

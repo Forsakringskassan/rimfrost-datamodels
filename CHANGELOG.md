@@ -1,3 +1,21 @@
+## 0.3.0
+
+Datum: 27-05-2026
+
+Nytt
+- BidragssparrValidationTest utökas med tester för BidragssparrAndringsinformation relationen.
+- BidragssparrValidationTest utökas med tester för att säkerställa serialisering och deserialisering.
+- ErsattningValidationTest utökas med tester för att säkerställa serialisering och deserialisering.
+
+Ändringar
+ - Flyttade "Fixtures" från tester till ett eget paket. Det går nu lätt att med hjälp av dessa skapa dummyklasser som är precis tillräckligt ifyllda för att användas i kod och testning.
+ - Användandet av Fixtures i codec-v1-modulen går nu via dessa Fixtures, inte sina egna.
+ - Mindre ändringar i ett handfull modeller. Syftet är att ha liknande namnkonvention med variabler överallt.
+ - Uppdaterat flera av modellobjekten att följa Informationsmodell 0.98 som den såg ut 20-05-2026 14:00.
+ - Uppdaterat Fixtures att följa dessa ändringar.
+ - Uppdaterat testerna att följa dessa ändringar.
+ - Formatet av referensdata har ändrats i de platser det behövs för att få BSP-flödet att fungera. Restrerande referensdata enumar ändras senare.
+
 
 ## 0.2.10
 

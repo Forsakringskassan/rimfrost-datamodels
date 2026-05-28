@@ -1,0 +1,763 @@
+{
+  "@context": {
+    "@vocab": "http://example.com/vocab/",
+    "meta": "http://example.com/meta/",
+    "common": "http://example.com/common/",
+    "fk": "http://example.fk.se/fk/"
+  },
+  "@graph": [
+    {
+      "@id": "Yrkande:f1133892-cf90-48e5-8685-05bb1c20c88c",
+      "@type": "fk:Yrkande",
+      "meta:typeId": "urn:fk:typ:Yrkande:draft",
+      "fk:id": "f1133892-cf90-48e5-8685-05bb1c20c88c",
+      "fk:version": 1,
+      "fk:avserBeslut": [
+        {
+          "@id": "Beslut:f087e441-c845-4903-ae7c-53a91fd3ca77",
+          "@type": "fk:Beslut",
+          "meta:typeId": "urn:fk:typ:Beslut:draft",
+          "fk:id": "f087e441-c845-4903-ae7c-53a91fd3ca77",
+          "fk:version": 1,
+          "fk:beslutsDatum": "2025-05-06T14:30:00+01:00",
+          "fk:beslutsfattare": {
+            "@id": "IDTyp:8f761f3f-4339-48f0-85dd-f996ad230d4c",
+            "@type": "fk:IDTyp",
+            "meta:typeId": "urn:fk:typ:IDTyp:draft",
+            "fk:id": "8f761f3f-4339-48f0-85dd-f996ad230d4c",
+            "fk:version": 1,
+            "fk:idTyp": "KORTNUMMER",
+            "fk:varde": "123123",
+            "fk:avserOrganisation": {
+              "@id": "Organisation:59c3453c-a897-4e15-8b61-0fbaff949cb0",
+              "@type": "fk:Organisation",
+              "meta:typeId": "urn:fk:typ:Organisation:draft"
+            }
+          },
+          "fk:beslutsrader": [
+            {
+              "@id": "Beslutsrad:1ec7cc18-7cbd-4ddd-8f63-f7d04a2abd95",
+              "@type": "fk:Beslutsrad",
+              "meta:typeId": "urn:fk:typ:Beslutsrad:draft",
+              "fk:id": "1ec7cc18-7cbd-4ddd-8f63-f7d04a2abd95",
+              "fk:version": 1,
+              "avserSakfragaStallningstagande": [
+                {
+                  "@id": "Bidragssparr:402c9684-2f5b-424f-8efd-ee61b2e3351b",
+                  "@type": "fk:Bidragssparr",
+                  "meta:typeId": "urn:fk:typ:Bidragssparr:draft",
+                  "fk:id": "402c9684-2f5b-424f-8efd-ee61b2e3351b",
+                  "fk:version": 1,
+                  "common:from": "2026-01-01T00:00:01+01:00",
+                  "common:tom": "2026-06-01T23:59:59+02:00",
+                  "fk:yrkandestatus": {
+                    "@id": "Yrkandestatus:33b67540-5cac-45e4-a4a0-39224550aa74",
+                    "@type": "fk:Yrkandestatus",
+                    "meta:typeId": "urn:fk:typ:Yrkandestatus:draft",
+                    "fk:id": "33b67540-5cac-45e4-a4a0-39224550aa74",
+                    "fk:version": 1,
+                    "fk:status": "YRKAT"
+                  },
+                  "fk:avserPersontyper": [
+                    {
+                      "@id": "Persontyp:7295447e-8e4e-460b-9616-8c8229abd18f",
+                      "@type": "fk:Persontyp",
+                      "meta:typeId": "urn:fk:typ:Persontyp:draft",
+                      "fk:id": "7295447e-8e4e-460b-9616-8c8229abd18f",
+                      "fk:version": 1,
+                      "fk:idTyp": {
+                        "@id": "IDTyp:8f761f3f-4339-48f0-85dd-f996ad230d4c",
+                        "@type": "fk:IDTyp",
+                        "meta:typeId": "urn:fk:typ:IDTyp:draft",
+                        "fk:id": "8f761f3f-4339-48f0-85dd-f996ad230d4c",
+                        "fk:version": 1,
+                        "fk:idTyp": "KUNDID",
+                        "fk:varde": "1122334455",
+                        "fk:avserOrganisation": null
+                      },
+                      "data:arEnIndivid": {
+                        "@id": "Individ:342b5022-2d8f-4978-bb06-99b34416e0b6",
+                        "@type": "fk:Individ",
+                        "meta:typeId": "urn:fk:typ:Individ:draft",
+                        "fk:id": "342b5022-2d8f-4978-bb06-99b34416e0b6"
+                      },
+                      "fk:juridiskPersonForOrganisation": null,
+                      "fk:fysiskPerson": {
+                        "@id": "FysiskPerson:e96ffa0e-fcf1-49fd-9bd6-2f0176113998",
+                        "@type": "fk:FysiskPerson",
+                        "meta:typeId": "urn:fk:typ:FysiskPerson:draft",
+                        "fk:id": "e96ffa0e-fcf1-49fd-9bd6-2f0176113998",
+                        "fk:efternamn": "Testsson",
+                        "fk:fornamn": "Test",
+                        "fk:kon": "Man",
+                        "fk:adress": {
+                          "@id": "947f89d4-3dc0-4e17-bb13-162b6ae1fc65",
+                          "@type": "fk:Folkbokforingsadress",
+                          "meta:typeId": "urn:fk:typ:Folkbokforingsadress:draft",
+                          "fk:id": "947f89d4-3dc0-4e17-bb13-162b6ae1fc65",
+                          "fk:version": 1,
+                          "fk:careOf": null,
+                          "fk:utdelningsadress1": "Testvägen 1",
+                          "fk:utdelningsadress2": "",
+                          "fk:postnummer": "12345",
+                          "fk:postort": "Testia"
+                        }
+                      }
+                    }
+                  ],
+                  "fk:godkandRegler": [],
+                  "fk:avslagPaGrundAvRegler": [],
+                  "fk:avserSakfraga": {
+                    "@id": "Sakfraga:42d750d7-626d-4c1a-aab2-cf12467f557e",
+                    "@type": "fk:Sakfraga",
+                    "meta:typeId": "urn:fk:typ:Sakfraga:draft",
+                    "fk:id": "42d750d7-626d-4c1a-aab2-cf12467f557e",
+                    "fk:version": 1,
+                    "fk:sakfragetyper": {
+                      "@id": "Sakfragetyper:92ab8b77-c201-4cd3-b927-9e873c96be19",
+                      "@type": "fk:Sakfragetyper",
+                      "meta:typeId": "urn:fk:typ:Sakfragetyper:draft",
+                      "fk:id": "92ab8b77-c201-4cd3-b927-9e873c96be19",
+                      "fk:version": 1,
+                      "fk:rattenTillSakfraga": null,
+                      "fk:anknytandeSakfraga": null
+                    },
+                    "fk:sakfragetypkategori": {
+                      "@id": "Sakfragetypkategori:3772586f-b775-49a0-aeae-63c0c7386439",
+                      "@type": "fk:Sakfragetypkategori",
+                      "meta:typeId": "urn:fk:typ:Sakfragetypkategori:draft",
+                      "fk:id": "3772586f-b775-49a0-aeae-63c0c7386439",
+                      "fk:version": 1,
+                      "fk:sakfragetypkategori": "ATGARD"
+                    },
+                    "fk:ingarIFormaner": [
+                      {
+                        "@id": "Forman:b0b05c65-38c3-4451-bb2c-75ec5957bd75",
+                        "@type": "fk:Forman",
+                        "meta:typeId": "urn:fk:typ:Forman:draft",
+                        "fk:id": "b0b05c65-38c3-4451-bb2c-75ec5957bd75",
+                        "fk:version": 1,
+                        "fk:formanstyp": {
+                          "@id": "Formanstyp:5ff39145-102f-49a7-b3f7-23c669bdc691",
+                          "@type": "fk:Formanstyp",
+                          "meta:typeId": "urn:fk:typ:Formanstyp:draft",
+                          "fk:id": "5ff39145-102f-49a7-b3f7-23c669bdc691",
+                          "fk:version": 1,
+                          "fk:formanstyp": "SJUKPENNING"
+                        },
+                        "fk:produktnamn": "Testprodukt",
+                        "fk:beskrivning": "En testförmån för tester menat att testas på i tester.",
+                        "fk:tillhorOrganisationsenhet": {
+                          "@id": "Organisationsenhet:359becfd-8a6f-4afd-aaea-4a9addf011cc",
+                          "@type": "fk:Organisationsenhet",
+                          "meta:typeId": "urn:fk:typ:Organisationsenhet:draft",
+                          "fk:id": "359becfd-8a6f-4afd-aaea-4a9addf011cc",
+                          "fk:version": 1,
+                          "fk:namn": "Testorganisationen AB",
+                          "fk:kod": "49",
+                          "fk:tillhorOrganisationsenhet": null,
+                          "fk:tillhorOrganisation": {
+                            "@id": "Organisation:cf6edf31-f982-4548-b57b-51d83d355300",
+                            "@type": "fk:Organisation",
+                            "meta:typeId": "urn:fk:typ:Organisation:draft",
+                            "fk:id": "cf6edf31-f982-4548-b57b-51d83d355300",
+                            "fk:version": 1,
+                            "fk:organisationsFormkod": {
+                              "@id": "OrganisationsForm:16d338b2-b908-4c29-a307-62bedda93c7e",
+                              "@type": "fk:OrganisationsForm",
+                              "meta:typeId": "urn:fk:typ:OrganisationsForm:draft",
+                              "fk:id": "16d338b2-b908-4c29-a307-62bedda93c7e",
+                              "fk:version": 1,
+                              "fk:kod": "AB"
+                            },
+                            "fk:juridiskFormkod": {
+                              "@id": "JuridiskFormkod:5b3a32f3-8356-4a79-a2f9-cbef618ccd22",
+                              "@type": "fk:JuridiskFormkod",
+                              "meta:typeId": "urn:fk:typ:JuridiskFormkod:draft",
+                              "fk:id": "5b3a32f3-8356-4a79-a2f9-cbef618ccd22",
+                              "fk:version": 1,
+                              "fk:kod": "AKTIEBOLAG_OVRIGA_49"
+                            },
+                            "fk:organisationsIdentitetskod": {
+                              "@id": "OrganisationsIdentitet:c223ef09-da29-47cd-b7f5-04279668fc79",
+                              "@type": "fk:OrganisationsIdentitet",
+                              "meta:typeId": "urn:fk:typ:OrganisationsIdentitet:draft",
+                              "fk:id": "c223ef09-da29-47cd-b7f5-04279668fc79",
+                              "fk:version": 1,
+                              "fk:kod": "ORGANISATIONSNUMMER",
+                              "fk:varde": "555444333222111"
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "fk:beskrivning": "Testsakfråga i testfall som ska användas för testande i tester"
+                  },
+                  "fk:formanssparr": "b0b05c65-38c3-4451-bb2c-75ec5957bd75",
+                  "fk:grundForBidragssparrutredning": null,
+                  "fk:anledningIngenBidragssparr": null
+                }
+              ],
+              "fk:beslutstyp": {
+                "@id": "Beslutstyp:d88fd3b4-78f3-4c88-a1d2-1a02f8cbdc63",
+                "@type": "fk:Beslutstyp",
+                "meta:typeId": "urn:fk:typ:Beslutstyp:draft",
+                "fk:id": "d88fd3b4-78f3-4c88-a1d2-1a02f8cbdc63",
+                "fk:versionsbesluttyp": "SLUTGILTIGT"
+              },
+              "fk:beslutsutfall": {
+                "@id": "Beslutsutfall:723d17f1-0a85-4b11-a218-a707ef98e9f7",
+                "@type": "fk:Beslutsutfall",
+                "meta:typeId": "urn:fk:typ:Beslutsutfall:draft",
+                "fk:id": "723d17f1-0a85-4b11-a218-a707ef98e9f7",
+                "fk:version": 1,
+                "fk:beslutsutfall": "BEVILJAT"
+              },
+              "fk:avslutstyp": {
+                "@id": "Avslutstyp:45472711-14a7-43b6-acf6-b7690d8b2d89",
+                "@type": "fk:Avslutstyp",
+                "meta:typeId": "urn:fk:typ:Avslutstyp:draft",
+                "fk:id": "45472711-14a7-43b6-acf6-b7690d8b2d89",
+                "fk:version": 1,
+                "fk:avslutstyp": "SAKFRAGA_PAPROVAD"
+              }
+            },
+            {
+              "@id": "Beslutsrad:49e0a21c-0ce0-4c9b-8485-c6d2e34f2194",
+              "@type": "fk:Beslutsrad",
+              "meta:typeId": "urn:fk:typ:Beslutsrad:draft",
+              "fk:id": "49e0a21c-0ce0-4c9b-8485-c6d2e34f2194",
+              "fk:version": 1,
+              "avserSakfragaStallningstagande": [],
+              "fk:beslutstyp": {
+                "@id": "Beslutstyp:b66d6220-3348-4a3d-a4e4-5731cf3d0154",
+                "@type": "fk:Beslutstyp",
+                "meta:typeId": "urn:fk:typ:Beslutstyp:draft",
+                "fk:id": "b66d6220-3348-4a3d-a4e4-5731cf3d0154",
+                "fk:versionsbesluttyp": "INTERMISTISKT_BESLUT"
+              },
+              "fk:beslutsutfall": {
+                "@id": "Beslutsutfall:191042e7-2623-42de-bffe-e5c9581e6692",
+                "@type": "fk:Beslutsutfall",
+                "meta:typeId": "urn:fk:typ:Beslutsutfall:draft",
+                "fk:id": "191042e7-2623-42de-bffe-e5c9581e6692",
+                "fk:version": 1,
+                "fk:beslutsutfall": "INDRAG"
+              },
+              "fk:avslutstyp": {
+                "@id": "Avslutstyp:1cd4a21d-dc35-4fb4-96c9-81810267e1c8",
+                "@type": "fk:Avslutstyp",
+                "meta:typeId": "urn:fk:typ:Avslutstyp:draft",
+                "fk:id": "1cd4a21d-dc35-4fb4-96c9-81810267e1c8",
+                "fk:version": 1,
+                "fk:avslutstyp": "AVSKRIVNING"
+              }
+            }
+          ]
+        },
+        {
+          "@id": "Beslut:4f2d7de8-5a05-4bfe-9693-1313c6911d16",
+          "@type": "fk:Beslut",
+          "meta:typeId": "urn:fk:typ:Beslut:draft",
+          "fk:id": "4f2d7de8-5a05-4bfe-9693-1313c6911d16",
+          "fk:version": 1,
+          "fk:beslutsDatum": "2025-02-11T16:00:00+01:00",
+          "fk:beslutsfattare": {
+            "@id": "IDTyp:6afc495d-a2d7-490a-ac8d-c812b884bd5d",
+            "@type": "fk:IDTyp",
+            "meta:typeId": "urn:fk:typ:IDTyp:draft",
+            "fk:id": "6afc495d-a2d7-490a-ac8d-c812b884bd5d",
+            "fk:version": 1,
+            "fk:idTyp": "KORTNUMMER",
+            "fk:varde": "321321",
+            "fk:avserOrganisation": null
+          }
+        }
+      ],
+      "fk:avserSakfragaStallningstagande": [
+        {
+          "@id": "Bidragssparr:402c9684-2f5b-424f-8efd-ee61b2e3351b",
+          "@type": "fk:Bidragssparr",
+          "meta:typeId": "urn:fk:typ:Bidragssparr:draft",
+          "fk:id": "402c9684-2f5b-424f-8efd-ee61b2e3351b",
+          "fk:version": 1,
+          "common:from": "2026-01-01T00:00:01+01:00",
+          "common:tom": "2026-06-01T23:59:59+02:00",
+          "fk:yrkandestatus": {
+            "@id": "Yrkandestatus:33b67540-5cac-45e4-a4a0-39224550aa74",
+            "@type": "fk:Yrkandestatus",
+            "meta:typeId": "urn:fk:typ:Yrkandestatus:draft",
+            "fk:id": "33b67540-5cac-45e4-a4a0-39224550aa74",
+            "fk:version": 1,
+            "fk:status": "YRKAT"
+          },
+          "fk:avserPersontyper": [
+            {
+              "@id": "Persontyp:7295447e-8e4e-460b-9616-8c8229abd18f",
+              "@type": "fk:Persontyp",
+              "meta:typeId": "urn:fk:typ:Persontyp:draft",
+              "fk:id": "7295447e-8e4e-460b-9616-8c8229abd18f",
+              "fk:version": 1,
+              "fk:idTyp": {
+                "@id": "IDTyp:8f761f3f-4339-48f0-85dd-f996ad230d4c",
+                "@type": "fk:IDTyp",
+                "meta:typeId": "urn:fk:typ:IDTyp:draft",
+                "fk:id": "8f761f3f-4339-48f0-85dd-f996ad230d4c",
+                "fk:version": 1,
+                "fk:idTyp": "KUNDID",
+                "fk:varde": "1122334455",
+                "fk:avserOrganisation": null
+              },
+              "data:arEnIndivid": {
+                "@id": "Individ:342b5022-2d8f-4978-bb06-99b34416e0b6",
+                "@type": "fk:Individ",
+                "meta:typeId": "urn:fk:typ:Individ:draft",
+                "fk:id": "342b5022-2d8f-4978-bb06-99b34416e0b6"
+              },
+              "fk:juridiskPersonForOrganisation": null,
+              "fk:fysiskPerson": {
+                "@id": "FysiskPerson:e96ffa0e-fcf1-49fd-9bd6-2f0176113998",
+                "@type": "fk:FysiskPerson",
+                "meta:typeId": "urn:fk:typ:FysiskPerson:draft",
+                "fk:id": "e96ffa0e-fcf1-49fd-9bd6-2f0176113998",
+                "fk:efternamn": "Testsson",
+                "fk:fornamn": "Test",
+                "fk:kon": "Man",
+                "fk:adress": {
+                  "@id": "947f89d4-3dc0-4e17-bb13-162b6ae1fc65",
+                  "@type": "fk:Folkbokforingsadress",
+                  "meta:typeId": "urn:fk:typ:Folkbokforingsadress:draft",
+                  "fk:id": "947f89d4-3dc0-4e17-bb13-162b6ae1fc65",
+                  "fk:version": 1,
+                  "fk:careOf": null,
+                  "fk:utdelningsadress1": "Testvägen 1",
+                  "fk:utdelningsadress2": "",
+                  "fk:postnummer": "12345",
+                  "fk:postort": "Testia"
+                }
+              }
+            }
+          ],
+          "fk:godkandRegler": [],
+          "fk:avslagPaGrundAvRegler": [],
+          "fk:avserSakfraga": {
+            "@id": "Sakfraga:42d750d7-626d-4c1a-aab2-cf12467f557e",
+            "@type": "fk:Sakfraga",
+            "meta:typeId": "urn:fk:typ:Sakfraga:draft",
+            "fk:id": "42d750d7-626d-4c1a-aab2-cf12467f557e",
+            "fk:version": 1,
+            "fk:sakfragetyper": {
+              "@id": "Sakfragetyper:92ab8b77-c201-4cd3-b927-9e873c96be19",
+              "@type": "fk:Sakfragetyper",
+              "meta:typeId": "urn:fk:typ:Sakfragetyper:draft",
+              "fk:id": "92ab8b77-c201-4cd3-b927-9e873c96be19",
+              "fk:version": 1,
+              "fk:rattenTillSakfraga": null,
+              "fk:anknytandeSakfraga": null
+            },
+            "fk:sakfragetypkategori": {
+              "@id": "Sakfragetypkategori:3772586f-b775-49a0-aeae-63c0c7386439",
+              "@type": "fk:Sakfragetypkategori",
+              "meta:typeId": "urn:fk:typ:Sakfragetypkategori:draft",
+              "fk:id": "3772586f-b775-49a0-aeae-63c0c7386439",
+              "fk:version": 1,
+              "fk:sakfragetypkategori": "ATGARD"
+            },
+            "fk:ingarIFormaner": [
+              {
+                "@id": "Forman:b0b05c65-38c3-4451-bb2c-75ec5957bd75",
+                "@type": "fk:Forman",
+                "meta:typeId": "urn:fk:typ:Forman:draft",
+                "fk:id": "b0b05c65-38c3-4451-bb2c-75ec5957bd75",
+                "fk:version": 1,
+                "fk:formanstyp": {
+                  "@id": "Formanstyp:5ff39145-102f-49a7-b3f7-23c669bdc691",
+                  "@type": "fk:Formanstyp",
+                  "meta:typeId": "urn:fk:typ:Formanstyp:draft",
+                  "fk:id": "5ff39145-102f-49a7-b3f7-23c669bdc691",
+                  "fk:version": 1,
+                  "fk:formanstyp": "SJUKPENNING"
+                },
+                "fk:produktnamn": "Testprodukt",
+                "fk:beskrivning": "En testförmån för tester menat att testas på i tester.",
+                "fk:tillhorOrganisationsenhet": {
+                  "@id": "Organisationsenhet:359becfd-8a6f-4afd-aaea-4a9addf011cc",
+                  "@type": "fk:Organisationsenhet",
+                  "meta:typeId": "urn:fk:typ:Organisationsenhet:draft",
+                  "fk:id": "359becfd-8a6f-4afd-aaea-4a9addf011cc",
+                  "fk:version": 1,
+                  "fk:namn": "Testorganisationen AB",
+                  "fk:kod": "49",
+                  "fk:tillhorOrganisationsenhet": null,
+                  "fk:tillhorOrganisation": {
+                    "@id": "Organisation:cf6edf31-f982-4548-b57b-51d83d355300",
+                    "@type": "fk:Organisation",
+                    "meta:typeId": "urn:fk:typ:Organisation:draft",
+                    "fk:id": "cf6edf31-f982-4548-b57b-51d83d355300",
+                    "fk:version": 1,
+                    "fk:organisationsFormkod": {
+                      "@id": "OrganisationsForm:16d338b2-b908-4c29-a307-62bedda93c7e",
+                      "@type": "fk:OrganisationsForm",
+                      "meta:typeId": "urn:fk:typ:OrganisationsForm:draft",
+                      "fk:id": "16d338b2-b908-4c29-a307-62bedda93c7e",
+                      "fk:version": 1,
+                      "fk:kod": "AB"
+                    },
+                    "fk:juridiskFormkod": {
+                      "@id": "JuridiskFormkod:5b3a32f3-8356-4a79-a2f9-cbef618ccd22",
+                      "@type": "fk:JuridiskFormkod",
+                      "meta:typeId": "urn:fk:typ:JuridiskFormkod:draft",
+                      "fk:id": "5b3a32f3-8356-4a79-a2f9-cbef618ccd22",
+                      "fk:version": 1,
+                      "fk:kod": "AKTIEBOLAG_OVRIGA_49"
+                    },
+                    "fk:organisationsIdentitetskod": {
+                      "@id": "OrganisationsIdentitet:c223ef09-da29-47cd-b7f5-04279668fc79",
+                      "@type": "fk:OrganisationsIdentitet",
+                      "meta:typeId": "urn:fk:typ:OrganisationsIdentitet:draft",
+                      "fk:id": "c223ef09-da29-47cd-b7f5-04279668fc79",
+                      "fk:version": 1,
+                      "fk:kod": "ORGANISATIONSNUMMER",
+                      "fk:varde": "555444333222111"
+                    }
+                  }
+                }
+              }
+            ],
+            "fk:beskrivning": "Testsakfråga i testfall som ska användas för testande i tester"
+          },
+          "formanssparr": "b0b05c65-38c3-4451-bb2c-75ec5957bd75",
+          "grundForBidragssparrutredning": null,
+          "anledningIngenBidragssparr": null
+        }
+      ],
+      "rollerIYrkandet": [
+        {
+          "@id": "RollIYrkande:8b918913-202d-4760-89f8-e3fffe2cd35a",
+          "@type": "fk:RollIYrkande",
+          "meta:typeId": "urn:fk:typ:RollIYrkande:draft",
+          "fk:id": "8b918913-202d-4760-89f8-e3fffe2cd35a",
+          "fk:yrkanderoll": {
+            "@id": "Yrkanderoll:56394957-4701-45b4-b64b-80fded342b46",
+            "@type": "fk:Yrkanderoll",
+            "meta:typeId": "urn:fk:typ:Yrkanderoll:draft",
+            "fk:id": "56394957-4701-45b4-b64b-80fded342b46",
+            "fk:version": 1,
+            "fk:yrkanderollTyp": "BAS_SOKANDE"
+          },
+          "fk:avserYrkande": "f1133892-cf90-48e5-8685-05bb1c20c88c",
+          "fk:avserPersontyp": {
+            "@id": "Persontyp:7295447e-8e4e-460b-9616-8c8229abd18f",
+            "@type": "fk:Persontyp",
+            "meta:typeId": "urn:fk:typ:Persontyp:draft",
+            "fk:id": "7295447e-8e4e-460b-9616-8c8229abd18f",
+            "fk:version": 1,
+            "fk:idTyp": {
+              "@id": "IDTyp:8f761f3f-4339-48f0-85dd-f996ad230d4c",
+              "@type": "fk:IDTyp",
+              "meta:typeId": "urn:fk:typ:IDTyp:draft",
+              "fk:id": "8f761f3f-4339-48f0-85dd-f996ad230d4c",
+              "fk:version": 1,
+              "fk:idTyp": "KUNDID",
+              "fk:varde": "1122334455",
+              "fk:avserOrganisation": null
+            },
+            "fk:arEnIndivid": {
+              "@id": "Individ:342b5022-2d8f-4978-bb06-99b34416e0b6",
+              "@type": "fk:Individ",
+              "meta:typeId": "urn:fk:typ:Individ:draft",
+              "fk:id": "342b5022-2d8f-4978-bb06-99b34416e0b6"
+            },
+            "fk:juridiskPersonForOrganisation": null,
+            "fk:fysiskPerson": {
+              "@id": "FysiskPerson:e96ffa0e-fcf1-49fd-9bd6-2f0176113998",
+              "@type": "fk:FysiskPerson",
+              "meta:typeId": "urn:fk:typ:FysiskPerson:draft",
+              "fk:id": "e96ffa0e-fcf1-49fd-9bd6-2f0176113998",
+              "fk:efternamn": "Testsson",
+              "fk:fornamn": "Test",
+              "fk:kon": "Man",
+              "fk:adress": {
+                "@id": "947f89d4-3dc0-4e17-bb13-162b6ae1fc65",
+                "@type": "fk:Folkbokforingsadress",
+                "meta:typeId": "urn:fk:typ:Folkbokforingsadress:draft",
+                "fk:id": "947f89d4-3dc0-4e17-bb13-162b6ae1fc65",
+                "fk:version": 1,
+                "fk:careOf": null,
+                "fk:utdelningsadress1": "Testvägen 1",
+                "fk:utdelningsadress2": "",
+                "fk:postnummer": "12345",
+                "fk:postort": "Testia"
+              }
+            }
+          }
+        },
+        {
+          "@id": "RollIYrkande:8b918913-202d-4760-89f8-e3fffe2cd35a",
+          "@type": "fk:RollIYrkande",
+          "meta:typeId": "urn:fk:typ:RollIYrkande:draft",
+          "fk:id": "8b918913-202d-4760-89f8-e3fffe2cd35a",
+          "fk:yrkanderoll": {
+            "@id": "Yrkanderoll:56394957-4701-45b4-b64b-80fded342b46",
+            "@type": "fk:Yrkanderoll",
+            "meta:typeId": "urn:fk:typ:Yrkanderoll:draft",
+            "fk:id": "56394957-4701-45b4-b64b-80fded342b46",
+            "fk:version": 1,
+            "fk:yrkanderollTyp": "BAS_DEN_SOM_SAKFRAGAN_AVSER"
+          },
+          "fk:avserYrkande": "f1133892-cf90-48e5-8685-05bb1c20c88c",
+          "fk:avserPersontyp": {
+            "@id": "Persontyp:7295447e-8e4e-460b-9616-8c8229abd18f",
+            "@type": "fk:Persontyp",
+            "meta:typeId": "urn:fk:typ:Persontyp:draft",
+            "fk:id": "7295447e-8e4e-460b-9616-8c8229abd18f",
+            "fk:version": 1,
+            "fk:idTyp": {
+              "@id": "IDTyp:8f761f3f-4339-48f0-85dd-f996ad230d4c",
+              "@type": "fk:IDTyp",
+              "meta:typeId": "urn:fk:typ:IDTyp:draft",
+              "fk:id": "8f761f3f-4339-48f0-85dd-f996ad230d4c",
+              "fk:version": 1,
+              "fk:idTyp": "KUNDID",
+              "fk:varde": "1122334455",
+              "fk:avserOrganisation": null
+            },
+            "fk:arEnIndivid": {
+              "@id": "Individ:342b5022-2d8f-4978-bb06-99b34416e0b6",
+              "@type": "fk:Individ",
+              "meta:typeId": "urn:fk:typ:Individ:draft",
+              "fk:id": "342b5022-2d8f-4978-bb06-99b34416e0b6"
+            },
+            "fk:juridiskPersonForOrganisation": null,
+            "fk:fysiskPerson": {
+              "@id": "FysiskPerson:e96ffa0e-fcf1-49fd-9bd6-2f0176113998",
+              "@type": "fk:FysiskPerson",
+              "meta:typeId": "urn:fk:typ:FysiskPerson:draft",
+              "fk:id": "e96ffa0e-fcf1-49fd-9bd6-2f0176113998",
+              "fk:efternamn": "Testsson",
+              "fk:fornamn": "Test",
+              "fk:kon": "Man",
+              "fk:adress": {
+                "@id": "947f89d4-3dc0-4e17-bb13-162b6ae1fc65",
+                "@type": "fk:Folkbokforingsadress",
+                "meta:typeId": "urn:fk:typ:Folkbokforingsadress:draft",
+                "fk:id": "947f89d4-3dc0-4e17-bb13-162b6ae1fc65",
+                "fk:version": 1,
+                "fk:careOf": null,
+                "fk:utdelningsadress1": "Testvägen 1",
+                "fk:utdelningsadress2": "",
+                "fk:postnummer": "12345",
+                "fk:postort": "Testia"
+              }
+            }
+          }
+        }
+      ],
+      "hanterasIHandlaggningar": [],
+      "avserBesvarAvBeslut": null,
+      "yrkandeStatus": {
+        "@id": "Yrkandestatus:69670fee-bde4-4ade-b03e-10fb6e28a738",
+        "@type": "fk:Yrkandestatus",
+        "meta:typeId": "urn:fk:typ:Yrkandestatus:draft",
+        "fk:id": "69670fee-bde4-4ade-b03e-10fb6e28a738",
+        "fk:version": 1,
+        "fk:status": "YRKAT"
+      },
+      "avsikt": {
+        "@id": "Avsiktstyp:d146d9f2-0106-4514-8a73-536055b2e029",
+        "@type": "fk:Avsiktstyp",
+        "meta:typeId": "urn:fk:typ:Avsiktstyp:draft",
+        "fk:id": "d146d9f2-0106-4514-8a73-536055b2e029",
+        "fk:version": 1,
+        "fk:avsiktstyp": "ANDRING"
+      },
+      "yrkandeDatum": "2026-02-01T12:00:01+01:00",
+      "avserErbjudande": {
+        "@id": "Erbjudande:d7ae9adc-5bcd-4212-bf24-f62f227f462d",
+        "@type": "fk:Erbjudande",
+        "meta:typeId": "urn:fk:typ:Erbjudande:draft",
+        "fk:id": "d7ae9adc-5bcd-4212-bf24-f62f227f462d",
+        "fk:version": 1,
+        "fk:erbjudande": {
+          "@id": "Erbjudandetyp:d7ae9adc-5bcd-4212-bf24-f62f227f462d",
+          "@type": "fk:Erbjudandetyp",
+          "meta:typeId": "urn:fk:typ:Erbjudandetyp:draft",
+          "fk:id": "d7ae9adc-5bcd-4212-bf24-f62f227f462d",
+          "fk:version": 1,
+          "fk:erbjudandenamn": "ANSOKA_OM_SJUKPENNING"
+        },
+        "fk:ingarIForman": [
+          {
+            "@id": "Forman:b0b05c65-38c3-4451-bb2c-75ec5957bd75",
+            "@type": "fk:Forman",
+            "meta:typeId": "urn:fk:typ:Forman:draft",
+            "fk:id": "b0b05c65-38c3-4451-bb2c-75ec5957bd75",
+            "fk:version": 1,
+            "fk:formanstyp": {
+              "@id": "Formanstyp:5ff39145-102f-49a7-b3f7-23c669bdc691",
+              "@type": "fk:Formanstyp",
+              "meta:typeId": "urn:fk:typ:Formanstyp:draft",
+              "fk:id": "5ff39145-102f-49a7-b3f7-23c669bdc691",
+              "fk:version": 1,
+              "fk:formanstyp": "SJUKPENNING"
+            },
+            "fk:produktnamn": "Testprodukt",
+            "fk:beskrivning": "En testförmån för tester menat att testas på i tester.",
+            "fk:tillhorOrganisationsenhet": {
+              "@id": "Organisationsenhet:359becfd-8a6f-4afd-aaea-4a9addf011cc",
+              "@type": "fk:Organisationsenhet",
+              "meta:typeId": "urn:fk:typ:Organisationsenhet:draft",
+              "fk:id": "359becfd-8a6f-4afd-aaea-4a9addf011cc",
+              "fk:version": 1,
+              "fk:namn": "Testorganisationen AB",
+              "fk:kod": "49",
+              "fk:tillhorOrganisationsenhet": null,
+              "fk:tillhorOrganisation": {
+                "@id": "Organisation:cf6edf31-f982-4548-b57b-51d83d355300",
+                "@type": "fk:Organisation",
+                "meta:typeId": "urn:fk:typ:Organisation:draft",
+                "fk:id": "cf6edf31-f982-4548-b57b-51d83d355300",
+                "fk:version": 1,
+                "fk:organisationsFormkod": {
+                  "@id": "OrganisationsForm:16d338b2-b908-4c29-a307-62bedda93c7e",
+                  "@type": "fk:OrganisationsForm",
+                  "meta:typeId": "urn:fk:typ:OrganisationsForm:draft",
+                  "fk:id": "16d338b2-b908-4c29-a307-62bedda93c7e",
+                  "fk:version": 1,
+                  "fk:kod": "AB"
+                },
+                "fk:juridiskFormkod": {
+                  "@id": "JuridiskFormkod:5b3a32f3-8356-4a79-a2f9-cbef618ccd22",
+                  "@type": "fk:JuridiskFormkod",
+                  "meta:typeId": "urn:fk:typ:JuridiskFormkod:draft",
+                  "fk:id": "5b3a32f3-8356-4a79-a2f9-cbef618ccd22",
+                  "fk:version": 1,
+                  "fk:kod": "AKTIEBOLAG_OVRIGA_49"
+                },
+                "fk:organisationsIdentitetskod": {
+                  "@id": "OrganisationsIdentitet:c223ef09-da29-47cd-b7f5-04279668fc79",
+                  "@type": "fk:OrganisationsIdentitet",
+                  "meta:typeId": "urn:fk:typ:OrganisationsIdentitet:draft",
+                  "fk:id": "c223ef09-da29-47cd-b7f5-04279668fc79",
+                  "fk:version": 1,
+                  "fk:kod": "ORGANISATIONSNUMMER",
+                  "fk:varde": "555444333222111"
+                }
+              }
+            }
+          }
+        ],
+        "fk:beskrivning": null
+      },
+      "common:from": "2025-12-30T12:00:01+01:00",
+      "common:tom": "2026-02-15T23:59:59+01:00"
+    }
+  ],
+  "rawData": {
+    "id": "f1133892-cf90-48e5-8685-05bb1c20c88c",
+    "version": 1,
+    "avserBeslut": [
+      {
+        "id": null,
+        "version": 0,
+        "beslutsDatum": null,
+        "beslutsfattare": null,
+        "beslutsrader": []
+      },
+      {
+        "id": null,
+        "version": 0,
+        "beslutsDatum": null,
+        "beslutsfattare": null,
+        "beslutsrader": []
+      }
+    ],
+    "avserSakfragaStallningstaganden": [
+      {
+        "id": "7eeca03a-7d6c-47b6-8808-57e0ab6ad582",
+        "version": 1,
+        "from": 1.7779903420142517E9,
+        "tom": 1.7784223420142517E9,
+        "yrkandestatus": {
+          "id": null,
+          "version": 0,
+          "status": null
+        },
+        "avserPersontyper": [
+          {
+            "id": null,
+            "version": 0,
+            "idTyp": null,
+            "arEnIndivid": null,
+            "juridiskPersonForOrganisation": null,
+            "fysiskPerson": null
+          }
+        ],
+        "godkandRegler": [
+          {
+            "id": null,
+            "version": 0,
+            "objektId": null,
+            "lagrum": null
+          }
+        ],
+        "avslagPaGrundAvRegler": [
+          {
+            "id": null,
+            "version": 0,
+            "objektId": null,
+            "lagrum": null
+          }
+        ],
+        "avserSakfraga": null,
+        "formanssparr": "3057d2a8-88b5-46ef-9eaf-7c6edf0fa896",
+        "grundForBidragssparrutredning": {
+          "id": null,
+          "version": 0,
+          "bidragssparrgrund": null
+        },
+        "anledningIngenBidragssparr": {
+          "id": null,
+          "version": 0,
+          "ingenSparrAnledning": null
+        }
+      }
+    ],
+    "rollerIYrkandet": [
+      {
+        "individ": null,
+        "roll": null,
+        "avserYrkande": null,
+        "avserPersontyp": null
+      }
+    ],
+    "hanterasIHandlaggningar": [],
+    "avserBesvarAvBeslut": {
+      "id": null,
+      "version": 0,
+      "beslutsDatum": null,
+      "beslutsfattare": null,
+      "beslutsrader": []
+    },
+    "yrkandeStatus": {
+      "id": null,
+      "version": 0,
+      "status": null
+    },
+    "avsikt": {
+      "id": null,
+      "version": 0,
+      "avsiktstyp": null
+    },
+    "yrkandeDatum": 1.7779903420142517E9,
+    "avserErbjudande": {
+      "id": null,
+      "version": 0,
+      "erbjudande": null,
+      "ingarIForman": null,
+      "beskrivning": null
+    },
+    "yrkandeFrom": 1.7779903420142517E9,
+    "yrkandeTom": 1.7788543420142517E9
+  }
+}
