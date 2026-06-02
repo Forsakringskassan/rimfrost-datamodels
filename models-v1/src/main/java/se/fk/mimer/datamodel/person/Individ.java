@@ -1,21 +1,23 @@
 package se.fk.mimer.datamodel.person;
 
-import jakarta.validation.constraints.NotNull;
-import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
 
+import java.util.Objects;
 import java.util.UUID;
 
 @Jacksonized
-@AllArgsConstructor
 @Getter
 @Setter
 @Builder
 public class Individ
 {
-    @NotNull
     private UUID id;
+
+    public Individ(UUID id)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+    }
 }

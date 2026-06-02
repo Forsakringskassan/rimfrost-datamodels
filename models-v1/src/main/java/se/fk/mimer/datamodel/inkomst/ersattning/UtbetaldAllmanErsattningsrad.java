@@ -1,12 +1,12 @@
 package se.fk.mimer.datamodel.inkomst.ersattning;
 
-import jakarta.validation.constraints.NotNull;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
 
 import java.time.ZonedDateTime;
+import java.util.Objects;
 import java.util.Optional;
 import java.util.UUID;
 
@@ -16,19 +16,24 @@ import java.util.UUID;
 @Builder
 public class UtbetaldAllmanErsattningsrad
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
-    @NotNull
     private Ersattningstyp ersattningstyp;
-    @NotNull
     private ZonedDateTime from;
     private ZonedDateTime tom;
-    @NotNull
     private Double belopp;
-    @NotNull
     private UtbetaldAllmanErsattning tillhorUtbetaldAllmanErsattning;
+
+    public UtbetaldAllmanErsattningsrad(UUID id, int version, Ersattningstyp ersattningstyp, ZonedDateTime from, ZonedDateTime tom, Double belopp, UtbetaldAllmanErsattning tillhorUtbetaldAllmanErsattning)
+    {
+       this.id = Objects.requireNonNull(id, "id can't be null");
+       this.version = version;
+       this.ersattningstyp = Objects.requireNonNull(ersattningstyp, "ersattningstyp can't be null");
+       this.from = Objects.requireNonNull(from, "from can't be null");
+       this.tom = tom;
+       this.belopp = Objects.requireNonNull(belopp, "belopp can't be null");
+       this.tillhorUtbetaldAllmanErsattning = Objects.requireNonNull(tillhorUtbetaldAllmanErsattning, "tillhorUtbetaldAllmanErsattning can't be null");
+    }
 
     public Optional<ZonedDateTime> getTom()
     {

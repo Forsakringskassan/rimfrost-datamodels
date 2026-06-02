@@ -1,7 +1,5 @@
 package se.fk.mimer.datamodel.produkt;
 
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.NotNull;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Getter;
@@ -10,27 +8,38 @@ import lombok.extern.jackson.Jacksonized;
 import se.fk.mimer.datamodel.organisation.Organisationsenhet;
 import se.fk.mimer.datamodel.referensdata.forman.Produkttyper;
 
+import java.util.Objects;
+import java.util.Optional;
 import java.util.UUID;
 
 @Jacksonized
-@AllArgsConstructor
 @Getter
 @Setter
 @Builder
 public class Produkt
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
-    @NotNull
     private Produkttyper produkttyp;
-    @NotNull
-    @NotBlank
     private String produktnamn;
-    @NotNull
-    @NotBlank
     private String beskrivning;
-    @NotNull
     private Organisationsenhet tillhorOrganisationsenhet;
+
+    public Produkt(UUID id, int version, Produkttyper produkttyp, String produktnamn, String beskrivning, Organisationsenhet tillhorOrganisationsenhet)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be blank");
+        this.version =version;
+        this.produkttyp = Objects.requireNonNull(produkttyp, "produkttyp can't be null");
+        this.produktnamn = Objects.requireNonNull(produktnamn, "produktnamn can't be null");
+        if(produktnamn.isBlank())
+        {
+            throw new IllegalArgumentException("produktnamn can't be blank");
+        }
+        this.beskrivning = Objects.requireNonNull(beskrivning, "beskrivning can't be null");
+        if(beskrivning.isBlank())
+        {
+            throw new IllegalArgumentException("beskrivning can't be blank");
+        }
+        this.tillhorOrganisationsenhet = Objects.requireNonNull(tillhorOrganisationsenhet, "tillhorOrganisationsenhet can't be null");
+    }
 }

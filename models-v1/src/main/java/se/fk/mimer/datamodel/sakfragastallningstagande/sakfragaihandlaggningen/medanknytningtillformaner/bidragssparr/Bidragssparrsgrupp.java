@@ -1,9 +1,5 @@
 package se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.medanknytningtillformaner.bidragssparr;
 
-import jakarta.validation.constraints.Min;
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.NotEmpty;
-import jakarta.validation.constraints.NotNull;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
@@ -13,6 +9,7 @@ import se.fk.mimer.datamodel.organisation.Organisationsenhet;
 import se.fk.mimer.datamodel.referensdata.formansspecifik.bidragssparr.Bsptyper;
 
 import java.util.List;
+import java.util.Objects;
 import java.util.UUID;
 
 @Jacksonized
@@ -21,21 +18,34 @@ import java.util.UUID;
 @Builder
 public class Bidragssparrsgrupp
 {
-    @NotNull
     private UUID id;
-    @NotNull
-    @Min(1)
     private int version;
-    @NotNull
-    @NotBlank
     private String bspnamn;
-    @NotNull
     private String beskrivning;
-    @NotNull
     private Organisationsenhet tillhorOrganisationsenhet;
-    @NotNull
-    @NotEmpty
     private List<Sakfragetyp> avserSakfragetyperna;
-    @NotNull
     private Bsptyper bspgrupp;
+
+    public Bidragssparrsgrupp(UUID id, int version, String bspnamn, String beskrivning, Organisationsenhet tillhorOrganisationsenhet, List<Sakfragetyp> avserSakfragetyperna, Bsptyper bspgrupp)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.version = version;
+        if(version < 1)
+        {
+            throw new IllegalArgumentException("version can't be less than 1");
+        }
+        this.bspnamn = Objects.requireNonNull(bspnamn, "bspnamn can't be null");
+        if(bspnamn.isBlank())
+        {
+            throw new IllegalArgumentException("bspnamn can't be blank");
+        }
+        this.beskrivning = Objects.requireNonNull(beskrivning, "beskrivning can't be null");
+        this.tillhorOrganisationsenhet = Objects.requireNonNull(tillhorOrganisationsenhet, "tillhorOrganisationsenhet can't be null");
+        this.avserSakfragetyperna = Objects.requireNonNull(avserSakfragetyperna, "avserSakfragetyperna can't be null");
+        if(avserSakfragetyperna.isEmpty())
+        {
+            throw new IllegalArgumentException("avserSakfragetyperna can't be empty");
+        }
+        this.bspgrupp = Objects.requireNonNull(bspgrupp, "bspgrupp can't be null");
+    }
 }

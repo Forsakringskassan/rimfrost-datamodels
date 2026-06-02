@@ -1,12 +1,12 @@
 package se.fk.mimer.datamodel.organisation;
 
-import jakarta.validation.constraints.NotNull;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
 import se.fk.mimer.datamodel.referensdata.organisation.JuridiskFormkodKoder;
 
+import java.util.Objects;
 import java.util.UUID;
 
 @Jacksonized
@@ -15,10 +15,14 @@ import java.util.UUID;
 @Builder
 public class JuridiskFormkod
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
-    @NotNull
     private JuridiskFormkodKoder kod;
+
+    public JuridiskFormkod(UUID id, int version, JuridiskFormkodKoder kod)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.version = version;
+        this.kod = Objects.requireNonNull(kod, "kod can't be null");
+    }
 }

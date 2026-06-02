@@ -1,6 +1,5 @@
 package se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.somgerrattentill.ersattning;
 
-import jakarta.validation.constraints.NotNull;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
@@ -10,10 +9,13 @@ import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.S
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.somgerrattentill.Beloppstyp;
 import se.fk.mimer.datamodel.Berakningsgrunder;
 
-import java.util.Collection;
+import java.util.Objects;
 import java.util.List;
-import java.util.Optional;
 import java.util.UUID;
+import java.util.Collection;
+import java.util.Optional;
+
+
 
 @Jacksonized
 @Getter
@@ -22,18 +24,22 @@ import java.util.UUID;
 public class Ersattning extends SakfragaIHandlaggningen
 {
 
-    @NotNull
     private Double ersattningsBelopp;
-    @NotNull
     private Beloppstyp beloppsTyp;
-    @NotNull
     private Periodisering periodisering;
-    @NotNull
     private int omfattningProcent;
-    @NotNull
     private List<Ersattning> samordnasMedErsattningar;
-    @NotNull
     private List<Berakningsgrund> berakningsgrunder;
+
+    public Ersattning(Double ersattningsBelopp, Beloppstyp beloppsTyp, Periodisering periodisering, int omfattningProcent, List<Ersattning> samordnasMedErsattningar, List<Berakningsgrund> berakningsgrunder)
+    {
+        this.ersattningsBelopp = Objects.requireNonNull(ersattningsBelopp, "ersattningsBelopp can't be null");
+        this.beloppsTyp = Objects.requireNonNull(beloppsTyp, "beloppsTyp can't be null");
+        this.periodisering = Objects.requireNonNull(periodisering, "periodisering can't be null");
+        this.omfattningProcent = omfattningProcent;
+        this.samordnasMedErsattningar = Objects.requireNonNull(samordnasMedErsattningar, "samordnasMedErsattningar can't be null");
+        this.berakningsgrunder = Objects.requireNonNull(berakningsgrunder, "berakningsgrunder can't be null");
+    }
 
     public void addBerakningsgrund( Berakningsgrunder berakningsgrund )
     {

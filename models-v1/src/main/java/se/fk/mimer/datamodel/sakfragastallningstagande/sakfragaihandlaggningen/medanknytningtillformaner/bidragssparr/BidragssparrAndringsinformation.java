@@ -1,12 +1,11 @@
 package se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.medanknytningtillformaner.bidragssparr;
 
-import jakarta.validation.constraints.Min;
-import jakarta.validation.constraints.NotNull;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
 
+import java.util.Objects;
 import java.util.UUID;
 
 @Jacksonized
@@ -15,25 +14,38 @@ import java.util.UUID;
 @Builder
 public class BidragssparrAndringsinformation
 {
-    @NotNull
     private UUID id;
-    @NotNull
-    @Min(1)
     private int version;
-    @NotNull
     private UUID avserBidragssparr;
-    @NotNull
-    @Min(1)
     private int bidragssparrVersion;
-    @NotNull
     private UUID avserYrkande;
-    @NotNull
-    @Min(1)
     private int yrkandeVersion;
-    @NotNull
     private String andringstyp;
-    @NotNull
     private String andringsutfall;
-    @NotNull
     private String formansarendeId;
+
+    public BidragssparrAndringsinformation(UUID id, int version, UUID avserBidragssparr, int bidragssparrVersion, UUID avserYrkande, int yrkandeVersion ,String andringstyp, String andringsutfall, String formansarendeId)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.version = version;
+        if(version < 1)
+        {
+            throw new IllegalArgumentException("version can't be less than 1");
+        }
+        this.avserBidragssparr = Objects.requireNonNull(avserBidragssparr, "avserBidragssparr can't be null");
+        this.bidragssparrVersion = bidragssparrVersion;
+        if(bidragssparrVersion < 1)
+        {
+            throw new IllegalArgumentException("bidragssparrVersion can't be less than 1");
+        }
+        this.avserYrkande = Objects.requireNonNull(avserYrkande, "avserYrkande can't be null");
+        this.yrkandeVersion = yrkandeVersion;
+        if(yrkandeVersion < 1)
+        {
+            throw new IllegalArgumentException("yrkandeVersion can't be less than 1");
+        }
+        this.andringstyp = Objects.requireNonNull(andringstyp, "andringstyp can't be null");
+        this.andringsutfall = Objects.requireNonNull(andringsutfall, "andringsutfall can't be null");
+        this.formansarendeId = Objects.requireNonNull(formansarendeId, "formansarendeId can't be null");
+    }
 }

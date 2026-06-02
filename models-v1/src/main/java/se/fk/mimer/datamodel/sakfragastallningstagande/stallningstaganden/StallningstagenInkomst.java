@@ -1,6 +1,5 @@
 package se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden;
 
-import jakarta.validation.constraints.NotNull;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
@@ -10,6 +9,7 @@ import se.fk.mimer.datamodel.inkomst.Inkomst;
 
 import java.time.ZonedDateTime;
 import java.util.Collection;
+import java.util.Objects;
 
 @Jacksonized
 @Getter
@@ -17,18 +17,22 @@ import java.util.Collection;
 @SuperBuilder
 public class StallningstagenInkomst extends StallningstagandeIHandlaggningen
 {
-    @NotNull
     private StallningstagnaInkomsttyper bedomdInkomstTyp;
-    @NotNull
     private Double bedomdInkomstBelopp;
-    @NotNull
     private ZonedDateTime bedomdInkomstDatum;
-    @NotNull
     private ZonedDateTime bedomdInkomstFrom;
-    @NotNull
     private ZonedDateTime bedomdInkomstTom;
-    @NotNull
     private Periodisering periodisering;
-    @NotNull
     private Collection<Inkomst> avserInkomst;
+
+    public StallningstagenInkomst(StallningstagnaInkomsttyper bedomdInkomstTyp, Double bedomdInkomstBelopp, ZonedDateTime bedomdInkomstDatum, ZonedDateTime bedomdInkomstFrom, ZonedDateTime bedomdInkomstTom, Periodisering periodisering, Collection<Inkomst> avserInkomst)
+    {
+        this.bedomdInkomstTyp = Objects.requireNonNull(bedomdInkomstTyp, "bedomdInkomstTyp can't be null");
+        this.bedomdInkomstBelopp = Objects.requireNonNull(bedomdInkomstBelopp, "bedomdInkomstBelopp can't be null");
+        this.bedomdInkomstDatum = Objects.requireNonNull(bedomdInkomstDatum, "bedomdInkomstDatum can't be null");
+        this.bedomdInkomstFrom = Objects.requireNonNull(bedomdInkomstFrom, "bedomdInkomstFrom can't be null");
+        this.bedomdInkomstTom = Objects.requireNonNull(bedomdInkomstTom, "bedomdInkomstTom can't be null");
+        this.periodisering = Objects.requireNonNull(periodisering, "periodisering can't be null");
+        this.avserInkomst = Objects.requireNonNull(avserInkomst, "avserInkomst can't be null");
+    }
 }

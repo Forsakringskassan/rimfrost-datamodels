@@ -1,10 +1,11 @@
 package se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden;
 
-import jakarta.validation.constraints.NotNull;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
 import lombok.extern.jackson.Jacksonized;
+
+import java.util.Objects;
 
 @Jacksonized
 @Getter
@@ -12,8 +13,12 @@ import lombok.extern.jackson.Jacksonized;
 @SuperBuilder
 public class StallningstagenBosattningOchEllerArbeteISverige extends StallningstagandeIHandlaggningen
 {
-    @NotNull
     private Boolean bosatt;
-    @NotNull
     private Boolean arbetar;
+
+    public StallningstagenBosattningOchEllerArbeteISverige(Boolean bosatt, Boolean arbetar)
+    {
+        this.bosatt = Objects.requireNonNull(bosatt,"bosatt can't be null");
+        this.arbetar = Objects.requireNonNull(arbetar,"arbetar can't be null");
+    }
 }

@@ -1,6 +1,5 @@
 package se.fk.mimer.datamodel.inkomst.anstallning;
 
-import jakarta.validation.constraints.NotNull;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
@@ -10,6 +9,7 @@ import se.fk.mimer.datamodel.organisation.Organisation;
 import se.fk.mimer.datamodel.person.FysiskPerson;
 
 import java.time.ZonedDateTime;
+import java.util.Objects;
 import java.util.Optional;
 import java.util.UUID;
 
@@ -19,21 +19,23 @@ import java.util.UUID;
 @SuperBuilder
 public class Anstallning
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
-    @NotNull
     private int anstallninggradProcent;
-    @NotNull
     private ZonedDateTime forstaAnstallningsdag;
     private ZonedDateTime sistaAnstallningsdag;
-    @NotNull
     private Organisation harAvtalMedOrganisation;
-    @NotNull
     private FysiskPerson avserFysiskPerson;
-    @NotNull
     private Yrkesroll avserRoll;
+
+    public Anstallning(UUID id, ZonedDateTime forstaAnstallningsdag, Organisation harAvtalMedOrganisation, FysiskPerson avserFysiskPerson, Yrkesroll avserRoll)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.forstaAnstallningsdag = Objects.requireNonNull(forstaAnstallningsdag, "forstaAnstallningsdag can't be null");
+        this.harAvtalMedOrganisation = Objects.requireNonNull(harAvtalMedOrganisation, "harAvtalMedOrganisation can't be null");
+        this.avserFysiskPerson = Objects.requireNonNull(avserFysiskPerson, "avserFysiskPerson can't be null");
+        this.avserRoll = Objects.requireNonNull(avserRoll, "avserRoll can't be null");
+    }
 
     public Optional<ZonedDateTime> getSistaAnstallningsdag()
     {

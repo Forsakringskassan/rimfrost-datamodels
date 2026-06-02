@@ -5,15 +5,9 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.SerializationFeature;
 import com.fasterxml.jackson.datatype.jdk8.Jdk8Module;
 import com.fasterxml.jackson.datatype.jsr310.JavaTimeModule;
-import jakarta.enterprise.inject.Produces;
-import jakarta.inject.Singleton;
-import jakarta.ws.rs.ext.Provider;
 
-@Singleton
-@Provider
 public class ObjectMapperProducer
 {
-    @Produces
     public ObjectMapper getObjectMapper()
     {
         return new ObjectMapper()

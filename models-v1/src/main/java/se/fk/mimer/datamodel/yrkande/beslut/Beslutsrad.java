@@ -1,6 +1,5 @@
 package se.fk.mimer.datamodel.yrkande.beslut;
 
-import jakarta.validation.constraints.NotNull;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
@@ -11,6 +10,7 @@ import java.util.Collection;
 import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
+import java.util.Objects;
 
 @Jacksonized
 @Getter
@@ -18,15 +18,22 @@ import java.util.UUID;
 @Builder
 public class Beslutsrad
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
-    @NotNull
     private List<SakfragaStallningstagande> avserSakfragaStallningstaganden;
     private Beslutstyp beslutstyp;
     private Beslutsutfallstyp beslutsutfall;
     private Avslutstyp avslutstyp;
+
+    public Beslutsrad(UUID id, int version , List<SakfragaStallningstagande> avserSakfragaStallningstaganden, Beslutstyp beslutstyp, Beslutsutfallstyp beslutsutfall, Avslutstyp avslutstyp)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.version = version;
+        this.avserSakfragaStallningstaganden = Objects.requireNonNull(avserSakfragaStallningstaganden, "avserSakfragaStallningstaganden can't be null");
+        this.beslutstyp = beslutstyp;
+        this.beslutsutfall = beslutsutfall;
+        this.avslutstyp = avslutstyp;
+    }
 
     public Optional<Beslutstyp> getBeslutstyp()
     {

@@ -1,17 +1,19 @@
 package se.fk.mimer.datamodel.inkomst.anstallning;
 
-import jakarta.validation.constraints.NotNull;
-
+import java.util.Objects;
 import java.util.UUID;
 
 public class AvtaladLoneforman
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
-    @NotNull
     private AvtaladLoneformanstyp typAvLoneforman;
-    @NotNull
     private Anstallning gallerForAnstallning;
+
+    public AvtaladLoneforman(UUID id, AvtaladLoneformanstyp typAvLoneforman,  Anstallning gallerForAnstallning)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.typAvLoneforman = Objects.requireNonNull(typAvLoneforman, "typAvLoneforman can't be null");
+        this.gallerForAnstallning = Objects.requireNonNull(gallerForAnstallning, "gallerForAnstallning can't be null");
+    }
 }

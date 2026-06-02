@@ -1,13 +1,12 @@
 package se.fk.mimer.datamodel.regel;
 
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.NotNull;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
 import lombok.extern.jackson.Jacksonized;
 
 import java.time.ZonedDateTime;
+import java.util.Objects;
 
 @Jacksonized
 @Getter
@@ -15,27 +14,53 @@ import java.time.ZonedDateTime;
 @SuperBuilder
 public class ParagrafArtikel extends Lagrum
 {
-    @NotNull
-    @NotBlank
+    public ParagrafArtikel( String individId, String paragrafArtikelId, String paragrafArtikelnamn,
+                            String paragrafBeskrivning, String avdelningNamn, String underavdelningNamn,
+                            String rubrik, String underrubrik, String referensTillAnnanForfattning,
+                            ZonedDateTime paragrafGiltigFrom, ZonedDateTime paragrafGiltigTom )
+    {
+        super( individId );
+        this.paragrafArtikelId = Objects.requireNonNull(paragrafArtikelId, "paragrafArtikelId, can't be null");
+        if(paragrafArtikelId.isBlank())
+        {
+            throw new IllegalArgumentException("paragrafArtikelId can't be blank");
+        }
+        this.paragrafArtikelNamn = Objects.requireNonNull(paragrafArtikelNamn, "paragrafArtikelNamn, can't be null");
+        if(paragrafArtikelNamn.isBlank())
+        {
+            throw new IllegalArgumentException("paragrafArtikelNamn can't be blank");
+        }
+        this.paragraBeskrivning = Objects.requireNonNull(paragraBeskrivning, "paragraBeskrivning, can't be null");
+        if(paragraBeskrivning.isBlank())
+        {
+            throw new IllegalArgumentException("paragraBeskrivning can't be blank");
+        }
+        this.avdelningNamn = Objects.requireNonNull(avdelningNamn, "avdelningNamn, can't be null");
+        if(avdelningNamn.isBlank())
+        {
+            throw new IllegalArgumentException("avdelningNamn can't be blank");
+        }
+        this.rubrik = Objects.requireNonNull(rubrik, "rubrik, can't be null");
+        if(rubrik.isBlank())
+        {
+            throw new IllegalArgumentException("rubrik can't be blank");
+        }
+        this.referensTillAnnanForfattning = Objects.requireNonNull(referensTillAnnanForfattning, "referensTillAnnanForfattning, can't be null");
+        if(referensTillAnnanForfattning.isBlank())
+        {
+            throw new IllegalArgumentException("referensTillAnnanForfattning can't be blank");
+        }
+        this.paragrafGiltigFrom = Objects.requireNonNull(paragrafGiltigFrom, "paragrafGiltigFrom, can't be null");
+
+    }
     private String paragrafArtikelId;
-    @NotNull
-    @NotBlank
     private String paragrafArtikelNamn;
-    @NotNull
-    @NotBlank
     private String paragraBeskrivning;
-    @NotNull
-    @NotBlank
     private String avdelningNamn;
     private String underavdelningNamn;
-    @NotNull
-    @NotBlank
     private String rubrik;
     private String underrubrik;
-    @NotNull
-    @NotBlank
     private String referensTillAnnanForfattning;
-    @NotNull
     private ZonedDateTime paragrafGiltigFrom;
     private ZonedDateTime paragrafGiltigTom;
 }

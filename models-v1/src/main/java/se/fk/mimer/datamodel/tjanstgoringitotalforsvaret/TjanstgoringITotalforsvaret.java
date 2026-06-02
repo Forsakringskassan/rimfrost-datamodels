@@ -1,6 +1,5 @@
 package se.fk.mimer.datamodel.tjanstgoringitotalforsvaret;
 
-import jakarta.validation.constraints.NotNull;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
@@ -9,6 +8,7 @@ import se.fk.mimer.datamodel.organisation.Organisationsenhet;
 import se.fk.mimer.datamodel.person.FysiskPerson;
 
 import java.time.ZonedDateTime;
+import java.util.Objects;
 import java.util.Optional;
 import java.util.UUID;
 
@@ -18,22 +18,30 @@ import java.util.UUID;
 @Builder
 public class TjanstgoringITotalforsvaret
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
-    @NotNull
     private FysiskPerson avserPerson;
     private TjanstgoringITotalforsvaret ersatterTjanstgoringITotalforsvaret;
     private TjanstgoringITotalforsvaretTyp typAvTjanstgoringITotalforsvaret;
     private PlikttypForTjanstgoringITotalforsvaret plikttypForTjanstgoringITotalforsvaret;
     private TjanstgoringsstatusForTjanstgoringITotalforsvaret tjanstgoringsstatusForTjanstgoringITotalforsvaret;
-    @NotNull
     private ZonedDateTime tjanstgoringFrom;
-    @NotNull
     private ZonedDateTime tjanstgoringTom;
-    @NotNull
     private Organisationsenhet avserOrganisationsenhet;
+
+    public TjanstgoringITotalforsvaret(UUID id, int version,  FysiskPerson avserPerson, TjanstgoringITotalforsvaret ersatterTjanstgoringITotalforsvaret, TjanstgoringITotalforsvaretTyp typAvTjanstgoringITotalforsvaret, PlikttypForTjanstgoringITotalforsvaret plikttypForTjanstgoringITotalforsvaret, TjanstgoringsstatusForTjanstgoringITotalforsvaret tjanstgoringsstatusForTjanstgoringITotalforsvaret, ZonedDateTime tjanstgoringFrom, ZonedDateTime tjanstgoringTom, Organisationsenhet avserOrganisationsenhet)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be blank");
+        this.version = version;
+        this.avserPerson = Objects.requireNonNull(avserPerson, "avserPerson can't be blank");
+        this.ersatterTjanstgoringITotalforsvaret = ersatterTjanstgoringITotalforsvaret;
+        this.typAvTjanstgoringITotalforsvaret = typAvTjanstgoringITotalforsvaret;
+        this.plikttypForTjanstgoringITotalforsvaret = plikttypForTjanstgoringITotalforsvaret;
+        this.tjanstgoringsstatusForTjanstgoringITotalforsvaret = tjanstgoringsstatusForTjanstgoringITotalforsvaret;
+        this.tjanstgoringFrom = Objects.requireNonNull(tjanstgoringFrom, "tjanstgoringFrom can't be blank");
+        this.tjanstgoringTom = Objects.requireNonNull(tjanstgoringTom, "tjanstgoringTom can't be blank");
+        this.avserOrganisationsenhet = Objects.requireNonNull(avserOrganisationsenhet, "avserOrganisationsenhet can't be blank");
+    }
 
     public Optional<TjanstgoringITotalforsvaret> getTjanstgoringITotalforsvaret()
     {

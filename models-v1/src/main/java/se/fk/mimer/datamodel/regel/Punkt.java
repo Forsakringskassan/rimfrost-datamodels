@@ -1,11 +1,11 @@
 package se.fk.mimer.datamodel.regel;
 
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.NotNull;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
 import lombok.extern.jackson.Jacksonized;
+
+import java.util.Objects;
 
 @Jacksonized
 @Getter
@@ -13,13 +13,26 @@ import lombok.extern.jackson.Jacksonized;
 @SuperBuilder
 public class Punkt extends Lagrum
 {
-    @NotNull
-    @NotBlank
+    public Punkt( String individId, String punktSekvens, String punktBeskrivning, String referensTillAnnanForfattning )
+    {
+        super( individId );
+        this.punktSekvens = Objects.requireNonNull(punktSekvens, "punktSekvens can't be null");
+        if(punktSekvens.isBlank())
+        {
+            throw new IllegalArgumentException("punktSekvens can't be blank");
+        }
+        this.punktBeskrivning = Objects.requireNonNull(punktBeskrivning, "punktBeskrivning can't be null");
+        if(punktBeskrivning.isBlank())
+        {
+            throw new IllegalArgumentException("punktBeskrivning can't be blank");
+        }
+        this.referensTillAnnanForfattning = Objects.requireNonNull(referensTillAnnanForfattning, "referensTillAnnanForfattning can't be null");
+        if(referensTillAnnanForfattning.isBlank())
+        {
+            throw new IllegalArgumentException("referensTillAnnanForfattning can't be blank");
+        }
+    }
     private String punktSekvens;
-    @NotNull
-    @NotBlank
     private String punktBeskrivning;
-    @NotNull
-    @NotBlank
     private String referensTillAnnanForfattning;
 }

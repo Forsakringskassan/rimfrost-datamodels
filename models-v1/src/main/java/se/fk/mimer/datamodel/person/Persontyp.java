@@ -1,6 +1,5 @@
 package se.fk.mimer.datamodel.person;
 
-import jakarta.validation.constraints.NotNull;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
@@ -8,6 +7,7 @@ import lombok.extern.jackson.Jacksonized;
 import se.fk.mimer.datamodel.IDTyp;
 import se.fk.mimer.datamodel.organisation.Organisation;
 
+import java.util.Objects;
 import java.util.Optional;
 import java.util.UUID;
 
@@ -17,17 +17,24 @@ import java.util.UUID;
 @Builder
 public class Persontyp
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
-    @NotNull
     private IDTyp idTyp;
-    @NotNull
     private Individ arEnIndivid;
     private Organisation juridiskPersonForOrganisation;
     private FysiskPerson fysiskPerson;
     private EnskildNaringsidkare enskildNaringsidkare;
+
+    public Persontyp(UUID id, int version, IDTyp idTyp, Individ arEnIndivid, Organisation juridiskPersonForOrganisation, FysiskPerson fysiskPerson,  EnskildNaringsidkare enskildNaringsidkare)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.version = version;
+        this.idTyp = Objects.requireNonNull(idTyp, "idTyp can't be null");
+        this.arEnIndivid = Objects.requireNonNull(arEnIndivid, "arEnIndivid can't be null");
+        this.juridiskPersonForOrganisation = juridiskPersonForOrganisation;
+        this.fysiskPerson = fysiskPerson;
+        this.enskildNaringsidkare = enskildNaringsidkare;
+    }
 
     public Optional<Organisation> getJuridiskPersonForOrganisation()
     {
@@ -39,8 +46,5 @@ public class Persontyp
         return Optional.ofNullable( fysiskPerson );
     }
 
-    public Optional<EnskildNaringsidkare> getEnskildNaringsidkare()
-    {
-        return Optional.ofNullable( enskildNaringsidkare );
-    }
+
 }

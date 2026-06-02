@@ -1,11 +1,11 @@
 package se.fk.mimer.datamodel;
 
-import jakarta.validation.constraints.NotNull;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
 
+import java.util.Objects;
 import java.util.UUID;
 
 @Jacksonized
@@ -14,10 +14,14 @@ import java.util.UUID;
 @Builder
 public class Berakningsgrunder
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
-    @NotNull
     private se.fk.mimer.datamodel.referensdata.sakfraga.somgerrattentill.Berakningsgrunder berakningsgrunder;
+
+    public Berakningsgrunder(UUID id, int version, se.fk.mimer.datamodel.referensdata.sakfraga.somgerrattentill.Berakningsgrunder berakningsgrunder)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.version = version;
+        this.berakningsgrunder = Objects.requireNonNull(berakningsgrunder, "berakningsgrunder can't be null");
+    }
 }

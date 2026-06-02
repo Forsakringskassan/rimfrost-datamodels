@@ -6,7 +6,13 @@ import se.fk.mimer.codec.jsonld.builder.NodeTraverser;
 import java.lang.reflect.Field;
 import java.lang.reflect.ParameterizedType;
 import java.lang.reflect.Type;
-import java.util.*;
+import java.util.Collection;
+import java.util.List;
+import java.util.Map;
+import java.util.HashMap;
+import java.util.ArrayList;
+import java.util.Arrays;
+
 
 /**
  * Bygger en mappning från JSON-fältnamn -> Java klass via reflektion.

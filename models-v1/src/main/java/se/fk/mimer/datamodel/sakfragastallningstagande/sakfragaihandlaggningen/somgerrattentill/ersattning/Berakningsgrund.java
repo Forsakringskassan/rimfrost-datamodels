@@ -1,7 +1,5 @@
 package se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.somgerrattentill.ersattning;
 
-import jakarta.validation.constraints.Min;
-import jakarta.validation.constraints.NotNull;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
@@ -10,19 +8,30 @@ import se.fk.mimer.datamodel.Berakningsgrunder;
 
 import java.util.UUID;
 
+import java.util.Objects;
+
 @Jacksonized
 @Getter
 @Setter
 @Builder
 public class Berakningsgrund
 {
-    @NotNull
     private UUID id;
-    @NotNull
-    @Min(1)
     private int version;
-    @NotNull
     private Berakningsgrunder berakningsgrunder;
+
+
+    public Berakningsgrund(UUID id, int version, Berakningsgrunder berakningsgrunder )
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.version = version;
+        if(version < 1)
+        {
+            throw new IllegalArgumentException("version can't be less than 1");
+        }
+        this.berakningsgrunder = Objects.requireNonNull(berakningsgrunder,"berakningsgrunder can't be null");
+    }
+
 
     public String getVarde()
     {

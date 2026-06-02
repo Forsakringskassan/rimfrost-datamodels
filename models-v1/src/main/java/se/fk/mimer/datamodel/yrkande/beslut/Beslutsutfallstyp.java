@@ -1,6 +1,5 @@
 package se.fk.mimer.datamodel.yrkande.beslut;
 
-import jakarta.validation.constraints.NotNull;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Getter;
@@ -8,6 +7,7 @@ import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
 import se.fk.mimer.datamodel.referensdata.yrkande.beslut.Beslutsutfall;
 
+import java.util.Objects;
 import java.util.UUID;
 
 @Jacksonized
@@ -17,10 +17,13 @@ import java.util.UUID;
 @Builder
 public class Beslutsutfallstyp
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
-    @NotNull
     private Beslutsutfall beslutsutfall;
+
+    public Beslutsutfallstyp(UUID id, Beslutsutfall beslutsutfall)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.beslutsutfall = Objects.requireNonNull(beslutsutfall, "beslutsutfall can't be null");
+    }
 }

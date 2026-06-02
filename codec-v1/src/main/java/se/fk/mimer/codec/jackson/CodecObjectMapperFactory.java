@@ -4,7 +4,6 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.SerializationFeature;
 import com.fasterxml.jackson.databind.module.SimpleModule;
 import com.fasterxml.jackson.datatype.jdk8.Jdk8Module;
-import com.fasterxml.jackson.datatype.jsr310.JavaTimeModule;
 import lombok.RequiredArgsConstructor;
 import se.fk.mimer.codec.jackson.deserializers.ZonedDateTimeDeserializer;
 import se.fk.mimer.codec.registry.TypeRegistry;
@@ -35,7 +34,7 @@ public class CodecObjectMapperFactory
         ObjectMapper mapper = new ObjectMapper();
 
         // Java time (Instant, LocalDat, ZonedDateTime, etc.)
-        mapper.registerModule( new JavaTimeModule() );
+        mapper.findAndRegisterModules();
 
         // Support Optional<T>
         mapper.registerModule( new Jdk8Module() );

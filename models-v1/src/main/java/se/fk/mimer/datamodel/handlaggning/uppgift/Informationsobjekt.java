@@ -1,10 +1,12 @@
 package se.fk.mimer.datamodel.handlaggning.uppgift;
 
-import jakarta.validation.constraints.NotNull;
+import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
+
+import java.util.Objects;
 
 @Jacksonized
 @Getter
@@ -12,8 +14,12 @@ import lombok.extern.jackson.Jacksonized;
 @Builder
 public class Informationsobjekt
 {
-    @NotNull
     private String id;
-    @NotNull
     private int version;
+
+    public Informationsobjekt(String id, int version)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.version = version;
+    }
 }

@@ -1,7 +1,5 @@
 package se.fk.mimer.datamodel;
 
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.NotNull;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
@@ -11,6 +9,7 @@ import se.fk.mimer.datamodel.referensdata.IDTyper;
 
 import java.util.Optional;
 import java.util.UUID;
+import java.util.Objects;
 
 @Jacksonized
 @Getter
@@ -18,14 +17,9 @@ import java.util.UUID;
 @Builder
 public class IDTyp
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
-    @NotNull
     private IDTyper idTyp;
-    @NotNull
-    @NotBlank
     private String varde;
     private Organisation avserOrganisation;
 
@@ -33,4 +27,17 @@ public class IDTyp
     {
         return Optional.ofNullable( avserOrganisation );
     }
+    public IDTyp(UUID id, int version, IDTyper idTyp,String varde, Organisation avserOrganisation)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.version = version;
+        this.idTyp = Objects.requireNonNull(idTyp, "idTyp can't be null");
+        this.varde = Objects.requireNonNull(varde, "varde can't be null");
+        if (varde.isBlank()) {
+            throw new IllegalArgumentException("varde can't be blank");
+        }
+        this.avserOrganisation = avserOrganisation;
+    }
+
+
 }

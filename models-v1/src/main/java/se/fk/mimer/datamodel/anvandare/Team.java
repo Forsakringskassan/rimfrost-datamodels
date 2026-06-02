@@ -1,12 +1,12 @@
 package se.fk.mimer.datamodel.anvandare;
 
-import jakarta.validation.constraints.NotNull;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
 import se.fk.mimer.datamodel.organisation.Organisationsenhet;
 
+import java.util.Objects;
 import java.util.Optional;
 import java.util.UUID;
 
@@ -16,20 +16,25 @@ import java.util.UUID;
 @Builder
 public class Team
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
     private String namn;
-    @NotNull
     private Teamtyp teamtyp;
-    @NotNull
     private Organisationsenhet tillhorOrganisationsenhet;
-    @NotNull
     private Anvandare kontaktAnvandare;
 
     public Optional<String> getNamn()
     {
         return Optional.ofNullable( namn );
+    }
+
+    public Team(UUID id, int version, String namn, Teamtyp teamtyp, Organisationsenhet tillhorOrganisationsenhet, Anvandare kontaktAnvandare)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.version = version;
+        this.namn = namn;
+        this.teamtyp = Objects.requireNonNull(teamtyp, "teamtyp can't be null");
+        this.tillhorOrganisationsenhet = Objects.requireNonNull(tillhorOrganisationsenhet, "tillhorOrganisationsenhet can't be null");
+        this.kontaktAnvandare = Objects.requireNonNull(kontaktAnvandare, "kontaktAnvandare can't be null");
     }
 }

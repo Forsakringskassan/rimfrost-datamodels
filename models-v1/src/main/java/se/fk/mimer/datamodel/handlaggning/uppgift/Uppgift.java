@@ -1,7 +1,6 @@
 package se.fk.mimer.datamodel.handlaggning.uppgift;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
-import jakarta.validation.constraints.NotNull;
 import lombok.AccessLevel;
 import lombok.Getter;
 import lombok.Setter;
@@ -14,6 +13,7 @@ import java.util.ArrayList;
 import java.util.Collection;
 import java.util.List;
 import java.util.Optional;
+import java.util.Objects;
 
 @Jacksonized
 @Getter
@@ -21,14 +21,10 @@ import java.util.Optional;
 @SuperBuilder
 public class Uppgift extends Basuppgift
 {
-    @NotNull
     private ZonedDateTime planeradTillTS;
     private ZonedDateTime utfordTS;
-    @NotNull
     private Uppgiftsstatustyp uppgiftsstatus;
-    @NotNull
     private FSSAInformationstyp fssaInfo;
-    @NotNull
     private Uppgiftsspecifikation avserUppgiftsspecifikation;
     private String aktivitetId;
     @Setter( AccessLevel.NONE )
@@ -41,6 +37,14 @@ public class Uppgift extends Basuppgift
     @JsonProperty( access = JsonProperty.Access.READ_ONLY)
     private Regelutfall utfall;
 
+    public Uppgift(ZonedDateTime planeradTillTS, Uppgiftsstatustyp uppgiftsstatus, FSSAInformationstyp fssaInfo, Uppgiftsspecifikation avserUppgiftsspecifikation)
+    {
+        this.planeradTillTS = Objects.requireNonNull(planeradTillTS, "planeradTillTS can't be null");
+        this.uppgiftsstatus = Objects.requireNonNull(uppgiftsstatus, "uppgiftsstatus can't be null");
+        this.fssaInfo = Objects.requireNonNull(fssaInfo, "fssaInfo can't be null");
+        this.avserUppgiftsspecifikation = Objects.requireNonNull(avserUppgiftsspecifikation, "avserUppgiftsspecifikation can't be null");
+    }
+
     public Optional<ZonedDateTime> getUtfordTS()
     {
         return Optional.ofNullable( utfordTS );
@@ -51,7 +55,7 @@ public class Uppgift extends Basuppgift
         return Optional.ofNullable( utfall );
     }
 
-    public Optional<String> getAktivitetId()
+    public Optional<String> getAktivitetID()
     {
         return Optional.ofNullable( aktivitetId );
     }

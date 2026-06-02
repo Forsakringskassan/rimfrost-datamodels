@@ -1,4 +1,7 @@
-## 0.3.0
+## 0.3.1
+
+Datum 2026-05-29
+- Tagit bort transitiva beroenden i Codec och Models
 
 Datum: 27-05-2026
 

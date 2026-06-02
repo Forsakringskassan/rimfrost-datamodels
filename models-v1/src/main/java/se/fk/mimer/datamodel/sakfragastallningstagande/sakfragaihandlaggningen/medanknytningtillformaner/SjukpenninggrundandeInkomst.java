@@ -1,6 +1,5 @@
 package se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.medanknytningtillformaner;
 
-import jakarta.validation.constraints.NotNull;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
@@ -11,6 +10,7 @@ import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.S
 
 import java.time.ZonedDateTime;
 import java.util.Collection;
+import java.util.Objects;
 
 @Jacksonized
 @Getter
@@ -18,18 +18,22 @@ import java.util.Collection;
 @SuperBuilder
 public class SjukpenninggrundandeInkomst extends SakfragaIHandlaggningen
 {
-    @NotNull
     private SFBInkomsttyp SFBInkomstTyp;
-    @NotNull
     private Double SFBInkomstBelopp;
-    @NotNull
     private ZonedDateTime SFBInkomstDatum;
-    @NotNull
     private ZonedDateTime SFBInkomstFrom;
-    @NotNull
     private ZonedDateTime SFBInkomstTom;
-    @NotNull
     private Periodisering periodisering;
-    @NotNull
     private Collection<Inkomst> avserInkomst;
+
+    public SjukpenninggrundandeInkomst(SFBInkomsttyp SFBInkomstTyp,Double SFBInkomstBelopp, ZonedDateTime SFBInkomstDatum, ZonedDateTime SFBInkomstFrom, ZonedDateTime SFBInkomstTom, Periodisering periodisering, Collection<Inkomst> avserInkomst)
+    {
+        this.SFBInkomstTyp = Objects.requireNonNull(SFBInkomstTyp,"SFBInkomstTyp can't be null");
+        this.SFBInkomstBelopp = Objects.requireNonNull(SFBInkomstBelopp,"SFBInkomstBelopp can't be null");
+        this.SFBInkomstDatum = Objects.requireNonNull(SFBInkomstDatum,"SFBInkomstDatum can't be null");
+        this.SFBInkomstFrom = Objects.requireNonNull(SFBInkomstFrom,"SFBInkomstFrom can't be null");
+        this.SFBInkomstTom = Objects.requireNonNull(SFBInkomstTom,"SFBInkomstTom can't be null");
+        this.periodisering = Objects.requireNonNull(periodisering,"periodisering can't be null");
+        this.avserInkomst = Objects.requireNonNull(avserInkomst,"avserInkomst can't be null");
+    }
 }

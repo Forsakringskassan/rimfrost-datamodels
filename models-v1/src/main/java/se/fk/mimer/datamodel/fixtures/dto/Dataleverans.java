@@ -1,12 +1,11 @@
 package se.fk.mimer.datamodel.fixtures.dto;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
-import jakarta.validation.Valid;
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.NotNull;
 import lombok.Builder;
 import lombok.Value;
 import lombok.extern.jackson.Jacksonized;
+
+import java.util.Objects;
 
 /**
  * Yttre transportkontrakt för leverans av en förmåns data.
@@ -27,17 +26,18 @@ import lombok.extern.jackson.Jacksonized;
 @JsonInclude(JsonInclude.Include.NON_NULL)
 public class Dataleverans
 {
-    @NotBlank
     String transportVersion;
-
-    @Valid
-    @NotNull
     Metadata metadata;
-
-    @NotBlank
     String payload;
-
     String contentType;
-
     String payloadEncoding;
+
+    public Dataleverans(String transportVersion, Metadata metadata, String payload, String contentType, String payloadEncoding)
+    {
+        this.transportVersion = Objects.requireNonNull(transportVersion, "transportVersion can't be null");
+        this.metadata = Objects.requireNonNull(metadata, "metadata can't be null");
+        this.payload = Objects.requireNonNull(payload, "payload can't be null");
+        this.contentType = contentType;
+        this.payloadEncoding = payloadEncoding;
+    }
 }

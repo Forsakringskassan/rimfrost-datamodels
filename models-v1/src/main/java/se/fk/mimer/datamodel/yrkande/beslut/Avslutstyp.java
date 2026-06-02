@@ -1,6 +1,5 @@
 package se.fk.mimer.datamodel.yrkande.beslut;
 
-import jakarta.validation.constraints.NotNull;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Getter;
@@ -8,6 +7,7 @@ import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
 import se.fk.mimer.datamodel.referensdata.yrkande.beslut.Avslutstyper;
 
+import java.util.Objects;
 import java.util.UUID;
 
 @Jacksonized
@@ -17,10 +17,13 @@ import java.util.UUID;
 @Builder
 public class Avslutstyp
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
-    @NotNull
     private Avslutstyper avslutstyp;
+
+    public Avslutstyp(UUID id, Avslutstyper avslutstyp)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.avslutstyp = Objects.requireNonNull(avslutstyp,"avslutstyp can't be null");
+    }
 }

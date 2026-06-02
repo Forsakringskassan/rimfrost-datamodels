@@ -1,7 +1,5 @@
 package se.fk.mimer.datamodel.yrkande.beslut;
 
-import jakarta.validation.constraints.NotEmpty;
-import jakarta.validation.constraints.NotNull;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
@@ -10,6 +8,7 @@ import se.fk.mimer.datamodel.IDTyp;
 import se.fk.mimer.datamodel.sakfragastallningstagande.SakfragaStallningstagande;
 
 import java.time.ZonedDateTime;
+import java.util.Objects;
 import java.util.Collection;
 import java.util.List;
 import java.util.Optional;
@@ -21,20 +20,22 @@ import java.util.UUID;
 @Builder
 public class Beslut
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
-    @NotNull
     private ZonedDateTime beslutsDatum;
-    @NotNull
     private IDTyp beslutsfattare;
-    @NotNull
-    @NotEmpty
     private List<Beslutsrad> beslutsrader;
 
-    public Beslutsrad addBeslutsrad( UUID id, int version,
-                                     Collection<SakfragaStallningstagande> avserSakfragastallningstaganden )
+    public Beslut(UUID id, int version, ZonedDateTime beslutsDatum, IDTyp beslutsfattare, List<Beslutsrad> beslutsrader)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.version = version;
+        this.beslutsDatum = Objects.requireNonNull(beslutsDatum, "beslutsDatum can't be null");
+        this.beslutsfattare = Objects.requireNonNull(beslutsfattare, "beslutsfattare can't be null");
+        this.beslutsrader = Objects.requireNonNull(beslutsrader, "beslutsrader can't be null");
+    }
+
+    public Beslutsrad addBeslutsrad( UUID id, int version, Collection<SakfragaStallningstagande> avserSakfragastallningstaganden )
     {
         Beslutsrad rad = Beslutsrad.builder()
                 .id( id )

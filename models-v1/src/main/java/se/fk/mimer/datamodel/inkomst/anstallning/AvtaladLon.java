@@ -1,11 +1,11 @@
 package se.fk.mimer.datamodel.inkomst.anstallning;
 
-import jakarta.validation.constraints.NotNull;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
 
+import java.util.Objects;
 import java.util.UUID;
 
 @Jacksonized
@@ -14,10 +14,14 @@ import java.util.UUID;
 @Builder
 public class AvtaladLon
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
-    @NotNull
     private Anstallning gallerForAnstallning;
+
+    public AvtaladLon(UUID id, int version, Anstallning gallerForAnstallning)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.version = version;
+        this.gallerForAnstallning = Objects.requireNonNull(gallerForAnstallning, "gallerForAnstallning can't be null");
+    }
 }

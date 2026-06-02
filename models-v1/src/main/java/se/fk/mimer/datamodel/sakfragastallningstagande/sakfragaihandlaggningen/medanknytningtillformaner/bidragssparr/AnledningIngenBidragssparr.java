@@ -1,6 +1,5 @@
 package se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.medanknytningtillformaner.bidragssparr;
 
-import jakarta.validation.constraints.NotNull;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Getter;
@@ -8,6 +7,7 @@ import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
 import se.fk.mimer.datamodel.referensdata.sakfraga.medanknytningtillformaner.IngenSparrAnledning;
 
+import java.util.Objects;
 import java.util.UUID;
 
 @Jacksonized
@@ -17,10 +17,13 @@ import java.util.UUID;
 @Builder
 public class AnledningIngenBidragssparr
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
-    @NotNull
     private IngenSparrAnledning ingenSparrAnledning;
+
+    public AnledningIngenBidragssparr( UUID id, IngenSparrAnledning ingenSparrAnledning)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.ingenSparrAnledning = Objects.requireNonNull(ingenSparrAnledning, "ingenSparrAnledning can't be null");
+    }
 }

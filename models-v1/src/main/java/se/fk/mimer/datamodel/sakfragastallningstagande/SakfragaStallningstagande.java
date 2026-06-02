@@ -2,7 +2,6 @@ package se.fk.mimer.datamodel.sakfragastallningstagande;
 
 import com.fasterxml.jackson.annotation.JsonSubTypes;
 import com.fasterxml.jackson.annotation.JsonTypeInfo;
-import jakarta.validation.constraints.NotNull;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
@@ -21,6 +20,7 @@ import se.fk.mimer.datamodel.yrkande.Yrkandestatus;
 
 import java.time.ZonedDateTime;
 import java.util.Collection;
+import java.util.Objects;
 import java.util.Optional;
 import java.util.UUID;
 
@@ -46,23 +46,31 @@ import java.util.UUID;
 } )
 public abstract class SakfragaStallningstagande
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
-    @NotNull
     private ZonedDateTime from;
     private ZonedDateTime tom;
-    @NotNull
     private Yrkandestatus yrkandestatus;
-    @NotNull
     private Collection<Persontyp> avserPersontyper;
-    @NotNull
     private UUID faststallsForYrkande;
-    @NotNull
     private Collection<Regel> godkandRegler;
-    @NotNull
     private Collection<Regel> avslagPaGrundAvRegler;
+
+    public SakfragaStallningstagande(UUID id, int version, ZonedDateTime from,ZonedDateTime tom, Yrkandestatus yrkandestatus,Collection<Persontyp> avserPersontyper, UUID faststallsForYrkande, Collection<Regel> godkandRegler, Collection<Regel> avslagPaGrundAvRegler)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.version = version;
+        this.from = Objects.requireNonNull(from, "from can't be null");
+        this.tom = tom;
+        this.yrkandestatus = Objects.requireNonNull(yrkandestatus, "yrkandestatus can't be null");
+        this.avserPersontyper = Objects.requireNonNull(avserPersontyper, "avserPersontyper can't be null");
+        this.faststallsForYrkande = Objects.requireNonNull(faststallsForYrkande, "faststallsForYrkande can't be null");
+        this.godkandRegler = Objects.requireNonNull(godkandRegler, "godkandRegler can't be null");
+        this.avslagPaGrundAvRegler = Objects.requireNonNull(avslagPaGrundAvRegler, "avslagPaGrundAvRegler can't be null");
+    }
+
+    protected SakfragaStallningstagande() {
+    }
 
     public Optional<ZonedDateTime> getTom()
     {

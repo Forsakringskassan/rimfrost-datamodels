@@ -1,18 +1,25 @@
 package se.fk.mimer.datamodel.regel;
 
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.NotNull;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
 import lombok.extern.jackson.Jacksonized;
+
+import java.util.Objects;
 
 @Setter
 @Getter
 @SuperBuilder
 public abstract class Lagrum
 {
-    @NotNull
-    @NotBlank
     private String individId;
+
+    public Lagrum(String individId)
+    {
+        this.individId = Objects.requireNonNull(individId, "individId can't be null");
+        if(individId.isBlank())
+        {
+            throw new IllegalArgumentException("individId can't be blank");
+        }
+    }
 }

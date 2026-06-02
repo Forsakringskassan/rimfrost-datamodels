@@ -1,6 +1,5 @@
 package se.fk.mimer.datamodel.anvandare;
 
-import jakarta.validation.constraints.NotNull;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
@@ -13,6 +12,7 @@ import se.fk.mimer.datamodel.organisation.Organisationsenhet;
 
 import java.util.Collection;
 import java.util.UUID;
+import java.util.Objects;
 
 @Jacksonized
 @Getter
@@ -20,24 +20,29 @@ import java.util.UUID;
 @Builder
 public class Anvandare
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
-    @NotNull
     private IDTyp idTyp;
-    @NotNull
     private Collection<ErbjudnaDatamangder> harErbjudnaDatamangder;
-    @NotNull
     private Collection<ErbjudanDatamangdsgrupper> tillhorErbjudanDatamangdsgrupper;
-    @NotNull
     private Collection<Behorighetsroll> harBehorighetsroll;
-    @NotNull
     private Collection<Behorighetsgrupper> tillhorBehorighetsgrupper;
-    @NotNull
     private Organisationsenhet avserOrganisationsenhet;
-    @NotNull
     private Yrkesroll harYrkesroll;
-    @NotNull
     private Collection<Team> tillhorTeam;
+
+    public Anvandare(UUID id, int version, IDTyp idTyp,Collection<ErbjudnaDatamangder> harErbjudnaDatamangder,
+    Collection<ErbjudanDatamangdsgrupper> tillhorErbjudanDatamangdsgrupper,  Collection<Behorighetsroll> harBehorighetsroll, Collection<Behorighetsgrupper> tillhorBehorighetsgrupper, Organisationsenhet avserOrganisationsenhet, Yrkesroll harYrkesroll,Collection<Team> tillhorTeam)
+    {
+      this.id = Objects.requireNonNull(id, "id can't be null");
+      this.version = version;
+      this.idTyp = Objects.requireNonNull(idTyp, "idTyp can't be null");
+      this.harErbjudnaDatamangder = Objects.requireNonNull(harErbjudnaDatamangder, "harErbjudnaDatamangder can't be null");
+      this.tillhorErbjudanDatamangdsgrupper = Objects.requireNonNull(tillhorErbjudanDatamangdsgrupper, "tillhorErbjudanDatamangdsgrupper can't be null");
+      this.harBehorighetsroll = Objects.requireNonNull(harBehorighetsroll, "harBehorighetsroll can't be null");
+      this.tillhorBehorighetsgrupper = Objects.requireNonNull(tillhorBehorighetsgrupper, "tillhorBehorighetsgrupper can't be null");
+      this.avserOrganisationsenhet = Objects.requireNonNull(avserOrganisationsenhet, "avserOrganisationsenhet can't be null");
+      this.harYrkesroll = Objects.requireNonNull(harYrkesroll, "harYrkesroll can't be null");
+      this.tillhorTeam = Objects.requireNonNull(tillhorTeam, "tillhorTeam can't be null");
+    }
 }

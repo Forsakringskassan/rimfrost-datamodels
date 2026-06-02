@@ -10,25 +10,18 @@ jar {
 }
 
 dependencies {
-    implementation libs.jakartaee.api
-    implementation libs.jackson.databind
     implementation libs.jackson.datatype
-    implementation libs.jackson.core
     implementation libs.jackson.jdk8
-    implementation libs.java.uuid.generator
-
     compileOnly libs.lombok
     annotationProcessor( libs.lombok )
     testCompileOnly libs.lombok
     testAnnotationProcessor( libs.lombok )
 
-    testImplementation platform( libs.junit.bom )
     testImplementation libs.junit.jupiter
-
     testImplementation libs.hibernate.validator
     testImplementation libs.glassfish.expressly
-    testImplementation platform( libs.mockito.bom )
     testImplementation libs.mockito
+    implementation libs.java.uuid.generator
 }
 
 publishing {

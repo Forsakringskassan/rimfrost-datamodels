@@ -1,9 +1,9 @@
 package se.fk.mimer.codec.jackson;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.fasterxml.jackson.datatype.jsr310.JavaTimeModule;
 import org.junit.jupiter.api.Test;
 import se.fk.mimer.datamodel.fixtures.dto.Dataleverans;
+
 
 import java.time.Instant;
 
@@ -13,7 +13,7 @@ import static org.junit.jupiter.api.Assertions.assertInstanceOf;
 class DataleveransJacksonTest
 {
     private final ObjectMapper mapper = new ObjectMapper()
-            .registerModule( new JavaTimeModule() );
+            .findAndRegisterModules();
 
     @Test
     void shouldDeserializeDataleverans() throws Exception {

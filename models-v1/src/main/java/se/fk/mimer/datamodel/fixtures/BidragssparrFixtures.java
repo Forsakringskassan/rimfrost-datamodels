@@ -50,7 +50,6 @@ public class BidragssparrFixtures
                 .utredningId( 1234509876 )
                 .kundid( "1942010144441" )
                 .bidragssparr( true )
-                .feltyp( "Exempelfeltyp" )
                 .forutsattningstyp( "Exempelförutsättningstyp" )
                 .medvetenhetstyp( "Exempelmedvetenhetstyp" )
                 .skalighetstyp( "Exempelskälighetstyp" )

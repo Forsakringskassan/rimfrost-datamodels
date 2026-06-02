@@ -1,6 +1,5 @@
 package se.fk.mimer.datamodel.yrkande;
 
-import jakarta.validation.constraints.NotNull;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Getter;
@@ -8,6 +7,7 @@ import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
 import se.fk.mimer.datamodel.referensdata.yrkande.Avsiktstyper;
 
+import java.util.Objects;
 import java.util.UUID;
 
 @Jacksonized
@@ -17,10 +17,13 @@ import java.util.UUID;
 @Builder
 public class Avsiktstyp
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
-    @NotNull
     private Avsiktstyper avsiktstyp;
+
+    public Avsiktstyp( UUID id,  Avsiktstyper avsiktstyp)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.avsiktstyp = Objects.requireNonNull(avsiktstyp, "avsiktstyp can't be null");
+    }
 }

@@ -1,11 +1,11 @@
 package se.fk.mimer.datamodel.inkomst;
 
-import jakarta.validation.constraints.NotNull;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
 import se.fk.mimer.datamodel.person.FysiskPerson;
 
+import java.util.Objects;
 import java.util.UUID;
 
 @Getter
@@ -13,10 +13,16 @@ import java.util.UUID;
 @SuperBuilder
 public abstract class Inkomst
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
-    @NotNull
     private FysiskPerson avserFysiskPerson;
+
+    public Inkomst(UUID id, FysiskPerson avserFysiskPerson)
+    {
+        this.id = Objects.requireNonNull(id, "in can't be null");
+        this.avserFysiskPerson = Objects.requireNonNull(avserFysiskPerson, "avserFysiskPerson can't be null");
+    }
+
+    protected Inkomst() {
+    }
 }

@@ -69,7 +69,6 @@ public class PersonFixtures
                 .idTyp( createIdTyp() )
                 .arEnIndivid( createIndivid() )
                 .fysiskPerson( createFysiskPerson() )
-                .enskildNaringsidkare( createEnskildNaringsidkare() )
                 .build();
     }
 }

@@ -1,8 +1,6 @@
 package se.fk.mimer.datamodel.produkt.ingang;
 
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.NotEmpty;
-import jakarta.validation.constraints.NotNull;
+import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
@@ -11,6 +9,7 @@ import se.fk.mimer.datamodel.produkt.Produkt;
 import se.fk.mimer.datamodel.referensdata.forman.Ingangstyper;
 
 import java.util.Collection;
+import java.util.Objects;
 import java.util.UUID;
 
 @Jacksonized
@@ -19,16 +18,26 @@ import java.util.UUID;
 @Builder
 public class Ingang
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
-    @NotNull
     private Ingangstyper ingangstyp;
-    @NotNull
-    @NotEmpty
     private Collection<Produkt> tillhorProdukt;
-    @NotNull
-    @NotBlank
     private String beskrivning;
+
+    public Ingang(UUID id, int version, Ingangstyper ingangstyp, Collection<Produkt> tillhorProdukt, String beskrivning)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.version = version;
+        this.ingangstyp = Objects.requireNonNull(ingangstyp, "ingangstyp can't be null");
+        this.tillhorProdukt = Objects.requireNonNull(tillhorProdukt, "tillhorProdukt can't be null");
+        if(tillhorProdukt.isEmpty())
+        {
+            throw new IllegalArgumentException("tillhorProdukt can't be empty");
+        }
+        this.beskrivning = Objects.requireNonNull(beskrivning,"beskrivning can't be null");
+        if(beskrivning.isBlank())
+        {
+            throw new IllegalArgumentException("beskrivning can't be blank");
+        }
+    }
 }

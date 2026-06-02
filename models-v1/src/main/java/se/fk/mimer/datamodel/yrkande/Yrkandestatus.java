@@ -1,6 +1,5 @@
 package se.fk.mimer.datamodel.yrkande;
 
-import jakarta.validation.constraints.NotNull;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Getter;
@@ -8,6 +7,7 @@ import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
 import se.fk.mimer.datamodel.referensdata.yrkande.YrkandeStatus;
 
+import java.util.Objects;
 import java.util.UUID;
 
 @Jacksonized
@@ -17,10 +17,13 @@ import java.util.UUID;
 @Builder
 public class Yrkandestatus
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
-    @NotNull
     private YrkandeStatus status;
+
+    public Yrkandestatus(UUID id, YrkandeStatus status)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.status = Objects.requireNonNull(status, "status can't be null");
+    }
 }

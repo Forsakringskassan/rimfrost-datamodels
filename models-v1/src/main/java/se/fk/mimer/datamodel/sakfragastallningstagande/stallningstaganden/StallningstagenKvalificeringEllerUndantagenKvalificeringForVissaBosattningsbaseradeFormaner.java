@@ -1,10 +1,11 @@
 package se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden;
 
-import jakarta.validation.constraints.NotNull;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
 import lombok.extern.jackson.Jacksonized;
+
+import java.util.Objects;
 
 @Jacksonized
 @Getter
@@ -12,8 +13,12 @@ import lombok.extern.jackson.Jacksonized;
 @SuperBuilder
 public class StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner extends StallningstagandeIHandlaggningen
 {
-    @NotNull
     private Boolean uppfylltKravPaKvalificering;
-    @NotNull
     private Boolean undantagenKravPaKvalificering;
+
+    public StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner(Boolean uppfylltKravPaKvalificering, Boolean undantagenKravPaKvalificering)
+    {
+        this.uppfylltKravPaKvalificering = Objects.requireNonNull(uppfylltKravPaKvalificering, "uppfylltKravPaKvalificering can't be null");
+        this.undantagenKravPaKvalificering = Objects.requireNonNull(undantagenKravPaKvalificering, "undantagenKravPaKvalificering can't be null");
+    }
 }

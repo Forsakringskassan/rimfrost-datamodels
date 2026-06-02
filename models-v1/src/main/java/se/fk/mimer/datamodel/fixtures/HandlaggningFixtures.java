@@ -22,7 +22,7 @@ public class HandlaggningFixtures
                 .id( "123321" )
                 .bpmnUrl( "http://example.com" )
                 .namn( "testSpec" )
-                .beskrivning( "" )
+                .beskrivning( "test" )
                 .build();
     }
 

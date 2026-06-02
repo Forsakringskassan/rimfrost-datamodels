@@ -1,7 +1,5 @@
 package se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.medanknytningtillformaner.bidragssparr;
 
-import jakarta.validation.constraints.Min;
-import jakarta.validation.constraints.NotNull;
 import lombok.AccessLevel;
 import lombok.Getter;
 import lombok.Setter;
@@ -9,6 +7,7 @@ import lombok.experimental.SuperBuilder;
 import lombok.extern.jackson.Jacksonized;
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.SakfragaIHandlaggningen;
 
+import java.util.Objects;
 import java.util.Optional;
 import java.util.UUID;
 
@@ -18,40 +17,57 @@ import java.util.UUID;
 @SuperBuilder
 public class Bidragssparr extends SakfragaIHandlaggningen
 {
-    @NotNull
     private UUID formanssparr;
-    @NotNull
-    @Min(1)
     private int yrkandeVersion;
-    @NotNull
-    @Min(1)
     private long utredningId;
-    @NotNull
     private String kundid;
-    @NotNull
     private boolean bidragssparr;
-    @NotNull
     private Bidragssparrsgrupp bspGrupp;
-    @NotNull
     private String feltyp;
-    @NotNull
     private String forutsattningstyp;
-    @NotNull
     private String medvetenhetstyp;
-    @NotNull
     private String skalighetstyp;
-    @NotNull
     private String oskalighetsanledning;
-    @NotNull
     private String anledningstypForAndradBedomning;
-    @NotNull
     private String bidragssparrsstatus;
     private UUID bidragssparrAndringsinformationId;
-    @NotNull
-    @Min(0)
     private int bidragssparrAndringsinformationVersion;
     @Setter( AccessLevel.NONE )
     private BidragssparrAndringsinformation avserBidragssparrAndringsinformation;
+
+    public Bidragssparr(UUID formanssparr, int yrkandeVersion, long utredningId, String kundid, boolean bidragssparr, Bidragssparrsgrupp bspGrupp, String feltyp, String forutsattningstyp, String medvetenhetstyp, String skalighetstyp, String oskalighetsanledning, String anledningstypForAndradBedomning, String bidragssparrsstatus,  UUID bidragssparrAndringsinformationId, int bidragssparrAndringsinformationVersion, BidragssparrAndringsinformation avserBidragssparrAndringsinformation)
+    {
+        this.formanssparr = Objects.requireNonNull(formanssparr, "formanssparr can't be null");
+        this.yrkandeVersion = yrkandeVersion;
+        if(yrkandeVersion < 1)
+        {
+            throw new IllegalArgumentException("yrkandeVersion can't be less than 1");
+        }
+        this.utredningId = utredningId;
+        if(utredningId < 1)
+        {
+            throw new IllegalArgumentException("utredningId can't be less than 1");
+        }
+        this.kundid = Objects.requireNonNull(kundid, "kundid can't be null");
+        this.bidragssparr = Objects.requireNonNull(bidragssparr, "bidragssparr can't be null");
+        this.bspGrupp = Objects.requireNonNull(bspGrupp, "bspGrupp can't be null");
+        this.feltyp = Objects.requireNonNull(feltyp, "feltyp can't be null");
+        this.forutsattningstyp = Objects.requireNonNull(forutsattningstyp, "forutsattningstyp can't be null");
+        this.medvetenhetstyp = Objects.requireNonNull(medvetenhetstyp, "medvetenhetstyp can't be null");
+        this.skalighetstyp = Objects.requireNonNull(skalighetstyp, "skalighetstyp can't be null");
+        this.oskalighetsanledning = Objects.requireNonNull(oskalighetsanledning, "oskalighetsanledning can't be null");
+        this.anledningstypForAndradBedomning = Objects.requireNonNull(anledningstypForAndradBedomning, "anledningstypForAndradBedomning can't be null");
+        this.bidragssparrsstatus = Objects.requireNonNull(bidragssparrsstatus, "bidragssparrsstatus can't be null");
+        this.bidragssparrAndringsinformationId = bidragssparrAndringsinformationId;
+        this.bidragssparrsstatus = Objects.requireNonNull(bidragssparrsstatus, "bidragssparrsstatus can't be null");
+        this.bidragssparrAndringsinformationId = bidragssparrAndringsinformationId;
+        this.bidragssparrAndringsinformationVersion = Objects.requireNonNull(bidragssparrAndringsinformationVersion, "bidragssparrAndringsinformationVersion can't be null");
+        if(bidragssparrAndringsinformationVersion < 0)
+        {
+            throw new IllegalArgumentException("bidragssparrAndringsinformationVersion can't be less than 0");
+        }
+        this.avserBidragssparrAndringsinformation = avserBidragssparrAndringsinformation;
+    }
 
     public void setBidragssparrAndringsinformation(
             UUID id, int version, String andringstyp, String andringsutfall, String formansarendeId

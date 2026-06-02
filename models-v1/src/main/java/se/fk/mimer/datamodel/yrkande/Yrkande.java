@@ -1,7 +1,5 @@
 package se.fk.mimer.datamodel.yrkande;
 
-import jakarta.validation.constraints.Min;
-import jakarta.validation.constraints.NotNull;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
@@ -15,6 +13,7 @@ import se.fk.mimer.datamodel.yrkande.beslut.Beslut;
 import se.fk.mimer.datamodel.yrkande.roller.RollIYrkande;
 
 import java.time.ZonedDateTime;
+import java.util.Objects;
 import java.util.Collection;
 import java.util.List;
 import java.util.Optional;
@@ -26,30 +25,40 @@ import java.util.UUID;
 @SuperBuilder
 public class Yrkande
 {
-    @NotNull
     private UUID id;
-    @NotNull
-    @Min( 1 )
     private int version;
-    @NotNull
     private Collection<Beslut> avserBeslut;
-    @NotNull
     private Collection<SakfragaStallningstagande> avserSakfragaStallningstagande;
-    @NotNull
     private List<RollIYrkande> rollerIYrkandet;
-    @NotNull
     private List<Handlaggning> hanterasIHandlaggningar;
     private Beslut avserBesvarAvBeslut;
-    @NotNull
     private Yrkandestatus yrkandeStatus;
     private Avsiktstyp avsikt;
-    @NotNull
     private ZonedDateTime yrkandeDatum;
-    @NotNull
     private Ingang avserIngang;
-    @NotNull
     private ZonedDateTime from;
     private ZonedDateTime tom;
+
+    public Yrkande(UUID id, int version, Collection<Beslut> avserBeslut, Collection<SakfragaStallningstagande> avserSakfragaStallningstagande, List<RollIYrkande> rollerIYrkandet, List<Handlaggning> hanterasIHandlaggningar, Beslut avserBesvarAvBeslut, Yrkandestatus yrkandeStatus, Avsiktstyp avsikt, ZonedDateTime yrkandeDatum, Ingang avserIngang, ZonedDateTime from, ZonedDateTime tom)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.version = version;
+        if(version < 1)
+        {
+            throw new IllegalArgumentException("version can't be less than 1");
+        }
+        this.avserBeslut = Objects.requireNonNull(avserBeslut, "avserBeslut can't be null");
+        this.avserSakfragaStallningstagande = Objects.requireNonNull(avserSakfragaStallningstagande, "avserSakfragaStallningstagande can't be null");
+        this.rollerIYrkandet = Objects.requireNonNull(rollerIYrkandet, "rollerIYrkandet can't be null");
+        this.hanterasIHandlaggningar = Objects.requireNonNull(hanterasIHandlaggningar, "hanterasIHandlaggningar can't be null");
+        this.avserBesvarAvBeslut = avserBesvarAvBeslut;
+        this.yrkandeStatus = Objects.requireNonNull(yrkandeStatus, "yrkandeStatus can't be null");
+        this.avsikt = Objects.requireNonNull(avsikt,"avsikt");
+        this.yrkandeDatum = Objects.requireNonNull(yrkandeDatum, "yrkandeDatum can't be null");
+        this.avserIngang = Objects.requireNonNull(avserIngang, "avserIngang can't be null");
+        this.from = Objects.requireNonNull(from, "from can't be null");
+        this.tom = tom;
+    }
 
     public Optional<Beslut> getAvserBesvarAvBeslut()
     {

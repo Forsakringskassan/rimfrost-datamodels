@@ -1,6 +1,5 @@
 package se.fk.mimer.datamodel.yrkande.roller;
 
-import jakarta.validation.constraints.NotNull;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
@@ -8,6 +7,7 @@ import lombok.extern.jackson.Jacksonized;
 import se.fk.mimer.datamodel.IDTyp;
 import se.fk.mimer.datamodel.person.Persontyp;
 
+import java.util.Objects;
 import java.util.UUID;
 
 @Jacksonized
@@ -16,14 +16,18 @@ import java.util.UUID;
 @Builder
 public class RollIYrkande
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private IDTyp individ;
-    @NotNull
     private Yrkanderoll yrkanderoll;
-    @NotNull
     private UUID avserYrkande;
-    @NotNull
     private Persontyp avserPersontyp;
+
+    public RollIYrkande(UUID id, IDTyp individ, Yrkanderoll yrkanderoll, UUID avserYrkande, Persontyp avserPersontyp)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.individ = Objects.requireNonNull(individ, "individ can't be null");
+        this.yrkanderoll = Objects.requireNonNull(yrkanderoll, "yrkanderoll can't be null");
+        this.avserYrkande = Objects.requireNonNull(avserYrkande, "avserYrkande can't be null");
+        this.avserPersontyp = Objects.requireNonNull(avserPersontyp, "avserPersontyp can't be null");
+    }
 }

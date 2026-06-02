@@ -1,12 +1,11 @@
 package se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden;
 
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.NotNull;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
 
+import java.util.Objects;
 import java.util.UUID;
 
 @Jacksonized
@@ -15,13 +14,20 @@ import java.util.UUID;
 @Builder
 public class Stallningstagande
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
-    @NotNull
-    @NotBlank
     private String beskrivning;
-    @NotNull
     private Stallningstagandetyp stallningstagandetyp;
+
+    public Stallningstagande(UUID id, int version, String beskrivning, Stallningstagandetyp stallningstagandetyp)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.version = version;
+        this.beskrivning = Objects.requireNonNull(beskrivning, "beskrivning can't be null");
+        if(beskrivning.isBlank())
+        {
+            throw new IllegalArgumentException("beskrivning can't be blank");
+        }
+        this.stallningstagandetyp = Objects.requireNonNull(stallningstagandetyp, "stallningstagandetyp can't be null");
+    }
 }

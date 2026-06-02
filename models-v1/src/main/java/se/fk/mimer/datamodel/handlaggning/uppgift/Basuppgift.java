@@ -1,6 +1,5 @@
 package se.fk.mimer.datamodel.handlaggning.uppgift;
 
-import jakarta.validation.constraints.NotNull;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.Setter;
@@ -10,6 +9,7 @@ import se.fk.mimer.datamodel.handlaggning.Handlaggning;
 
 import java.time.ZonedDateTime;
 import java.util.UUID;
+import java.util.Objects;
 
 @AllArgsConstructor
 @Getter
@@ -17,14 +17,21 @@ import java.util.UUID;
 @SuperBuilder
 public abstract class Basuppgift
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private int version;
-    @NotNull
     private ZonedDateTime skapadTS;
-    @NotNull
     private IDTyp utforare;
-    @NotNull
     private Handlaggning utforsIHandlaggning;
+
+    public Basuppgift(UUID id, ZonedDateTime skapadTS, IDTyp utforare, Handlaggning utforsIHandlaggning)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.skapadTS = Objects.requireNonNull(skapadTS, "skapadTS can't be null");
+        this.utforare = Objects.requireNonNull(utforare, "utforare can't be null");
+        this.utforsIHandlaggning = Objects.requireNonNull(utforsIHandlaggning, "utforsIHandlaggning can't be null");
+
+    }
+
+    protected Basuppgift() {
+    }
 }

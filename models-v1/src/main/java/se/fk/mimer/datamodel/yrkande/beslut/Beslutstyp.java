@@ -1,24 +1,26 @@
 package se.fk.mimer.datamodel.yrkande.beslut;
 
-import jakarta.validation.constraints.NotNull;
-import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
 import se.fk.mimer.datamodel.referensdata.yrkande.beslut.Versionsbeslutstyper;
 
+import java.util.Objects;
 import java.util.UUID;
 
 @Jacksonized
-@AllArgsConstructor
 @Getter
 @Setter
 @Builder
 public class Beslutstyp
 {
-    @NotNull
     private UUID id;
-    @NotNull
     private Versionsbeslutstyper versionsbesluttyp;
+
+    public Beslutstyp(UUID id, Versionsbeslutstyper versionsbesluttyp)
+    {
+        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.versionsbesluttyp = Objects.requireNonNull(versionsbesluttyp, "versionsbesluttyp can't be null");
+    }
 }
