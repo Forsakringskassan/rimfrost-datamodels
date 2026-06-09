@@ -14,8 +14,8 @@ public class VariantInjectingSerializerModifier extends BeanSerializerModifier
     @Serial
     private static final long serialVersionUID = 1L;
 
-    private final VariantRegistry variantRegistry;
-    private final Set<Class<?>> polymorphicRoots;
+    private final transient VariantRegistry variantRegistry;
+    private final transient Set<Class<?>> polymorphicRoots;
 
     public VariantInjectingSerializerModifier(VariantRegistry variantRegistry,
                                               Set<Class<?>> polymorphicRoots) {

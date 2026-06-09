@@ -10,18 +10,21 @@ jar {
 }
 
 dependencies {
+
     implementation libs.jackson.datatype
     implementation libs.jackson.jdk8
+    implementation libs.java.uuid.generator
     compileOnly libs.lombok
     annotationProcessor( libs.lombok )
     testCompileOnly libs.lombok
     testAnnotationProcessor( libs.lombok )
-
+    testImplementation platform( libs.junit.bom )
     testImplementation libs.junit.jupiter
     testImplementation libs.hibernate.validator
     testImplementation libs.glassfish.expressly
+    testImplementation platform( libs.mockito.bom )
     testImplementation libs.mockito
-    implementation libs.java.uuid.generator
+    testRuntimeOnly libs.junit.plattform
 }
 
 publishing {
@@ -38,8 +41,8 @@ publishing {
         maven {
             url = uploadURLReleases
             credentials {
-                username uploadUser
-                password uploadPassword
+                username = uploadUser
+                password = uploadPassword
             }
         }
     }

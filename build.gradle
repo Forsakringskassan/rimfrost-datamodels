@@ -2,13 +2,18 @@
 subprojects {
     apply plugin: 'java-library'
     apply plugin: 'jacoco'
+    dependencies {
+        testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+    }
+
 
     java {
         withJavadocJar()
         withSourcesJar()
-        sourceCompatibility = JavaVersion.VERSION_17
-        targetCompatibility = JavaVersion.VERSION_17
+        sourceCompatibility = JavaVersion.VERSION_21
+        targetCompatibility = JavaVersion.VERSION_21
     }
+
 
     // If a module has a 'jandex' task, make sure javadoc runs after it.
     // Fixes Gradle task validation (javadoc uses outputs touched by jandex).

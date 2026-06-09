@@ -1,8 +1,6 @@
 pluginManagement {
     repositories {
-        maven {
-            url downloadURL
-        }
+        maven { url = uri(downloadURL) }
     }
     plugins {
         id 'version-catalog'
@@ -14,12 +12,12 @@ dependencyResolutionManagement {
     repositoriesMode = RepositoriesMode.FAIL_ON_PROJECT_REPOS
     repositories {
         mavenLocal()
-        maven { url "https://java.repo.sfa.se/repository/java-all/" }
+        maven { url = uri(downloadURL) }
     }
     versionCatalogs {
         create( "libs" ) {
-            from( "se.fk.rdl:rdl-version-catalog:1.0.5" )
-            library( "mimer.utils", 'se.fk.rdl:rdl-utils:3.1.2' )
+            from( "se.fk.rdl:rdl-version-catalog:2.0.1" )
+            library( "mimer.utils", 'se.fk.rdl:rdl-utils:3.0.2' )
         }
     }
 }

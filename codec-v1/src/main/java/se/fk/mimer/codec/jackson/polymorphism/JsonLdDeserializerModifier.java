@@ -17,7 +17,7 @@ public class JsonLdDeserializerModifier extends BeanDeserializerModifier {
 
     @Serial
     private static final long serialVersionUID = 1L;
-    private final TypeRegistry typeRegistry;
+    private final transient TypeRegistry typeRegistry;
 
     public JsonLdDeserializerModifier(TypeRegistry typeRegistry) {
         this.typeRegistry = typeRegistry;

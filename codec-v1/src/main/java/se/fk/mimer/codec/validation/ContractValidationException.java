@@ -12,7 +12,7 @@ public class ContractValidationException extends RuntimeException
     @Serial
     private static final long serialVersionUID = 1L;
 
-    private final Set<? extends ConstraintViolation<?>> violations;
+    private final transient Set<? extends ConstraintViolation<?>> violations;
 
     public ContractValidationException( Set<? extends ConstraintViolation<?>> violations) {
         super(buildMessage(violations));

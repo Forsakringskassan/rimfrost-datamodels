@@ -37,8 +37,8 @@ publishing {
         maven {
             url = uploadURLReleases
             credentials {
-                username uploadUser
-                password uploadPassword
+                username = uploadUser
+                password = uploadPassword
             }
         }
     }

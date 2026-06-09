@@ -22,8 +22,8 @@ public class CodecJacksonModule extends SimpleModule
     @Serial
     private static final long serialVersionUID = 1L;
 
-    private final VariantRegistry variantRegistry;
-    private final TypeRegistry typeRegistry;
+    private final transient VariantRegistry variantRegistry;
+    private final transient TypeRegistry typeRegistry;
 
     public CodecJacksonModule( VariantRegistry variantRegistry, TypeRegistry typeRegistry )
     {
