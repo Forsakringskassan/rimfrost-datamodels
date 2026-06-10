@@ -5,9 +5,9 @@ import lombok.Getter;
 @Getter
 public enum Sakfragetypkategorier
 {
-    DAGERSATTNING( "https://data.sfa.se/fk/gron/sakfragetypkategorier/dagersattning", 1, "Dagersättning", "dagersattning" ),
-    KOSTNADSERSATTNING( "https://data.sfa.se/fk/gron/sakfragetypkategorier/kostnadsersattning", 1, "Kostnadsersättning", "konstnadsersattning" ),
-    ATGARD( "https://data.sfa.se/fk/gron/sakfragetypkategorier/atgard", 1, "Åtgärd", "atgard" );
+    DAGERSATTNING( "https://data.sfa.se/fk/fk-arende/sakfragetypkategorier/dagersattning", 1, "Dagersättning", "dagersattning" ),
+    KOSTNADSERSATTNING( "https://data.sfa.se/fk/fk-arende/sakfragetypkategorier/kostnadsersattning", 1, "Kostnadsersättning", "konstnadsersattning" ),
+    ATGARD( "https://data.sfa.se/fk/fk-arende/sakfragetypkategorier/atgard", 1, "Åtgärd", "atgard" );
 
     Sakfragetypkategorier( String id, int version, String namn, String kod)
     {

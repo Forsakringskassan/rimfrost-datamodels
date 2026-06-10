@@ -9,15 +9,18 @@ import java.util.UUID;
 public enum Ingangstyper
 {
     // SJP
-    ANSOKA_OM_SJUKPENNING( Generators.timeBasedEpochGenerator().generate(), 1, "Ansöka om sjukpenning", "SJP"),
-    ANSOKA_OM_KOSTNADSERSATTNING( Generators.timeBasedEpochGenerator().generate(), 1, "Ansöka om kostnadsersättning", "SJP" ),
-    ANSOKA_OM_FOREBYGGANDE_SJUKPENNING( Generators.timeBasedEpochGenerator().generate(), 1, "Ansöka om förebyggande sjukpenning", "SJP" ),
+    ANSOKA_OM_SJUKPENNING( "https://data.sfa.se/fk/fk-arende/ingangstyper/ansoka-om-sjukpenning", 1, "Ansöka om sjukpenning", "ansoka-om-sjukpenning"),
+    ANSOKA_OM_KOSTNADSERSATTNING( "https://data.sfa.se/fk/fk-arende/ingangstyper/ansoka-om-kostnadsersattning", 1, "Ansöka om kostnadsersättning", "ansoka-om-kostnadsersattning" ),
+    ANSOKA_OM_FOREBYGGANDE_SJUKPENNING( "https://data.sfa.se/fk/fk-arende/ingangstyper/ansoka-om-forebyggande-sjukpenning", 1, "Ansöka om förebyggande sjukpenning", "ansoka-om-forebyggande-sjukpenning" ),
 
     // FP
-    ANSOKA_OM_FORALDRAPENNING( Generators.timeBasedEpochGenerator().generate(), 1, "Ansöka om föräldrapenning", "FP" ),
-    GE_BORT_DAGAR(  Generators.timeBasedEpochGenerator().generate(), 1, "Ge bort dagar", "FP" );
+    ANSOKA_OM_FORALDRAPENNING( "https://data.sfa.se/fk/fk-arende/ingangstyper/ansoka-om-foraldrapenning", 1, "Ansöka om föräldrapenning", "ansoka-om-foraldrapenning" ),
+    GE_BORT_DAGAR(  "https://data.sfa.se/fk/fk-arende/ingangstyper/ge-bort-dagar", 1, "Ge bort dagar", "ge-bort-dagar" ),
 
-    Ingangstyper( UUID id, int version, String namn, String kod)
+    // BSP
+    BIDRAGSSPARR( "https://data.sfa.se/fk/fk-arende/ingangstyper/bsp", 1, "Bidragsspärr", "bsp");
+
+    Ingangstyper( String id, int version, String namn, String kod)
     {
         this.id = id;
         this.version = version;
@@ -25,7 +28,7 @@ public enum Ingangstyper
         this.kod = kod;
     }
 
-    private final UUID id;
+    private final String id;
     private final int version;
     private final String namn;
     private final String kod;

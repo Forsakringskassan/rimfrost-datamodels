@@ -1,10 +1,10 @@
 package se.fk.mimer.datamodel.fixtures.yrkande;
 
-import se.fk.mimer.datamodel.fixtures.IngangFixtures;
 import se.fk.mimer.datamodel.fixtures.handlaggning.HandlaggningFixtures;
 import se.fk.mimer.datamodel.fixtures.sakfragaihandlaggningen.BidragssparrFixtures;
 import se.fk.mimer.datamodel.fixtures.utils.CompleteFixtureIDValues;
 import se.fk.mimer.datamodel.fixtures.utils.TestValues;
+import se.fk.mimer.datamodel.referensdata.forman.Ingangstyper;
 import se.fk.mimer.datamodel.referensdata.yrkande.Avsiktstyper;
 import se.fk.mimer.datamodel.referensdata.yrkande.YrkandeStatus;
 import se.fk.mimer.datamodel.yrkande.Avsiktstyp;
@@ -61,7 +61,7 @@ public class YrkandeFixtures
                     .avserSakfragaStallningstagande( List.of( BidragssparrFixtures.createBidragssparr() ) )
                     .avsikt( createAvsiktstyp() )
                     .yrkandeDatum( TestValues.now() )
-                    .avserIngang( IngangFixtures.createIngang() )
+                    .avserIngang( Ingangstyper.BIDRAGSSPARR )
                     .hanterasIHandlaggningar( List.of( HandlaggningFixtures.createHandlaggning() ) )
                     .rollerIYrkandet( List.of( RollIYrkandeFixtures.createRollIYrkande(),
                             RollIYrkandeFixtures.createRollPersonenYrkandetAvser() ) )

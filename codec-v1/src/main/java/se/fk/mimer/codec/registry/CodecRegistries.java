@@ -68,7 +68,6 @@ import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.m
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.medanknytningtillformaner.SjukpenninggrundandeInkomst;
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.medanknytningtillformaner.bidragssparr.AnledningIngenBidragssparr;
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.medanknytningtillformaner.bidragssparr.Bidragssparr;
-import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.medanknytningtillformaner.bidragssparr.Bidragssparrsgrupp;
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.medanknytningtillformaner.bidragssparr.GrundForBidragssparrutredning;
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.somgerrattentill.Beloppstyp;
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.somgerrattentill.RattenTillPeriod;
@@ -227,7 +226,6 @@ public final class CodecRegistries
                 entry( Stycke.class, "Stycke" ),
                 entry( AnledningIngenBidragssparr.class, "AnledningIngenBidragssparr" ),
                 entry( Bidragssparr.class, "Bidragssparr" ),
-                entry( Bidragssparrsgrupp.class, "Bidragssparrsgrupp"),
                 entry( GrundForBidragssparrutredning.class, "GrundForBidragssparrutredning" ),
                 entry( Betalningsbelopp.class, "Betalningsbelopp" ),
                 entry( SFBInkomsttyp.class, "SFBInkomsttyp" ),
@@ -330,7 +328,6 @@ public final class CodecRegistries
                 entry( "Stycke", Stycke.class ),
                 entry( "AnledningIngenBidragssparr", AnledningIngenBidragssparr.class ),
                 entry( "Bidragssparr", Bidragssparr.class ),
-                entry( "Bidragssparrsgrupp", Bidragssparrsgrupp.class),
                 entry( "GrundForBidragssparrutredning", GrundForBidragssparrutredning.class ),
                 entry( "Betalningsbelopp", Betalningsbelopp.class ),
                 entry( "SFBInkomsttyp", SFBInkomsttyp.class ),
