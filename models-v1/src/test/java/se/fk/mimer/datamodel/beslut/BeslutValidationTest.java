@@ -1,10 +1,7 @@
 package se.fk.mimer.datamodel.beslut;
 
-import com.fasterxml.jackson.databind.DeserializationFeature;
+import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.fasterxml.jackson.databind.SerializationFeature;
-import com.fasterxml.jackson.datatype.jdk8.Jdk8Module;
-import com.fasterxml.jackson.datatype.jsr310.JavaTimeModule;
 import jakarta.validation.Validation;
 import jakarta.validation.Validator;
 import jakarta.validation.ValidatorFactory;
@@ -12,13 +9,15 @@ import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
-import se.fk.mimer.datamodel.fixtures.BeslutFixtures;
+import se.fk.mimer.datamodel.fixtures.yrkande.BeslutFixtures;
+import se.fk.mimer.datamodel.utils.ObjectMapperProducer;
 import se.fk.mimer.datamodel.yrkande.beslut.Avslutstyp;
 import se.fk.mimer.datamodel.yrkande.beslut.Beslut;
 
 import java.util.Collections;
 import java.util.UUID;
 
+import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -26,12 +25,7 @@ public class BeslutValidationTest
 {
     private static ValidatorFactory factory;
     private static Validator validator;
-    ObjectMapper mapper = new ObjectMapper()
-            .registerModule( new JavaTimeModule() )
-            .registerModule( new Jdk8Module() )
-            .enable( DeserializationFeature.ACCEPT_SINGLE_VALUE_AS_ARRAY )
-            .configure( SerializationFeature.WRITE_DATES_AS_TIMESTAMPS, false )
-            .disable( DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES );
+    private static final ObjectMapper mapper = ObjectMapperProducer.getStaticObjectMapper();
 
     @BeforeAll
     static void setupValidator() {
@@ -51,7 +45,15 @@ public class BeslutValidationTest
         assertTrue(violations.isEmpty(), () -> "Violations: " + violations);
     }
 
-    @Disabled( "Skipped until ownership of Beslutsrader is sorted out" )
+    @Test
+    void valid_beslut_hasNoViolations()
+    {
+        Beslut beslut = BeslutFixtures.createBeslut();
+        var violations = validator.validate( beslut );
+        assertTrue( violations.isEmpty(), () -> "Violations: " + violations );
+    }
+
+    @Disabled( "Skipped until ownership of Beslutsrader is sorted out. Composition relationship is not yet respected." )
     @Test
     void beslut_ownsBeslutsrader()
     {
@@ -62,5 +64,22 @@ public class BeslutValidationTest
         assertEquals( 1, beslut.getBeslutsrader().size() );
         beslut.removeBeslutsad( id );
         assertEquals( 0, beslut.getBeslutsrader().size() );
+    }
+
+    @Test
+    void valid_beslut_canBeSerialized()
+    {
+        Beslut beslut = BeslutFixtures.createBeslut();
+        assertDoesNotThrow( () -> mapper.writeValueAsString( beslut ) );
+    }
+
+    @Test
+    void valid_beslut_canBeDeserialized() throws JsonProcessingException
+    {
+        Beslut beslut = BeslutFixtures.createBeslut();
+        String beslutJson = mapper.writeValueAsString( beslut );
+        assertDoesNotThrow( () -> mapper.readValue( beslutJson, Beslut.class ) );
+        Beslut deserializedBeslut = mapper.readValue( beslutJson, Beslut.class );
+        assertEquals( beslut.getId(), deserializedBeslut.getId() );
     }
 }

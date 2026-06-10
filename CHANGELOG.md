@@ -1,7 +1,15 @@
+## 0.3.2
+
+Nytt
+- Fixtures har blivit utökade att ha med allting från datamodellen. Varenda objekt har nu en Fixture för att enkelt skapa upp dummy-data för.
+- Det finns en JSON fil att kika på för exempel på ett komplett Yrkande-objekt i JSON format. Hittas i models-v1/se/fk/mimer/datamodels/fixtures/examplejson/YrkandeExempelJSON.json.
+
 ## 0.3.1
 
 Datum 2026-05-29
 - Tagit bort transitiva beroenden i Codec och Models
+
+## 0.3.0
 
 Datum: 27-05-2026
 

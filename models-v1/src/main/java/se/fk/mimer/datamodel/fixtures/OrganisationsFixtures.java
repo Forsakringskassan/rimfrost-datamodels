@@ -1,15 +1,15 @@
 package se.fk.mimer.datamodel.fixtures;
 
+import se.fk.mimer.datamodel.fixtures.utils.CompleteFixtureIDValues;
 import se.fk.mimer.datamodel.organisation.JuridiskFormkod;
 import se.fk.mimer.datamodel.organisation.Organisation;
 import se.fk.mimer.datamodel.organisation.OrganisationsForm;
 import se.fk.mimer.datamodel.organisation.OrganisationsIdentitet;
 import se.fk.mimer.datamodel.organisation.Organisationsenhet;
+import se.fk.mimer.datamodel.person.Funktionar;
 import se.fk.mimer.datamodel.referensdata.organisation.JuridiskFormkodKoder;
 import se.fk.mimer.datamodel.referensdata.organisation.OrganisationsFormkoder;
 import se.fk.mimer.datamodel.referensdata.organisation.OrganisationsIdentitetsKoder;
-
-import java.util.UUID;
 
 public class OrganisationsFixtures
 {
@@ -17,55 +17,97 @@ public class OrganisationsFixtures
     {
     }
 
+    public static OrganisationsForm ORGANISATIONS_FORM;
+    public static JuridiskFormkod JURIDISK_FORMKOD;
+    public static OrganisationsIdentitet ORGANISATIONS_IDENTITET;
+    public static Organisation ORGANISATION;
+    public static Organisationsenhet ORGANISATIONSENHET;
+    public static Funktionar FUNKTIONAR;
+
     public static OrganisationsForm createOrganisationsForm()
     {
-        return OrganisationsForm.builder()
-                .id( UUID.randomUUID() )
-                .version( 1 )
-                .kod( OrganisationsFormkoder.A_KASSA )
-                .build();
+        if( ORGANISATIONS_FORM == null )
+        {
+            ORGANISATIONS_FORM = OrganisationsForm.builder()
+                    .id( CompleteFixtureIDValues.ORGANISATIONSFORMKODER_ID )
+                    .version( 1 )
+                    .kod( OrganisationsFormkoder.A_KASSA )
+                    .build();
+        }
+        return ORGANISATIONS_FORM;
     }
 
     public static JuridiskFormkod createJuridiskFormkod()
     {
-        return JuridiskFormkod.builder()
-                .id( UUID.randomUUID() )
-                .version( 1 )
-                .kod( JuridiskFormkodKoder.AKTIEBOLAG_OVRIGA_49 )
-                .build();
+        if ( JURIDISK_FORMKOD == null )
+        {
+            JURIDISK_FORMKOD = JuridiskFormkod.builder()
+                    .id( CompleteFixtureIDValues.JURIDISKAFORMKODKODER_ID )
+                    .version( 1 )
+                    .kod( JuridiskFormkodKoder.AKTIEBOLAG_OVRIGA_49 )
+                    .build();
+        }
+        return JURIDISK_FORMKOD;
     }
 
     public static OrganisationsIdentitet createOrganisationsIdentitet()
     {
-        return OrganisationsIdentitet.builder()
-                .id( UUID.randomUUID() )
-                .version( 1 )
-                .kod( OrganisationsIdentitetsKoder.ORGANISATIONSNUMMER )
-                .varde( "ABAB" )
-                .build();
+        if ( ORGANISATIONS_IDENTITET == null )
+        {
+            ORGANISATIONS_IDENTITET = OrganisationsIdentitet.builder()
+                    .id( CompleteFixtureIDValues.ORGANISATIONSIDENTITETSKODER_ID )
+                    .version( 1 )
+                    .kod( OrganisationsIdentitetsKoder.ORGANISATIONSNUMMER )
+                    .varde( "ABAB" )
+                    .build();
+        }
+        return ORGANISATIONS_IDENTITET;
     }
 
     public static Organisation createOrganisation()
     {
-        return Organisation.builder()
-                .id( UUID.randomUUID() )
-                .version( 1 )
-                .organisationsFormkod( createOrganisationsForm() )
-                .juridiskFormkod( createJuridiskFormkod() )
-                .organisationsIdentitetskod( createOrganisationsIdentitet() )
-                .build();
+        if( ORGANISATION == null )
+        {
+            ORGANISATION = Organisation.builder()
+                    .id( CompleteFixtureIDValues.ORGANISATION_ID )
+                    .version( 1 )
+                    .organisationsFormkod( createOrganisationsForm() )
+                    .juridiskFormkod( createJuridiskFormkod() )
+                    .organisationsIdentitetskod( createOrganisationsIdentitet() )
+                    .build();
+        }
+        return ORGANISATION;
     }
 
     public static Organisationsenhet createOrganisationsenhet()
     {
-        return Organisationsenhet.builder()
-                .id( UUID.randomUUID() )
-                .version( 1 )
-                .namn( "Testenhet" )
-                .kod( "TE" )
-                .tillhorOrganisation( createOrganisation() )
-                .build();
+        if( ORGANISATIONSENHET == null )
+        {
+            ORGANISATIONSENHET = Organisationsenhet.builder()
+                    .id( CompleteFixtureIDValues.ORGANISATIONSENHET_ID )
+                    .version( 1 )
+                    .namn( "Testenhet" )
+                    .kod( "TE" )
+                    .tillhorOrganisation( createOrganisation() )
+                    .build();
+        }
+        return ORGANISATIONSENHET;
     }
 
-
+    public static Funktionar createFunktionar()
+    {
+        if( FUNKTIONAR == null )
+        {
+            FUNKTIONAR = Funktionar.builder()
+                    .id( CompleteFixtureIDValues.FUNKTIONAR_ID )
+                    .version( 1 )
+                    .organisationsFormkod( createOrganisationsForm() )
+                    .juridiskFormkod( createJuridiskFormkod() )
+                    .organisationsIdentitet( createOrganisationsIdentitet() )
+                    .harFunktionIOrganisation( createOrganisation() )
+                    .arPerson( PersonFixtures.createFysiskPerson() )
+                    .build();
+        }
+        return FUNKTIONAR;
+    }
 }

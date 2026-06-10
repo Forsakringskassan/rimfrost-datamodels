@@ -24,11 +24,11 @@ public class Berakningsgrund
     public Berakningsgrund(UUID id, int version, Berakningsgrunder berakningsgrunder )
     {
         this.id = Objects.requireNonNull(id, "id can't be null");
-        this.version = version;
         if(version < 1)
         {
             throw new IllegalArgumentException("version can't be less than 1");
         }
+        this.version = version;
         this.berakningsgrunder = Objects.requireNonNull(berakningsgrunder,"berakningsgrunder can't be null");
     }
 

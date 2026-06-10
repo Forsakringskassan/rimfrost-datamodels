@@ -9,6 +9,7 @@ import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.S
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.somgerrattentill.Beloppstyp;
 import se.fk.mimer.datamodel.Berakningsgrunder;
 
+import java.util.ArrayList;
 import java.util.Objects;
 import java.util.List;
 import java.util.UUID;
@@ -41,15 +42,23 @@ public class Ersattning extends SakfragaIHandlaggningen
         this.berakningsgrunder = Objects.requireNonNull(berakningsgrunder, "berakningsgrunder can't be null");
     }
 
-    public void addBerakningsgrund( Berakningsgrunder berakningsgrund )
+    public void addBerakningsgrund( UUID id, Berakningsgrunder berakningsgrund )
     {
-        Berakningsgrund nyGrund = Berakningsgrund.builder().berakningsgrunder( berakningsgrund ).build();
+        if( berakningsgrunder == null )
+        {
+            berakningsgrunder = new ArrayList<>();
+        }
+        Berakningsgrund nyGrund = Berakningsgrund.builder()
+                .id(id)
+                .version( 1 )
+                .berakningsgrunder( berakningsgrund )
+                .build();
         berakningsgrunder.add( nyGrund );
     }
 
     public boolean removeBerakningsgrund( UUID id )
     {
-        if( berakningsgrunder.isEmpty() )
+        if( berakningsgrunder == null || berakningsgrunder.isEmpty()  )
         {
             return false;
         }

@@ -6,6 +6,7 @@ import lombok.experimental.SuperBuilder;
 import lombok.extern.jackson.Jacksonized;
 
 import java.util.Objects;
+import java.util.UUID;
 
 @Jacksonized
 @Getter
@@ -13,9 +14,9 @@ import java.util.Objects;
 @SuperBuilder
 public class Stycke extends Lagrum
 {
-    public Stycke( String individId, String styckeBeskrivning, String referensTillAnnanForfattning )
+    public Stycke( UUID id, String individId, String styckeBeskrivning, String referensTillAnnanForfattning )
     {
-        super( individId );
+        super( id, individId );
         this.styckeBeskrivning = Objects.requireNonNull(styckeBeskrivning,"styckeBeskrivning can't be null");
         if(styckeBeskrivning.isBlank())
         {

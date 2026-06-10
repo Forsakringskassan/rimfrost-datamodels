@@ -6,12 +6,13 @@ import se.fk.mimer.datamodel.IDTyp;
 import se.fk.mimer.datamodel.Periodisering;
 import se.fk.mimer.datamodel.Verksamhetslogiktyper;
 import se.fk.mimer.datamodel.anvandare.Anvandare;
-import se.fk.mimer.datamodel.anvandare.ErbjudanDatamangdsgrupper;
+import se.fk.mimer.datamodel.anvandare.ErbjudnaDatamangdsgrupper;
 import se.fk.mimer.datamodel.anvandare.ErbjudnaDatamangder;
 import se.fk.mimer.datamodel.anvandare.Team;
 import se.fk.mimer.datamodel.anvandare.Teamtyp;
 import se.fk.mimer.datamodel.anvandare.behorighet.Behorighetsgrupper;
 import se.fk.mimer.datamodel.anvandare.behorighet.Behorighetsroll;
+import se.fk.mimer.datamodel.anvandare.behorighet.Behorighetsroller;
 import se.fk.mimer.datamodel.anvandare.behorighet.Yrkesroll;
 import se.fk.mimer.datamodel.handlaggning.HandlaggningsIDTyp;
 import se.fk.mimer.datamodel.produkt.Produkt;
@@ -171,15 +172,16 @@ public final class CodecRegistries
                 entry( EnskildNaringsidkare.class, "EnskildNaringsidkare"),
                 entry( Individ.class, "Individ" ),
                 entry( Anvandare.class, "Anvandare" ),
-                entry( ErbjudanDatamangdsgrupper.class, "ErbjudanDatamangdsgrupper" ),
+                entry( ErbjudnaDatamangdsgrupper.class, "ErbjudnaDatamangdsgrupper" ),
                 entry( ErbjudnaDatamangder.class, "ErbjudnaDatamangder" ),
                 entry( Team.class, "Team" ),
                 entry( Teamtyp.class, "Teamtyp" ),
                 entry( Behorighetsgrupper.class, "Behorighetsgrupper" ),
-                entry( Behorighetsroll.class, "Behorighetsroller" ),
+                entry( Behorighetsroll.class, "Behorighetsroll" ),
+                entry( Behorighetsroller.class, "Behorighetsroller" ),
                 entry( Yrkesroll.class, "Yrkesroll" ),
                 entry( Produkt.class, "Produkt" ),
-                entry( Produkttyper.class, "Produkttyp" ),
+                entry( Produkttyper.class, "Produkttyper" ),
                 entry( Ingang.class, "Ingang" ),
                 entry( Sakfragetyp.class, "Sakfragetyp" ),
                 entry( Handlaggning.class, "Handlaggning" ),
@@ -188,7 +190,7 @@ public final class CodecRegistries
                 entry( AbstraktProcessbeskrivning.class, "AbstraktProcessbeskrivning" ),
                 entry( Regelutfallstyp.class, "Regelutfallstyp" ),
                 entry( Basuppgift.class, "Basuppgift" ),
-                entry( FSSAInformationstyp.class, "FssaInformationstyp" ),
+                entry( FSSAInformationstyp.class, "FSSAInformationstyp" ),
                 entry( Informationsobjekt.class, "Informationsobjekt" ),
                 entry( Tjansteanteckning.class, "Tjansteanteckning" ),
                 entry( Uppgift.class, "Uppgift" ),
@@ -228,10 +230,10 @@ public final class CodecRegistries
                 entry( Bidragssparrsgrupp.class, "Bidragssparrsgrupp"),
                 entry( GrundForBidragssparrutredning.class, "GrundForBidragssparrutredning" ),
                 entry( Betalningsbelopp.class, "Betalningsbelopp" ),
-                entry( SFBInkomsttyp.class, "SfbInkomsttyp" ),
+                entry( SFBInkomsttyp.class, "SFBInkomsttyp" ),
                 entry( SjukpenninggrundandeInkomst.class, "SjukpenninggrundandeInkomst" ),
                 entry( Ersattning.class, "Ersattning" ),
-                entry( Beloppstyp.class, "Beloppstyper" ),
+                entry( Beloppstyp.class, "Beloppstyp" ),
                 entry( RattenTillPeriod.class, "RattenTillPeriod" ),
                 entry( SakfragaIHandlaggningen.class, "SakfragaIHandlaggningen" ),
                 entry( Stallningstagande.class, "Stallningstagande" ),
@@ -273,15 +275,16 @@ public final class CodecRegistries
                 entry( "Anvandare", Anvandare.class ),
                 entry( "SakfragaStallningstagande", SakfragaStallningstagande.class ),
                 entry( "SakfragaIHandlaggningen", SakfragaIHandlaggningen.class ),
-                entry( "ErbjudanDatamangdsgrupper", ErbjudanDatamangdsgrupper.class ),
+                entry( "ErbjudnaDatamangdsgrupper", ErbjudnaDatamangdsgrupper.class ),
                 entry( "ErbjudnaDatamangder", ErbjudnaDatamangder.class ),
                 entry( "Team", Team.class ),
                 entry( "Teamtyp", Teamtyp.class ),
                 entry( "Behorighetsgrupper", Behorighetsgrupper.class ),
-                entry( "Behorighetsroller", Behorighetsroll.class ),
+                entry( "Behorighetsroll", Behorighetsroll.class ),
+                entry( "Behorighetsroller", Behorighetsroller.class),
                 entry( "Yrkesroll", Yrkesroll.class ),
                 entry( "Produkt", Produkt.class ),
-                entry( "Produkttyp", Produkttyper.class ),
+                entry( "Produkttyper", Produkttyper.class ),
                 entry( "Ingang", Ingang.class ),
                 entry( "Sakfragetyp", Sakfragetyp.class ),
                 entry( "Handlaggning", Handlaggning.class ),
@@ -290,7 +293,7 @@ public final class CodecRegistries
                 entry( "AbstraktProcessbeskrivning", AbstraktProcessbeskrivning.class ),
                 entry( "Regelutfallstyp", Regelutfallstyp.class ),
                 entry( "Basuppgift", Basuppgift.class ),
-                entry( "FssaInformationstyp", FSSAInformationstyp.class ),
+                entry( "FSSAInformationstyp", FSSAInformationstyp.class ),
                 entry( "Informationsobjekt", Informationsobjekt.class ),
                 entry( "Tjansteanteckning", Tjansteanteckning.class ),
                 entry( "Uppgift", Uppgift.class ),
@@ -330,10 +333,10 @@ public final class CodecRegistries
                 entry( "Bidragssparrsgrupp", Bidragssparrsgrupp.class),
                 entry( "GrundForBidragssparrutredning", GrundForBidragssparrutredning.class ),
                 entry( "Betalningsbelopp", Betalningsbelopp.class ),
-                entry( "SfbInkomsttyp", SFBInkomsttyp.class ),
+                entry( "SFBInkomsttyp", SFBInkomsttyp.class ),
                 entry( "SjukpenninggrundandeInkomst", SjukpenninggrundandeInkomst.class ),
                 entry( "Ersattning", Ersattning.class ),
-                entry( "Beloppstyper", Beloppstyp.class ),
+                entry( "Beloppstyp", Beloppstyp.class ),
                 entry( "RattenTillPeriod", RattenTillPeriod.class ),
                 entry( "Stallningstagande", Stallningstagande.class ),
                 entry( "Stallningstagandetyp", Stallningstagandetyp.class ),

@@ -35,7 +35,7 @@ public class Beslut
         this.beslutsrader = Objects.requireNonNull(beslutsrader, "beslutsrader can't be null");
     }
 
-    public Beslutsrad addBeslutsrad( UUID id, int version, Collection<SakfragaStallningstagande> avserSakfragastallningstaganden )
+    public Beslutsrad addBeslutsrad( UUID id, int version, Collection<UUID> avserSakfragastallningstaganden )
     {
         Beslutsrad rad = Beslutsrad.builder()
                 .id( id )

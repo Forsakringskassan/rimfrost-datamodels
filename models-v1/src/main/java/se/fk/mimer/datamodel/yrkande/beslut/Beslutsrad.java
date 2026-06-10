@@ -4,7 +4,6 @@ import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
-import se.fk.mimer.datamodel.sakfragastallningstagande.SakfragaStallningstagande;
 
 import java.util.Collection;
 import java.util.List;
@@ -20,18 +19,18 @@ public class Beslutsrad
 {
     private UUID id;
     private int version;
-    private List<SakfragaStallningstagande> avserSakfragaStallningstaganden;
+    private List<UUID> avserSakfragaStallningstaganden;
     private Beslutstyp beslutstyp;
-    private Beslutsutfallstyp beslutsutfall;
+    private Beslutsutfallstyp beslutsutfallstyp;
     private Avslutstyp avslutstyp;
 
-    public Beslutsrad(UUID id, int version , List<SakfragaStallningstagande> avserSakfragaStallningstaganden, Beslutstyp beslutstyp, Beslutsutfallstyp beslutsutfall, Avslutstyp avslutstyp)
+    public Beslutsrad( UUID id, int version , List<UUID> avserSakfragaStallningstaganden, Beslutstyp beslutstyp, Beslutsutfallstyp beslutsutfallstyp, Avslutstyp avslutstyp)
     {
         this.id = Objects.requireNonNull(id, "id can't be null");
         this.version = version;
         this.avserSakfragaStallningstaganden = Objects.requireNonNull(avserSakfragaStallningstaganden, "avserSakfragaStallningstaganden can't be null");
         this.beslutstyp = beslutstyp;
-        this.beslutsutfall = beslutsutfall;
+        this.beslutsutfallstyp = beslutsutfallstyp;
         this.avslutstyp = avslutstyp;
     }
 
@@ -41,13 +40,13 @@ public class Beslutsrad
     }
     public Optional<Beslutsutfallstyp> getBeslutsutfallstyp()
     {
-        return Optional.ofNullable( beslutsutfall );
+        return Optional.ofNullable( beslutsutfallstyp );
     }
     public Optional<Avslutstyp> getAvslutstyp()
     {
         return Optional.ofNullable( avslutstyp );
     }
-    public Collection<SakfragaStallningstagande> getAvserSakfragaStallningstaganden()
+    public Collection<UUID> getAvserSakfragaStallningstaganden()
     {
         return List.copyOf( avserSakfragaStallningstaganden );
     }

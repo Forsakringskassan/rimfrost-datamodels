@@ -1,21 +1,25 @@
 package se.fk.mimer.datamodel.handlaggning;
 
+import com.fasterxml.jackson.core.JsonProcessingException;
+import com.fasterxml.jackson.databind.ObjectMapper;
 import jakarta.validation.Validation;
 import jakarta.validation.Validator;
 import jakarta.validation.ValidatorFactory;
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
-import se.fk.mimer.datamodel.fixtures.HandlaggningFixtures;
-import se.fk.mimer.datamodel.fixtures.FixtureUtil;
+import se.fk.mimer.datamodel.fixtures.handlaggning.HandlaggningFixtures;
+import se.fk.mimer.datamodel.utils.ObjectMapperProducer;
 
+import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
+import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class HandlaggningValidationTest
 {
-
     private static ValidatorFactory factory;
     private static Validator validator;
+    private static ObjectMapper mapper = ObjectMapperProducer.getStaticObjectMapper();
 
     @BeforeAll
     static void setupValidator() {
@@ -30,14 +34,26 @@ public class HandlaggningValidationTest
 
     @Test
     void valid_handlaggning_hasNoViolations() {
-        // Arrange
-        Handlaggning handlaggning = HandlaggningFixtures.valid();
-        handlaggning.setAvslutadTS( FixtureUtil.fixedDate() );
-        handlaggning.setSkapadTS( FixtureUtil.fixedDate() );
-        handlaggning.setHandlaggningsIdVarde( FixtureUtil.newId().toString() );
-
+        Handlaggning handlaggning = HandlaggningFixtures.createHandlaggning();
         var violations = validator.validate( handlaggning );
         assertTrue(violations.isEmpty(), () -> "Violations: " + violations);
+    }
+
+    @Test
+    void valid_handlaggning_canBeSerialized()
+    {
+        Handlaggning handlaggning = HandlaggningFixtures.createHandlaggning();
+        assertDoesNotThrow( () -> mapper.writeValueAsString( handlaggning ) );
+    }
+
+    @Test
+    void valid_handlaggning_canBeDeserialized() throws JsonProcessingException
+    {
+        Handlaggning handlaggning = HandlaggningFixtures.createHandlaggning();
+        String handlaggningJson = mapper.writeValueAsString( handlaggning );
+        assertDoesNotThrow( () -> mapper.readValue( handlaggningJson, Handlaggning.class ) );
+        Handlaggning deserializedHandlaggning = mapper.readValue( handlaggningJson, Handlaggning.class );
+        assertEquals( handlaggning.getId(), deserializedHandlaggning.getId() );
     }
 
 }

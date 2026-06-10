@@ -1,5 +1,7 @@
 package se.fk.mimer.datamodel.inkomst;
 
+import com.fasterxml.jackson.annotation.JsonSubTypes;
+import com.fasterxml.jackson.annotation.JsonTypeInfo;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
@@ -11,6 +13,14 @@ import java.util.UUID;
 @Getter
 @Setter
 @SuperBuilder
+@JsonTypeInfo(
+        use = JsonTypeInfo.Id.DEDUCTION
+)
+@JsonSubTypes( {
+        @JsonSubTypes.Type( value = InkomstAvTjanst.class, name = "InkomstAvTjanst" ),
+        @JsonSubTypes.Type( value = InkomstAvNaringsverksamhet.class, name = "InkomstAvNaringsverksamhet" ),
+        @JsonSubTypes.Type( value = InkomstAvKapital.class, name = "InkomstAvKapital" )
+} )
 public abstract class Inkomst
 {
     private UUID id;

@@ -1,10 +1,10 @@
 package se.fk.mimer.datamodel.fixtures;
 
+import se.fk.mimer.datamodel.fixtures.utils.CompleteFixtureIDValues;
 import se.fk.mimer.datamodel.produkt.ingang.Ingang;
 import se.fk.mimer.datamodel.referensdata.forman.Ingangstyper;
 
 import java.util.List;
-import java.util.UUID;
 
 public class IngangFixtures
 {
@@ -12,14 +12,20 @@ public class IngangFixtures
     {
     }
 
+    public static Ingang INGANG;
+
     public static Ingang createIngang()
     {
-        return Ingang.builder()
-                .id( UUID.randomUUID() )
-                .version( 1 )
-                .ingangstyp( Ingangstyper.ANSOKA_OM_SJUKPENNING )
-                .tillhorProdukt( List.of( ProduktFixtures.createForman() ) )
-                .beskrivning( "Testbeskrivning" )
-                .build();
+        if ( INGANG == null )
+        {
+            INGANG = Ingang.builder()
+                    .id( CompleteFixtureIDValues.INGANG_ID )
+                    .version( 1 )
+                    .ingangstyp( Ingangstyper.ANSOKA_OM_SJUKPENNING )
+                    .tillhorProdukt( List.of( ProduktFixtures.createProdukt() ) )
+                    .beskrivning( "Testbeskrivning" )
+                    .build();
+        }
+        return INGANG;
     }
 }

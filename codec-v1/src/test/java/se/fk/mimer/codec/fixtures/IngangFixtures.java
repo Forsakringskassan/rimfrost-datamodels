@@ -19,7 +19,7 @@ public class IngangFixtures
                 .id( UUID.randomUUID() )
                 .version( 1 )
                 .ingangstyp( Ingangstyper.ANSOKA_OM_SJUKPENNING )
-                .tillhorProdukt( List.of( ProduktFixtures.createForman() ) )
+                .tillhorProdukt( List.of( ProduktFixtures.createProdukt() ) )
                 .beskrivning( "Testbeskrivning" )
                 .build();
     }

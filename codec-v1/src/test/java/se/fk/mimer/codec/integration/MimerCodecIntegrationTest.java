@@ -21,7 +21,7 @@ import se.fk.mimer.codec.payload.Base64UrlCodec;
 import se.fk.mimer.codec.payload.PayloadCodec;
 import se.fk.mimer.codec.registry.CodecRegistries;
 import se.fk.mimer.codec.validation.DataleveransContractValidator;
-import se.fk.mimer.datamodel.fixtures.YrkandeFixtures;
+import se.fk.mimer.datamodel.fixtures.yrkande.YrkandeFixtures;
 import se.fk.mimer.datamodel.yrkande.Yrkande;
 
 import java.nio.charset.StandardCharsets;

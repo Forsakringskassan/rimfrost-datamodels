@@ -1,12 +1,15 @@
 package se.fk.mimer.datamodel.fixtures;
 
 import se.fk.mimer.datamodel.fixtures.dto.Metadata;
+import se.fk.mimer.datamodel.fixtures.utils.TestValues;
 
 import java.time.Instant;
 
 public class MetadataFixtures
 {
     private MetadataFixtures() {}
+
+    public static final Metadata METADATA = metadataSJP();
 
     // SJP
     public static Metadata metadataSJP() {

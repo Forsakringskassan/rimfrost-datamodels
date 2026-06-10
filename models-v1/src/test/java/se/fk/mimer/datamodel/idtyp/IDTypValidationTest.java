@@ -7,9 +7,9 @@ import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 import se.fk.mimer.datamodel.IDTyp;
+import se.fk.mimer.datamodel.fixtures.IDTypFixtures;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
-import static se.fk.mimer.datamodel.fixtures.PersonFixtures.createIdTyp;
 
 public class IDTypValidationTest
 {
@@ -29,7 +29,7 @@ public class IDTypValidationTest
 
     @Test
     void valid_idtyp_hasNoViolations() {
-        IDTyp idtyp = createIdTyp();
+        IDTyp idtyp = IDTypFixtures.createIdTypKundid();
         var violations = validator.validate( idtyp );
         assertTrue(violations.isEmpty(), () -> "Violations: " + violations);
     }

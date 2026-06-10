@@ -24,21 +24,21 @@ public class Anvandare
     private int version;
     private IDTyp idTyp;
     private Collection<ErbjudnaDatamangder> harErbjudnaDatamangder;
-    private Collection<ErbjudanDatamangdsgrupper> tillhorErbjudanDatamangdsgrupper;
+    private Collection<ErbjudnaDatamangdsgrupper> tillhorErbjudnaDatamangdsgrupper;
     private Collection<Behorighetsroll> harBehorighetsroll;
     private Collection<Behorighetsgrupper> tillhorBehorighetsgrupper;
     private Organisationsenhet avserOrganisationsenhet;
     private Yrkesroll harYrkesroll;
     private Collection<Team> tillhorTeam;
 
-    public Anvandare(UUID id, int version, IDTyp idTyp,Collection<ErbjudnaDatamangder> harErbjudnaDatamangder,
-    Collection<ErbjudanDatamangdsgrupper> tillhorErbjudanDatamangdsgrupper,  Collection<Behorighetsroll> harBehorighetsroll, Collection<Behorighetsgrupper> tillhorBehorighetsgrupper, Organisationsenhet avserOrganisationsenhet, Yrkesroll harYrkesroll,Collection<Team> tillhorTeam)
+    public Anvandare( UUID id, int version, IDTyp idTyp, Collection<ErbjudnaDatamangder> harErbjudnaDatamangder,
+                      Collection<ErbjudnaDatamangdsgrupper> tillhorErbjudnaDatamangdsgrupper, Collection<Behorighetsroll> harBehorighetsroll, Collection<Behorighetsgrupper> tillhorBehorighetsgrupper, Organisationsenhet avserOrganisationsenhet, Yrkesroll harYrkesroll, Collection<Team> tillhorTeam)
     {
       this.id = Objects.requireNonNull(id, "id can't be null");
       this.version = version;
       this.idTyp = Objects.requireNonNull(idTyp, "idTyp can't be null");
       this.harErbjudnaDatamangder = Objects.requireNonNull(harErbjudnaDatamangder, "harErbjudnaDatamangder can't be null");
-      this.tillhorErbjudanDatamangdsgrupper = Objects.requireNonNull(tillhorErbjudanDatamangdsgrupper, "tillhorErbjudanDatamangdsgrupper can't be null");
+      this.tillhorErbjudnaDatamangdsgrupper = Objects.requireNonNull( tillhorErbjudnaDatamangdsgrupper, "tillhorErbjudanDatamangdsgrupper can't be null");
       this.harBehorighetsroll = Objects.requireNonNull(harBehorighetsroll, "harBehorighetsroll can't be null");
       this.tillhorBehorighetsgrupper = Objects.requireNonNull(tillhorBehorighetsgrupper, "tillhorBehorighetsgrupper can't be null");
       this.avserOrganisationsenhet = Objects.requireNonNull(avserOrganisationsenhet, "avserOrganisationsenhet can't be null");

@@ -1,14 +1,11 @@
 package se.fk.mimer.datamodel.fixtures;
 
-import se.fk.mimer.datamodel.IDTyp;
+import se.fk.mimer.datamodel.fixtures.utils.CompleteFixtureIDValues;
 import se.fk.mimer.datamodel.person.EnskildNaringsidkare;
 import se.fk.mimer.datamodel.person.FysiskPerson;
 import se.fk.mimer.datamodel.person.Individ;
 import se.fk.mimer.datamodel.person.Persontyp;
 import se.fk.mimer.datamodel.person.adress.Folkbokforingsadress;
-import se.fk.mimer.datamodel.referensdata.IDTyper;
-
-import java.util.UUID;
 
 public class PersonFixtures
 {
@@ -16,59 +13,76 @@ public class PersonFixtures
     {
     }
 
+    public static Folkbokforingsadress FOLKBOKFORINGSADRESS;
+    public static Individ INDIVID;
+    public static FysiskPerson FYSISK_PERSON;
+    public static EnskildNaringsidkare ENSKILD_NARINGSIDKARE;
+    public static Persontyp PERSONTYP;
+
     public static Folkbokforingsadress createFolkbokforingsadress()
     {
-        return Folkbokforingsadress.builder()
-                .id( UUID.randomUUID() )
-                .version( 1 )
-                .careOf( "" )
-                .utdelningsadress1( "Testvägen 1" )
-                .postnummer( "12323" )
-                .postort( "Testia" )
-                .build();
+        if ( FOLKBOKFORINGSADRESS == null )
+        {
+            FOLKBOKFORINGSADRESS = Folkbokforingsadress.builder()
+                    .id( CompleteFixtureIDValues.FOLKBOKFORINGSADRESS_ID )
+                    .version( 1 )
+                    .careOf( "" )
+                    .utdelningsadress1( "Testvägen 1" )
+                    .postnummer( "12323" )
+                    .postort( "Testia" )
+                    .build();
+        }
+        return FOLKBOKFORINGSADRESS;
     }
 
     public static Individ createIndivid()
     {
-        return Individ.builder()
-                .id( UUID.randomUUID() )
-                .build();
+        if ( INDIVID == null )
+        {
+            INDIVID = Individ.builder()
+                    .id( CompleteFixtureIDValues.INDIVID_ID )
+                    .build();
+        }
+        return INDIVID;
     }
 
     public static FysiskPerson createFysiskPerson()
     {
-        return FysiskPerson.builder()
-                .id( UUID.randomUUID().toString() )
-                .efternamn( "Testsson" )
-                .fornamn( "Test" )
-                .kon( "Man" )
-                .adress( createFolkbokforingsadress() )
-                .build();
-    }
-
-    public static IDTyp createIdTyp()
-    {
-        return IDTyp.builder()
-                .id( UUID.randomUUID() )
-                .version( 1 )
-                .idTyp( IDTyper.PERSONNUMMER )
-                .varde( "19420101-4444" )
-                .build();
+        if( FYSISK_PERSON == null )
+        {
+            FYSISK_PERSON = FysiskPerson.builder()
+                    .id( CompleteFixtureIDValues.FYSISKPERSON_ID.toString() )
+                    .efternamn( "Testsson" )
+                    .fornamn( "Test" )
+                    .kon( "Man" )
+                    .adress( createFolkbokforingsadress() )
+                    .build();
+        }
+        return FYSISK_PERSON;
     }
 
     public static EnskildNaringsidkare createEnskildNaringsidkare()
     {
-        return EnskildNaringsidkare.builder().build();
+        if( ENSKILD_NARINGSIDKARE == null )
+        {
+            ENSKILD_NARINGSIDKARE = EnskildNaringsidkare.builder().build();
+        }
+        return ENSKILD_NARINGSIDKARE;
     }
 
     public static Persontyp createPersontyp()
     {
-        return Persontyp.builder()
-                .id( UUID.randomUUID() )
-                .version( 1 )
-                .idTyp( createIdTyp() )
-                .arEnIndivid( createIndivid() )
-                .fysiskPerson( createFysiskPerson() )
-                .build();
+        if ( PERSONTYP == null )
+        {
+            PERSONTYP = Persontyp.builder()
+                    .id( CompleteFixtureIDValues.PERSONTYP_ID )
+                    .version( 1 )
+                    .idTyp( IDTypFixtures.createIdTypKundid() )
+                    .arEnIndivid( createIndivid() )
+                    .fysiskPerson( createFysiskPerson() )
+                    .enskildNaringsidkare( createEnskildNaringsidkare() )
+                    .build();
+        }
+        return PERSONTYP;
     }
 }

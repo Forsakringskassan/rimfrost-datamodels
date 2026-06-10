@@ -408,9 +408,14 @@ Detta gör att historiska payloads alltid kan återprocessas
 
 # Fixtures och testdata
 
-I bland datamodellerna hittar vi paketet "fixtures". Detta paket innehåller precis det, Fixtures för flera klasser som
-är tänkta att snabbt och enkelt skapa fram testobjekt. Istället för att behöva manuellt skapa ett helt Yrkande-objekt med
+I bland datamodellerna hittar vi paketet "fixtures". Detta paket innehåller precis det, Fixtures för alla klasser som
+är tänkta att snabbt och enkelt skapa fram testobjekt. Istället för att behöva manuellt skapa ett helt Yrkande-objekt
+med
 alla tillhörande länkade klasser så går det helt enkelt att kalla på YrkandeFixture och få en sådan skapad.
+
+Fixtures är strukturerade på så sätt att det skapas ett enda sammahållande data-träd, dvs oavsett var i yrkandet som en
+Persontyp skapas så pekar alla på en och samma Persontyp objekt, inte att alla fixtures skapar sin egna fragmenterade
+Persontyp som flyter runt i etern utan några konkreta kopplingar till annat.
 
 ```java
 import se.fk.mimer.datamodel.fixtures.YrkandeFixture;

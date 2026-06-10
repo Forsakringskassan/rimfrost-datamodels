@@ -22,6 +22,7 @@ public class Uppgiftsstatustyp
     public Uppgiftsstatustyp(UUID id, int version, Uppgiftsstatus uppgiftsstatus)
     {
         this.id = Objects.requireNonNull(id, "id can't be null");
+        this.version = version;
         if(version < 1)
         {
             throw new IllegalArgumentException("version can't be less than 1");

@@ -1,6 +1,5 @@
 package se.fk.mimer.datamodel.handlaggning.uppgift;
 
-import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;

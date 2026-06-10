@@ -6,6 +6,7 @@ import lombok.experimental.SuperBuilder;
 import lombok.extern.jackson.Jacksonized;
 
 import java.util.Objects;
+import java.util.UUID;
 
 @Jacksonized
 @Getter
@@ -13,9 +14,9 @@ import java.util.Objects;
 @SuperBuilder
 public class Punkt extends Lagrum
 {
-    public Punkt( String individId, String punktSekvens, String punktBeskrivning, String referensTillAnnanForfattning )
+    public Punkt( UUID id, String individId, String punktSekvens, String punktBeskrivning, String referensTillAnnanForfattning )
     {
-        super( individId );
+        super( id, individId );
         this.punktSekvens = Objects.requireNonNull(punktSekvens, "punktSekvens can't be null");
         if(punktSekvens.isBlank())
         {

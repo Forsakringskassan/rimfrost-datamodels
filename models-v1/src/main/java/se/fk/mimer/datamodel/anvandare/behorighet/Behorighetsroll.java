@@ -19,7 +19,7 @@ public class Behorighetsroll
     private int version;
     private String namn;
     private String beskrivning;
-    private Behorighetsroller behorighetsroll;
+    private Behorighetsroller behorighetsroller;
     private Behorighetsgrupper tillhorBehorighetsgrupp;
 
     public Optional<Behorighetsgrupper> getTillhorBehorighetsgrupp()
@@ -37,7 +37,7 @@ public class Behorighetsroll
             throw new IllegalArgumentException("namn can't be blank");
         }
         this.beskrivning = Objects.requireNonNull(beskrivning, "beskrivning can't be null");
-        this.behorighetsroll = Objects.requireNonNull(behorighetsroll, "behorighetsroll can't be null");
+        this.behorighetsroller = Objects.requireNonNull(behorighetsroll, "behorighetsroll can't be null");
         this.tillhorBehorighetsgrupp = tillhorBehorighetsgrupp;
     }
 }

@@ -21,14 +21,14 @@ public class Team
     private String namn;
     private Teamtyp teamtyp;
     private Organisationsenhet tillhorOrganisationsenhet;
-    private Anvandare kontaktAnvandare;
+    private UUID kontaktAnvandare;
 
     public Optional<String> getNamn()
     {
         return Optional.ofNullable( namn );
     }
 
-    public Team(UUID id, int version, String namn, Teamtyp teamtyp, Organisationsenhet tillhorOrganisationsenhet, Anvandare kontaktAnvandare)
+    public Team(UUID id, int version, String namn, Teamtyp teamtyp, Organisationsenhet tillhorOrganisationsenhet, UUID kontaktAnvandare)
     {
         this.id = Objects.requireNonNull(id, "id can't be null");
         this.version = version;

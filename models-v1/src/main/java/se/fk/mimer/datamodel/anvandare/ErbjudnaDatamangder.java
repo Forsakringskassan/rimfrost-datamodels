@@ -20,16 +20,16 @@ public class ErbjudnaDatamangder
     private String namn;
     private String beskrivning;
     private se.fk.mimer.datamodel.referensdata.anvandare.ErbjudnaDatamangder erbjudnaDatamangder;
-    private ErbjudanDatamangdsgrupper tillhorErbjudanDatamangdsgrupp;
+    private ErbjudnaDatamangdsgrupper tillhorErbjudanDatamangdsgrupp;
 
-    public Optional<ErbjudanDatamangdsgrupper> getTillhorErbjudanDatamangdsgrupp()
+    public Optional<ErbjudnaDatamangdsgrupper> getTillhorErbjudanDatamangdsgrupp()
     {
         return Optional.ofNullable( tillhorErbjudanDatamangdsgrupp );
     }
     public  ErbjudnaDatamangder
             (UUID id, int version, String namn, String beskrivning,
              se.fk.mimer.datamodel.referensdata.anvandare.ErbjudnaDatamangder erbjudnaDatamangder,
-             ErbjudanDatamangdsgrupper tillhorErbjudanDatamangdsgrupp)
+             ErbjudnaDatamangdsgrupper tillhorErbjudanDatamangdsgrupp)
     {
         this.id = Objects.requireNonNull(id, "id can't be null");
         this.version = version;

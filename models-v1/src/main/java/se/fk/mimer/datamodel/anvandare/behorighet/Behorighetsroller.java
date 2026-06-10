@@ -17,7 +17,7 @@ public class Behorighetsroller
 {
     private UUID id;
     private int version;
-    private Behorighetsrolltyper behorighetsroll;
+    private Behorighetsrolltyper behorighetsrolltyp;
 
     public Behorighetsroller(UUID id, int version, Behorighetsrolltyper behorighetsroll)
     {
@@ -27,6 +27,6 @@ public class Behorighetsroller
         {
             throw new IllegalArgumentException("version can't be less than 1");
         }
-        this.behorighetsroll = Objects.requireNonNull(behorighetsroll, "behorighetsroll can't be blank");
+        this.behorighetsrolltyp = Objects.requireNonNull(behorighetsroll, "behorighetsroll can't be blank");
     }
 }

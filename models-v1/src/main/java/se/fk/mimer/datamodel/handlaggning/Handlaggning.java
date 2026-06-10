@@ -1,6 +1,5 @@
 package se.fk.mimer.datamodel.handlaggning;
 
-import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
@@ -22,7 +21,7 @@ public class Handlaggning
     private int version;
     private Handlaggningsspecifikation avserHandlaggningsspecifikation;
     private Anvandare avserBesvarAvAnvandare;
-    private HandlaggningsIDTyp handlaggningsIdTyp;
+    private HandlaggningsIDTyp handlaggningsIDTyp;
     private String handlaggningsIdVarde;
     private ZonedDateTime skapadTS;
     private ZonedDateTime avslutadTS;
@@ -42,15 +41,16 @@ public class Handlaggning
         return Optional.ofNullable( avslutadTS );
     }
 
-    public Handlaggning(UUID id, int version, Handlaggningsspecifikation avserHandlaggningsspecifikation, HandlaggningsIDTyp handlaggningsIdTyp,String handlaggningsIdVarde,ZonedDateTime skapadTS)
+    public Handlaggning( UUID id, int version, Handlaggningsspecifikation avserHandlaggningsspecifikation, HandlaggningsIDTyp handlaggningsIDTyp, String handlaggningsIdVarde, ZonedDateTime skapadTS)
     {
         this.id = Objects.requireNonNull(id, "id can't be null");
         if(version < 1)
         {
             throw new IllegalArgumentException("version can't be less than 1");
         }
+        this.version = version;
         this.avserHandlaggningsspecifikation = Objects.requireNonNull(avserHandlaggningsspecifikation, "avserHandlaggningsspecifikation can't be null");
-        this.handlaggningsIdTyp = Objects.requireNonNull(handlaggningsIdTyp, "handlaggningsIdTyp can't be null");
+        this.handlaggningsIDTyp = Objects.requireNonNull( handlaggningsIDTyp, "handlaggningsIdTyp can't be null");
         this.handlaggningsIdVarde = Objects.requireNonNull(handlaggningsIdVarde, "handlaggningsIdVarde can't be null");
         if(handlaggningsIdVarde.isBlank())
         {

@@ -1,7 +1,6 @@
 package se.fk.mimer.datamodel.handlaggning.uppgift;
 
-import com.fasterxml.jackson.annotation.JsonProperty;
-import lombok.AccessLevel;
+import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
@@ -9,11 +8,11 @@ import lombok.extern.jackson.Jacksonized;
 import se.fk.mimer.datamodel.handlaggning.uppgift.regelutfall.Regelutfallstyp;
 
 import java.time.ZonedDateTime;
-import java.util.ArrayList;
 import java.util.Collection;
 import java.util.List;
 import java.util.Optional;
 import java.util.Objects;
+import java.util.UUID;
 
 @Jacksonized
 @Getter
@@ -21,28 +20,39 @@ import java.util.Objects;
 @SuperBuilder
 public class Uppgift extends Basuppgift
 {
+    private UUID id;
+    private int version;
     private ZonedDateTime planeradTillTS;
     private ZonedDateTime utfordTS;
     private Uppgiftsstatustyp uppgiftsstatus;
     private FSSAInformationstyp fssaInfo;
     private Uppgiftsspecifikation avserUppgiftsspecifikation;
     private String aktivitetId;
-    @Setter( AccessLevel.NONE )
-    @JsonProperty( access = JsonProperty.Access.READ_ONLY)
-    private final List<Uppgiftsdata> underlag = new ArrayList<>();
-    @Setter( AccessLevel.NONE )
-    @JsonProperty( access = JsonProperty.Access.READ_ONLY)
-    private final List<Uppgiftsdata> resultat = new ArrayList<>();
-    @Setter( AccessLevel.NONE )
-    @JsonProperty( access = JsonProperty.Access.READ_ONLY)
+    private List<Uppgiftsdata> underlag;
+    private List<Uppgiftsdata> resultat;
     private Regelutfall utfall;
 
-    public Uppgift(ZonedDateTime planeradTillTS, Uppgiftsstatustyp uppgiftsstatus, FSSAInformationstyp fssaInfo, Uppgiftsspecifikation avserUppgiftsspecifikation)
+    public Uppgift( UUID id, int version, ZonedDateTime planeradTillTS, ZonedDateTime utfordTS,
+                    Uppgiftsstatustyp uppgiftsstatus,
+                    FSSAInformationstyp fssaInfo, Uppgiftsspecifikation avserUppgiftsspecifikation,
+                    String aktivitetId, List<Uppgiftsdata> underlag, List<Uppgiftsdata> resultat, Regelutfall utfall )
     {
-        this.planeradTillTS = Objects.requireNonNull(planeradTillTS, "planeradTillTS can't be null");
-        this.uppgiftsstatus = Objects.requireNonNull(uppgiftsstatus, "uppgiftsstatus can't be null");
-        this.fssaInfo = Objects.requireNonNull(fssaInfo, "fssaInfo can't be null");
-        this.avserUppgiftsspecifikation = Objects.requireNonNull(avserUppgiftsspecifikation, "avserUppgiftsspecifikation can't be null");
+        this.id = Objects.requireNonNull( id, "id can't be null" );
+        this.version = version;
+        if(version < 1)
+        {
+            throw new IllegalArgumentException("version can't be less than 1");
+        }
+        this.planeradTillTS = Objects.requireNonNull( planeradTillTS, "planeradTillTS can't be null" );
+        this.utfordTS = utfordTS;
+        this.uppgiftsstatus = Objects.requireNonNull( uppgiftsstatus, "uppgiftsstatus can't be null" );
+        this.fssaInfo = Objects.requireNonNull( fssaInfo, "fssaInfo can't be null" );
+        this.avserUppgiftsspecifikation = Objects.requireNonNull( avserUppgiftsspecifikation,
+                "avserUppgiftsspecifikation can't be null" );
+        this.aktivitetId = aktivitetId;
+        this.underlag = underlag;
+        this.resultat = resultat;
+        this.utfall = utfall;
     }
 
     public Optional<ZonedDateTime> getUtfordTS()
@@ -111,7 +121,8 @@ public class Uppgift extends Basuppgift
 
     public void removeUtfall()
     {
-        if( getUtfall().isPresent() ){
+        if( getUtfall().isPresent() )
+        {
             this.utfall = null;
         }
     }

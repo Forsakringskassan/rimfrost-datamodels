@@ -7,6 +7,7 @@ import lombok.extern.jackson.Jacksonized;
 
 import java.time.ZonedDateTime;
 import java.util.Objects;
+import java.util.UUID;
 
 @Jacksonized
 @Getter
@@ -14,12 +15,12 @@ import java.util.Objects;
 @SuperBuilder
 public class ParagrafArtikel extends Lagrum
 {
-    public ParagrafArtikel( String individId, String paragrafArtikelId, String paragrafArtikelnamn,
+    public ParagrafArtikel( UUID id, String individId, String paragrafArtikelId, String paragrafArtikelnamn,
                             String paragrafBeskrivning, String avdelningNamn, String underavdelningNamn,
                             String rubrik, String underrubrik, String referensTillAnnanForfattning,
                             ZonedDateTime paragrafGiltigFrom, ZonedDateTime paragrafGiltigTom )
     {
-        super( individId );
+        super( id, individId );
         this.paragrafArtikelId = Objects.requireNonNull(paragrafArtikelId, "paragrafArtikelId, can't be null");
         if(paragrafArtikelId.isBlank())
         {

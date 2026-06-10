@@ -1,29 +1,25 @@
 package se.fk.mimer.datamodel.person;
 
-import com.fasterxml.jackson.databind.DeserializationFeature;
+import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.fasterxml.jackson.databind.SerializationFeature;
-import com.fasterxml.jackson.datatype.jdk8.Jdk8Module;
 import jakarta.validation.Validation;
 import jakarta.validation.Validator;
 import jakarta.validation.ValidatorFactory;
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
+import se.fk.mimer.datamodel.fixtures.PersonFixtures;
+import se.fk.mimer.datamodel.utils.ObjectMapperProducer;
 
+import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
+import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
-import static se.fk.mimer.datamodel.fixtures.PersonFixtures.createFysiskPerson;
-import static se.fk.mimer.datamodel.fixtures.PersonFixtures.createPersontyp;
 
 public class PersontypClassesValidationTest
 {
     private static ValidatorFactory factory;
     private static Validator validator;
-    ObjectMapper mapper = new ObjectMapper()
-            .registerModule( new Jdk8Module() )
-            .enable( DeserializationFeature.ACCEPT_SINGLE_VALUE_AS_ARRAY )
-            .configure( SerializationFeature.WRITE_DATES_AS_TIMESTAMPS, false )
-            .disable( DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES );
+    ObjectMapper mapper = ObjectMapperProducer.getStaticObjectMapper();
 
     @BeforeAll
     static void setupValidator() {
@@ -38,7 +34,7 @@ public class PersontypClassesValidationTest
 
     @Test
     void valid_person_hasNoViolations() {
-        Persontyp persontyp = createPersontyp();
+        Persontyp persontyp = PersonFixtures.createPersontyp();
         var violations = validator.validate( persontyp );
         assertTrue(violations.isEmpty(), () -> "Violations: " + violations);
     }
@@ -46,8 +42,42 @@ public class PersontypClassesValidationTest
     @Test
     void valid_fysiskPerson_hasNoViolations()
     {
-        FysiskPerson person = createFysiskPerson();
+        FysiskPerson person = PersonFixtures.createFysiskPerson();
         var violations = validator.validate( person );
         assertTrue( violations.isEmpty(), () -> "Violations: " + violations );
+    }
+
+    @Test
+    void valid_persontyp_canBeSerialized()
+    {
+        Persontyp persontyp = PersonFixtures.createPersontyp();
+        assertDoesNotThrow( () -> mapper.writeValueAsString( persontyp ) );
+    }
+
+    @Test
+    void valid_fysiskPerson_canBeSerialized()
+    {
+        FysiskPerson fysiskPerson = PersonFixtures.createFysiskPerson();
+        assertDoesNotThrow( () -> mapper.writeValueAsString( fysiskPerson ) );
+    }
+
+    @Test
+    void valid_persontyp_canBeDeserialized() throws JsonProcessingException
+    {
+        Persontyp persontyp = PersonFixtures.createPersontyp();
+        String persontypJson = mapper.writeValueAsString( persontyp );
+        assertDoesNotThrow( () -> mapper.readValue( persontypJson, Persontyp.class ) );
+        Persontyp deserializedPersontyp = mapper.readValue( persontypJson, Persontyp.class );
+        assertEquals( persontyp.getId(), deserializedPersontyp.getId() );
+    }
+
+    @Test
+    void valid_fysiskPerson_canBeDeserialized() throws JsonProcessingException
+    {
+        FysiskPerson fysiskPerson = PersonFixtures.createFysiskPerson();
+        String fysiskPersonJson = mapper.writeValueAsString( fysiskPerson );
+        assertDoesNotThrow( () -> mapper.readValue( fysiskPersonJson, FysiskPerson.class ) );
+        FysiskPerson deserializedFysiskPerson = mapper.readValue( fysiskPersonJson, FysiskPerson.class );
+        assertEquals( fysiskPerson.getId(), deserializedFysiskPerson.getId() );
     }
 }
