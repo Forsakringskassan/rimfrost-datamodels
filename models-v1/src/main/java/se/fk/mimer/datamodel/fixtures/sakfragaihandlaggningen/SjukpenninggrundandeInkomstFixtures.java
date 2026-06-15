@@ -7,6 +7,7 @@ import se.fk.mimer.datamodel.fixtures.regel.RegelFixtures;
 import se.fk.mimer.datamodel.fixtures.utils.CompleteFixtureIDValues;
 import se.fk.mimer.datamodel.fixtures.utils.TestValues;
 import se.fk.mimer.datamodel.fixtures.yrkande.YrkandeFixtures;
+import se.fk.mimer.datamodel.referensdata.forman.Sakfragetyper;
 import se.fk.mimer.datamodel.referensdata.sakfraga.medanknytningtillformaner.SFBInkomsttyper;
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.medanknytningtillformaner.SFBInkomsttyp;
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.medanknytningtillformaner.SjukpenninggrundandeInkomst;
@@ -47,7 +48,7 @@ public class SjukpenninggrundandeInkomstFixtures
                     .SFBInkomstTom( TestValues.now().minusDays( 10 ) )
                     .periodisering( ErsattningFixtures.createPeriodisering() )
                     .avserInkomst( List.of( InkomstFixtures.createInkomstAvTjanst() ) )
-                    .avserSakfragetyp( SakfragetypFixtures.createSakfragetyp() )
+                    .avserSakfragetyp( Sakfragetyper.SJUKPENNINGGRUNDANDE_INKOMST )
                     .id( CompleteFixtureIDValues.SJUKPENNINGGRUNDANDEINKOMST_ID )
                     .version( 1 )
                     .from( TestValues.now().minusDays( 25 ) )

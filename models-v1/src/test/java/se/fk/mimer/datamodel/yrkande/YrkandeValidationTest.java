@@ -68,5 +68,6 @@ public class YrkandeValidationTest
         assertDoesNotThrow( () -> mapper.readValue( yrkandeJson, Yrkande.class ) );
         Yrkande deserializedYrkande = mapper.readValue( yrkandeJson, Yrkande.class );
         assertEquals( yrkande.getId(), deserializedYrkande.getId() );
+        assertEquals( yrkande.getAvserIngang(), deserializedYrkande.getAvserIngang() );
     }
 }

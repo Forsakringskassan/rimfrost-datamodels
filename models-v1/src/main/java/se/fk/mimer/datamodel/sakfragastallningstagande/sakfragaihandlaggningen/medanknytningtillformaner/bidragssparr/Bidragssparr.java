@@ -53,7 +53,7 @@ public class Bidragssparr extends SakfragaIHandlaggningen
             throw new IllegalArgumentException( "utredningId can't be less than 1" );
         }
         this.kundid = Objects.requireNonNull( kundid, "kundid can't be null" );
-        this.bidragssparr = Objects.requireNonNull( bidragssparr, "bidragssparr can't be null" );
+        this.bidragssparr = bidragssparr;
         this.bidragssparrstyp = Objects.requireNonNull( bidragssparrstyp, "Bidragssparrstyp can't be null" );
         this.utredningstyp = Objects.requireNonNull( utredningstyp, "feltyp can't be null" );
         this.forutsattningstyp = Objects.requireNonNull( forutsattningstyp, "forutsattningstyp can't be null" );
@@ -65,10 +65,7 @@ public class Bidragssparr extends SakfragaIHandlaggningen
                 "anledningstypForAndradBedomning can't be null" );
         this.bidragssparrsstatus = Objects.requireNonNull( bidragssparrsstatus, "bidragssparrsstatus can't be null" );
         this.bidragssparrAndringsinformationId = bidragssparrAndringsinformationId;
-        this.bidragssparrsstatus = Objects.requireNonNull( bidragssparrsstatus, "bidragssparrsstatus can't be null" );
-        this.bidragssparrAndringsinformationId = bidragssparrAndringsinformationId;
-        this.bidragssparrAndringsinformationVersion = Objects.requireNonNull( bidragssparrAndringsinformationVersion,
-                "bidragssparrAndringsinformationVersion can't be null" );
+        this.bidragssparrAndringsinformationVersion = bidragssparrAndringsinformationVersion;
         if( bidragssparrAndringsinformationVersion < 0 )
         {
             throw new IllegalArgumentException( "bidragssparrAndringsinformationVersion can't be less than 0" );

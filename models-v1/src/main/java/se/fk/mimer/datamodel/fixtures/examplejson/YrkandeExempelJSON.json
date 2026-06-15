@@ -1,68 +1,68 @@
 {
-  "id" : "019eb19d-8e07-7ce1-a606-40c262d1ae31",
+  "id" : "019ecb45-906b-79c4-897d-faf76ae3744b",
   "version" : 1,
   "avserBeslut" : [ {
-    "id" : "019eb19d-8e0a-7339-b72c-36375aa604f1",
+    "id" : "019ecb45-906e-7127-8918-a10e1d7aa63a",
     "version" : 1,
-    "beslutsDatum" : "2026-06-10T14:59:13.7788612+02:00",
+    "beslutsDatum" : "2026-06-15T14:33:14.9326102+02:00",
     "beslutsfattare" : {
-      "id" : "019eb19d-8e0e-7ee3-b634-ed963bf4a345",
+      "id" : "019ecb45-906f-7c0f-83ed-34a0a194256c",
       "version" : 1,
       "idTyp" : "KUNDID",
       "varde" : "1942011014444",
       "avserOrganisation" : null
     },
     "beslutsrader" : [ {
-      "id" : "019eb19d-8e0a-7341-8c45-568715edfbf1",
+      "id" : "019ecb45-906e-78dd-b26a-40bbb40906d4",
       "version" : 1,
-      "avserSakfragaStallningstaganden" : [ "019eb19d-8e0b-7a6e-926b-a9bf02cdb759" ],
+      "avserSakfragaStallningstaganden" : [ "019ecb45-906f-7333-a619-ce62962c2700" ],
       "beslutstyp" : {
-        "id" : "019eb19d-8e0a-726a-924a-9749ec1e3b02",
+        "id" : "019ecb45-906e-7510-a590-6c7ef369e534",
         "versionsbesluttyp" : "SLUTGILTIGT"
       },
       "beslutsutfallstyp" : {
-        "id" : "019eb19d-8e0b-77a0-a8d0-3f83a39ab78a",
+        "id" : "019ecb45-906e-7c19-a97a-7da240baf8b7",
         "version" : 1,
         "beslutsutfall" : "BEVILJAT"
       },
       "avslutstyp" : {
-        "id" : "019eb19d-8e0a-7a98-bcab-d097f0b92feb",
+        "id" : "019ecb45-906e-7844-b93c-651c7a755ea2",
         "version" : 1,
         "avslutstyp" : "SAKFRAGA_PAPROVAD"
       }
     } ]
   } ],
   "avserSakfragaStallningstagande" : [ {
-    "id" : "019eb19d-8e0b-7a6e-926b-a9bf02cdb759",
+    "id" : "019ecb45-906f-7333-a619-ce62962c2700",
     "version" : 1,
-    "from" : "2026-06-10T14:59:14.5180655+02:00",
-    "tom" : "2026-06-11T14:59:14.5180655+02:00",
+    "from" : "2026-06-15T14:33:15.7644713+02:00",
+    "tom" : "2026-06-16T14:33:15.7644713+02:00",
     "yrkandestatus" : {
-      "id" : "019eb19d-8e0b-77a0-834d-f88c642b8075",
+      "id" : "019ecb45-906e-7d1a-8790-92d2de80a99d",
       "version" : 1,
       "status" : "YRKAT"
     },
     "avserPersontyper" : [ {
-      "id" : "019eb19d-8e0f-7836-9103-b6d7d927ce1d",
+      "id" : "019ecb45-906f-72fe-84bf-bb3e16958711",
       "version" : 1,
       "idTyp" : {
-        "id" : "019eb19d-8e0e-7ee3-b634-ed963bf4a345",
+        "id" : "019ecb45-906f-7c0f-83ed-34a0a194256c",
         "version" : 1,
         "idTyp" : "KUNDID",
         "varde" : "1942011014444",
         "avserOrganisation" : null
       },
       "arEnIndivid" : {
-        "id" : "019eb19d-8e0f-7553-8b70-7884d23d4c4c"
+        "id" : "019ecb45-906f-7bc3-bcc8-5606754d3e8d"
       },
       "juridiskPersonForOrganisation" : null,
       "fysiskPerson" : {
-        "id" : "019eb19d-8e0f-7d16-aa1a-30fa46180379",
+        "id" : "019ecb45-906f-7fb5-9543-658c8fac61d4",
         "efternamn" : "Testsson",
         "fornamn" : "Test",
         "kon" : "Man",
         "adress" : {
-          "id" : "019eb19d-8e0f-7025-b8d0-990cb87208ab",
+          "id" : "019ecb45-906f-7eb3-a984-3e109c68cf91",
           "version" : 1,
           "careOf" : "",
           "utdelningsadress1" : "Testvägen 1",
@@ -76,16 +76,16 @@
         "value" : "NOT IMPLEMENTED YET"
       }
     } ],
-    "faststallsForYrkande" : "019eb19d-8e07-7ce1-a606-40c262d1ae31",
+    "faststallsForYrkande" : "019ecb45-906b-79c4-897d-faf76ae3744b",
     "godkandRegler" : [ {
-      "id" : "019eb19d-8e0a-7301-b16f-f90fca4a52ce",
+      "id" : "019ecb45-906e-7908-bdf2-33f286a23de8",
       "version" : 1,
-      "regelIdFKVERA" : "89f5e0e1-aab4-436e-917d-c8a8601a315e",
+      "regelIdFKVERA" : "5a6443be-e601-45eb-8695-7e4a6254b10a",
       "beskrivning" : "Testbeskrivning för testande under tester.",
       "avslagstext" : "Testavslag",
       "referensTillFordjupadRegeltolkning" : "Testfördjupning för annan regeltolkning",
       "lagrum" : [ {
-        "id" : "019eb19d-8e10-7077-a4e7-d3e1d56786ea",
+        "id" : "019ecb45-9070-7bfb-9729-6c86d4387d37",
         "individId" : null,
         "paragrafArtikelId" : "TestparagrafId010203",
         "paragrafArtikelNamn" : "§Test, Artikel Test",
@@ -95,19 +95,19 @@
         "rubrik" : "Testrubrik",
         "underrubrik" : "Testunderrubrik",
         "referensTillAnnanForfattning" : "Testbalken §3 Testkapitlet 5",
-        "paragrafGiltigFrom" : "2025-06-10T14:59:14.2739642+02:00",
+        "paragrafGiltigFrom" : "2025-06-15T14:33:15.4869514+02:00",
         "paragrafGiltigTom" : null
       } ]
     } ],
     "avslagPaGrundAvRegler" : [ {
-      "id" : "019eb19d-8e0a-7529-9b4b-9c38a5707806",
+      "id" : "019ecb45-906e-71d7-86f9-006433451574",
       "version" : 1,
-      "regelIdFKVERA" : "4b83db7b-38be-421a-854a-4f647bba2e1c",
+      "regelIdFKVERA" : "0a2fec18-cb67-485e-ba38-edf3a317eb3a",
       "beskrivning" : "Testbeskrivning för testande under tester.",
       "avslagstext" : "Testavslag",
       "referensTillFordjupadRegeltolkning" : "Testfördjupning för annan regeltolkning",
       "lagrum" : [ {
-        "id" : "019eb19d-8e10-719e-9f86-da02b663152a",
+        "id" : "019ecb45-9070-7010-ac91-f489ccdf001f",
         "individId" : null,
         "paragrafArtikelId" : "TestparagrafId030405",
         "paragrafArtikelNamn" : "§Test, Artikel Test",
@@ -117,95 +117,427 @@
         "rubrik" : "Testrubrik",
         "underrubrik" : "Testunderrubrik",
         "referensTillAnnanForfattning" : "Testbalken §3 Testkapitlet 3",
-        "paragrafGiltigFrom" : "2021-06-10T14:59:14.5230668+02:00",
-        "paragrafGiltigTom" : "2025-06-10T14:59:14.5230668+02:00"
+        "paragrafGiltigFrom" : "2021-06-15T14:33:15.7684887+02:00",
+        "paragrafGiltigTom" : "2025-06-15T14:33:15.7684887+02:00"
       } ]
     } ],
     "avserSakfragetyp" : {
-      "id" : "019eb19d-8e0e-75a5-b25c-737c60dda33a",
+      "kod" : "bsp",
+      "id" : "https://data.sfa.se/fk/fk-arende/sakfragetyper/bidragssparr",
       "version" : 1,
-      "berattigadSakfragetyp" : "SJUKPENNING",
-      "anknytandeSakfragetyp" : "BIDRAGSSPARR",
-      "sakfragetypkategori" : "DAGERSATTNING",
-      "tillhorProdukt" : [ {
-        "id" : "019eb19d-8e0e-765a-90b2-62133e85562e",
+      "namn" : "Bidragsspärr",
+      "tillhorProdukt" : {
+        "kod" : "bsp",
+        "id" : "https://data.sfa.se/fk/fk-arende/produkttyper/bsp",
         "version" : 1,
-        "produkttyp" : "SJUKPENNING",
-        "produktnamn" : "Testförmån",
-        "beskrivning" : "Testbeskrivning",
+        "namn" : "Bidragsspärr",
         "tillhorOrganisationsenhet" : {
-          "id" : "019eb19d-8e0e-7492-8bca-573a03cc95da",
+          "kod" : "forsakringskassan",
+          "id" : "https://data.sfa.se/fk/fk-arende/organisationsenheter/forsakringskassan",
           "version" : 1,
-          "namn" : "Testenhet",
-          "kod" : "TE",
+          "namn" : "Forsäkringskassan",
           "tillhorOrganisation" : {
-            "id" : "019eb19d-8e0f-77c4-aa6c-05c02045cde3",
+            "kod" : "forsakringskassan",
+            "id" : "https://data.sfa.se/fk/bolagsverket/forsakringskassan",
             "version" : 1,
             "organisationsFormkod" : {
-              "id" : "019eb19d-8e0e-7c69-b092-5462a9c0e994",
+              "kod" : "fk",
+              "id" : "https://data.sfa.se/fk/bolagsverket/organisations-formkoder/fk",
               "version" : 1,
-              "kod" : "A_KASSA"
+              "namn" : "Försäkringskassan"
             },
-            "juridiskFormkod" : {
-              "id" : "019eb19d-8e0e-79ea-a4dc-51c1f7cec232",
+            "juridiskFormkodKod" : {
+              "kod" : "statliga-myndigheter-81",
+              "id" : "https://data.sfa.se/fk/bolagsverket/juridiska-formkoder/statliga-myndigheter-81",
               "version" : 1,
-              "kod" : "AKTIEBOLAG_OVRIGA_49"
+              "namn" : "Statliga myndigheter"
             },
-            "organisationsIdentitetskod" : {
-              "id" : "019eb19d-8e0f-76bd-9a0b-04a8241354b1",
+            "organisationsIdentitetsKod" : {
+              "kod" : "organisationsnummer",
+              "id" : "https://data.sfa.se/fk/bolagsverket/organisationsidentitetskoder/organisationsnummer",
               "version" : 1,
-              "kod" : "ORGANISATIONSNUMMER",
-              "varde" : "ABAB"
+              "namn" : "Organisationsnummer"
             }
           }
         }
-      } ],
-      "initierasAvIngangar" : [ {
-        "id" : "019eb19d-8e0e-7ef2-a52a-bba0977f80a3",
+      },
+      "initierasAvIngang" : {
+        "kod" : "bsp",
+        "id" : "https://data.sfa.se/fk/fk-arende/ingangstyper/bsp",
         "version" : 1,
-        "ingangstyp" : "ANSOKA_OM_SJUKPENNING",
-        "tillhorProdukt" : [ {
-          "id" : "019eb19d-8e0e-765a-90b2-62133e85562e",
+        "namn" : "Bidragsspärr",
+        "avserProdukttyp" : {
+          "kod" : "bsp",
+          "id" : "https://data.sfa.se/fk/fk-arende/produkttyper/bsp",
           "version" : 1,
-          "produkttyp" : "SJUKPENNING",
-          "produktnamn" : "Testförmån",
-          "beskrivning" : "Testbeskrivning",
+          "namn" : "Bidragsspärr",
           "tillhorOrganisationsenhet" : {
-            "id" : "019eb19d-8e0e-7492-8bca-573a03cc95da",
+            "kod" : "forsakringskassan",
+            "id" : "https://data.sfa.se/fk/fk-arende/organisationsenheter/forsakringskassan",
             "version" : 1,
-            "namn" : "Testenhet",
-            "kod" : "TE",
+            "namn" : "Forsäkringskassan",
             "tillhorOrganisation" : {
-              "id" : "019eb19d-8e0f-77c4-aa6c-05c02045cde3",
+              "kod" : "forsakringskassan",
+              "id" : "https://data.sfa.se/fk/bolagsverket/forsakringskassan",
               "version" : 1,
               "organisationsFormkod" : {
-                "id" : "019eb19d-8e0e-7c69-b092-5462a9c0e994",
+                "kod" : "fk",
+                "id" : "https://data.sfa.se/fk/bolagsverket/organisations-formkoder/fk",
                 "version" : 1,
-                "kod" : "A_KASSA"
+                "namn" : "Försäkringskassan"
               },
-              "juridiskFormkod" : {
-                "id" : "019eb19d-8e0e-79ea-a4dc-51c1f7cec232",
+              "juridiskFormkodKod" : {
+                "kod" : "statliga-myndigheter-81",
+                "id" : "https://data.sfa.se/fk/bolagsverket/juridiska-formkoder/statliga-myndigheter-81",
                 "version" : 1,
-                "kod" : "AKTIEBOLAG_OVRIGA_49"
+                "namn" : "Statliga myndigheter"
               },
-              "organisationsIdentitetskod" : {
-                "id" : "019eb19d-8e0f-76bd-9a0b-04a8241354b1",
+              "organisationsIdentitetsKod" : {
+                "kod" : "organisationsnummer",
+                "id" : "https://data.sfa.se/fk/bolagsverket/organisationsidentitetskoder/organisationsnummer",
                 "version" : 1,
-                "kod" : "ORGANISATIONSNUMMER",
-                "varde" : "ABAB"
+                "namn" : "Organisationsnummer"
               }
             }
           }
-        } ],
-        "beskrivning" : "Testbeskrivning"
-      } ],
-      "beskrivning" : "Testsakfråga"
+        }
+      }
     },
     "yrkandeVersion" : 1,
     "utredningId" : 1234509876,
     "kundid" : "1942010144441",
     "bidragssparr" : true,
-    "bidragssparrstyp" : "KAPITEL_27_SJUKPENNING",
+    "bidragssparrstyp" : {
+      "kod" : "sjukpenning",
+      "id" : "https://data.sfa.se/fk/fk-arende/bidragssparrstyper/sjukpenning",
+      "version" : 1,
+      "namn" : "Sjukpenning enligt Kapitel 27",
+      "avserSakfragor" : [ {
+        "kod" : "sjukpenning",
+        "id" : "https://data.sfa.se/fk/fk-arende/sakfragetyper/sjukpenning",
+        "version" : 1,
+        "namn" : "Sjukpenning",
+        "tillhorProdukt" : {
+          "kod" : "gemensam",
+          "id" : "https://data.sfa.se/fk/fk-arende/produkttyper/gemensam",
+          "version" : 1,
+          "namn" : "Gemensam produkt",
+          "tillhorOrganisationsenhet" : {
+            "kod" : "forsakringskassan",
+            "id" : "https://data.sfa.se/fk/fk-arende/organisationsenheter/forsakringskassan",
+            "version" : 1,
+            "namn" : "Forsäkringskassan",
+            "tillhorOrganisation" : {
+              "kod" : "forsakringskassan",
+              "id" : "https://data.sfa.se/fk/bolagsverket/forsakringskassan",
+              "version" : 1,
+              "organisationsFormkod" : {
+                "kod" : "fk",
+                "id" : "https://data.sfa.se/fk/bolagsverket/organisations-formkoder/fk",
+                "version" : 1,
+                "namn" : "Försäkringskassan"
+              },
+              "juridiskFormkodKod" : {
+                "kod" : "statliga-myndigheter-81",
+                "id" : "https://data.sfa.se/fk/bolagsverket/juridiska-formkoder/statliga-myndigheter-81",
+                "version" : 1,
+                "namn" : "Statliga myndigheter"
+              },
+              "organisationsIdentitetsKod" : {
+                "kod" : "organisationsnummer",
+                "id" : "https://data.sfa.se/fk/bolagsverket/organisationsidentitetskoder/organisationsnummer",
+                "version" : 1,
+                "namn" : "Organisationsnummer"
+              }
+            }
+          }
+        },
+        "initierasAvIngang" : {
+          "kod" : "ansoka-om-sjukpenning",
+          "id" : "https://data.sfa.se/fk/fk-arende/ingangstyper/ansoka-om-sjukpenning",
+          "version" : 1,
+          "namn" : "Ansöka om sjukpenning",
+          "avserProdukttyp" : {
+            "kod" : "sjukpenning",
+            "id" : "https://data.sfa.se/fk/fk-arende/produkttyper/sjukpenning",
+            "version" : 1,
+            "namn" : "Sjukpenning",
+            "tillhorOrganisationsenhet" : {
+              "kod" : "forsakringskassan",
+              "id" : "https://data.sfa.se/fk/fk-arende/organisationsenheter/forsakringskassan",
+              "version" : 1,
+              "namn" : "Forsäkringskassan",
+              "tillhorOrganisation" : {
+                "kod" : "forsakringskassan",
+                "id" : "https://data.sfa.se/fk/bolagsverket/forsakringskassan",
+                "version" : 1,
+                "organisationsFormkod" : {
+                  "kod" : "fk",
+                  "id" : "https://data.sfa.se/fk/bolagsverket/organisations-formkoder/fk",
+                  "version" : 1,
+                  "namn" : "Försäkringskassan"
+                },
+                "juridiskFormkodKod" : {
+                  "kod" : "statliga-myndigheter-81",
+                  "id" : "https://data.sfa.se/fk/bolagsverket/juridiska-formkoder/statliga-myndigheter-81",
+                  "version" : 1,
+                  "namn" : "Statliga myndigheter"
+                },
+                "organisationsIdentitetsKod" : {
+                  "kod" : "organisationsnummer",
+                  "id" : "https://data.sfa.se/fk/bolagsverket/organisationsidentitetskoder/organisationsnummer",
+                  "version" : 1,
+                  "namn" : "Organisationsnummer"
+                }
+              }
+            }
+          }
+        }
+      }, {
+        "kod" : "sjukpenning-i-forebyggande-syfte",
+        "id" : "https://data.sfa.se/fk/fk-arende/sakfragetyper/sjukpenning-i-forebyggande-syfte",
+        "version" : 1,
+        "namn" : "Sjukpenning i förebyggande syfte",
+        "tillhorProdukt" : {
+          "kod" : "gemensam",
+          "id" : "https://data.sfa.se/fk/fk-arende/produkttyper/gemensam",
+          "version" : 1,
+          "namn" : "Gemensam produkt",
+          "tillhorOrganisationsenhet" : {
+            "kod" : "forsakringskassan",
+            "id" : "https://data.sfa.se/fk/fk-arende/organisationsenheter/forsakringskassan",
+            "version" : 1,
+            "namn" : "Forsäkringskassan",
+            "tillhorOrganisation" : {
+              "kod" : "forsakringskassan",
+              "id" : "https://data.sfa.se/fk/bolagsverket/forsakringskassan",
+              "version" : 1,
+              "organisationsFormkod" : {
+                "kod" : "fk",
+                "id" : "https://data.sfa.se/fk/bolagsverket/organisations-formkoder/fk",
+                "version" : 1,
+                "namn" : "Försäkringskassan"
+              },
+              "juridiskFormkodKod" : {
+                "kod" : "statliga-myndigheter-81",
+                "id" : "https://data.sfa.se/fk/bolagsverket/juridiska-formkoder/statliga-myndigheter-81",
+                "version" : 1,
+                "namn" : "Statliga myndigheter"
+              },
+              "organisationsIdentitetsKod" : {
+                "kod" : "organisationsnummer",
+                "id" : "https://data.sfa.se/fk/bolagsverket/organisationsidentitetskoder/organisationsnummer",
+                "version" : 1,
+                "namn" : "Organisationsnummer"
+              }
+            }
+          }
+        },
+        "initierasAvIngang" : {
+          "kod" : "ansoka-om-forebyggande-sjukpenning",
+          "id" : "https://data.sfa.se/fk/fk-arende/ingangstyper/ansoka-om-forebyggande-sjukpenning",
+          "version" : 1,
+          "namn" : "Ansöka om förebyggande sjukpenning",
+          "avserProdukttyp" : {
+            "kod" : "sjukpenning",
+            "id" : "https://data.sfa.se/fk/fk-arende/produkttyper/sjukpenning",
+            "version" : 1,
+            "namn" : "Sjukpenning",
+            "tillhorOrganisationsenhet" : {
+              "kod" : "forsakringskassan",
+              "id" : "https://data.sfa.se/fk/fk-arende/organisationsenheter/forsakringskassan",
+              "version" : 1,
+              "namn" : "Forsäkringskassan",
+              "tillhorOrganisation" : {
+                "kod" : "forsakringskassan",
+                "id" : "https://data.sfa.se/fk/bolagsverket/forsakringskassan",
+                "version" : 1,
+                "organisationsFormkod" : {
+                  "kod" : "fk",
+                  "id" : "https://data.sfa.se/fk/bolagsverket/organisations-formkoder/fk",
+                  "version" : 1,
+                  "namn" : "Försäkringskassan"
+                },
+                "juridiskFormkodKod" : {
+                  "kod" : "statliga-myndigheter-81",
+                  "id" : "https://data.sfa.se/fk/bolagsverket/juridiska-formkoder/statliga-myndigheter-81",
+                  "version" : 1,
+                  "namn" : "Statliga myndigheter"
+                },
+                "organisationsIdentitetsKod" : {
+                  "kod" : "organisationsnummer",
+                  "id" : "https://data.sfa.se/fk/bolagsverket/organisationsidentitetskoder/organisationsnummer",
+                  "version" : 1,
+                  "namn" : "Organisationsnummer"
+                }
+              }
+            }
+          }
+        }
+      }, {
+        "kod" : "ersattning-for-arbetsresor-istallet-for-sjukpenning",
+        "id" : "https://data.sfa.se/fk/fk-arende/sakfragetyper/ersattning-for-arbetsresor-istallet-for-sjukpenning",
+        "version" : 1,
+        "namn" : "Ersättning för arbetsresor istället för sjukpenning",
+        "tillhorProdukt" : {
+          "kod" : "gemensam",
+          "id" : "https://data.sfa.se/fk/fk-arende/produkttyper/gemensam",
+          "version" : 1,
+          "namn" : "Gemensam produkt",
+          "tillhorOrganisationsenhet" : {
+            "kod" : "forsakringskassan",
+            "id" : "https://data.sfa.se/fk/fk-arende/organisationsenheter/forsakringskassan",
+            "version" : 1,
+            "namn" : "Forsäkringskassan",
+            "tillhorOrganisation" : {
+              "kod" : "forsakringskassan",
+              "id" : "https://data.sfa.se/fk/bolagsverket/forsakringskassan",
+              "version" : 1,
+              "organisationsFormkod" : {
+                "kod" : "fk",
+                "id" : "https://data.sfa.se/fk/bolagsverket/organisations-formkoder/fk",
+                "version" : 1,
+                "namn" : "Försäkringskassan"
+              },
+              "juridiskFormkodKod" : {
+                "kod" : "statliga-myndigheter-81",
+                "id" : "https://data.sfa.se/fk/bolagsverket/juridiska-formkoder/statliga-myndigheter-81",
+                "version" : 1,
+                "namn" : "Statliga myndigheter"
+              },
+              "organisationsIdentitetsKod" : {
+                "kod" : "organisationsnummer",
+                "id" : "https://data.sfa.se/fk/bolagsverket/organisationsidentitetskoder/organisationsnummer",
+                "version" : 1,
+                "namn" : "Organisationsnummer"
+              }
+            }
+          }
+        },
+        "initierasAvIngang" : {
+          "kod" : "ansoka-om-forebyggande-sjukpenning",
+          "id" : "https://data.sfa.se/fk/fk-arende/ingangstyper/ansoka-om-forebyggande-sjukpenning",
+          "version" : 1,
+          "namn" : "Ansöka om förebyggande sjukpenning",
+          "avserProdukttyp" : {
+            "kod" : "sjukpenning",
+            "id" : "https://data.sfa.se/fk/fk-arende/produkttyper/sjukpenning",
+            "version" : 1,
+            "namn" : "Sjukpenning",
+            "tillhorOrganisationsenhet" : {
+              "kod" : "forsakringskassan",
+              "id" : "https://data.sfa.se/fk/fk-arende/organisationsenheter/forsakringskassan",
+              "version" : 1,
+              "namn" : "Forsäkringskassan",
+              "tillhorOrganisation" : {
+                "kod" : "forsakringskassan",
+                "id" : "https://data.sfa.se/fk/bolagsverket/forsakringskassan",
+                "version" : 1,
+                "organisationsFormkod" : {
+                  "kod" : "fk",
+                  "id" : "https://data.sfa.se/fk/bolagsverket/organisations-formkoder/fk",
+                  "version" : 1,
+                  "namn" : "Försäkringskassan"
+                },
+                "juridiskFormkodKod" : {
+                  "kod" : "statliga-myndigheter-81",
+                  "id" : "https://data.sfa.se/fk/bolagsverket/juridiska-formkoder/statliga-myndigheter-81",
+                  "version" : 1,
+                  "namn" : "Statliga myndigheter"
+                },
+                "organisationsIdentitetsKod" : {
+                  "kod" : "organisationsnummer",
+                  "id" : "https://data.sfa.se/fk/bolagsverket/organisationsidentitetskoder/organisationsnummer",
+                  "version" : 1,
+                  "namn" : "Organisationsnummer"
+                }
+              }
+            }
+          }
+        }
+      }, {
+        "kod" : "sjukpenning-till-sjoman-och-arbetsgivarintrade",
+        "id" : "https://data.sfa.se/fk/fk-arende/sakfragetyper/sjukpenning-till-sjoman-och-arbetsgivarintrade",
+        "version" : 1,
+        "namn" : "Sjukpenning till sjömän och arbetsgivarinträde",
+        "tillhorProdukt" : {
+          "kod" : "gemensam",
+          "id" : "https://data.sfa.se/fk/fk-arende/produkttyper/gemensam",
+          "version" : 1,
+          "namn" : "Gemensam produkt",
+          "tillhorOrganisationsenhet" : {
+            "kod" : "forsakringskassan",
+            "id" : "https://data.sfa.se/fk/fk-arende/organisationsenheter/forsakringskassan",
+            "version" : 1,
+            "namn" : "Forsäkringskassan",
+            "tillhorOrganisation" : {
+              "kod" : "forsakringskassan",
+              "id" : "https://data.sfa.se/fk/bolagsverket/forsakringskassan",
+              "version" : 1,
+              "organisationsFormkod" : {
+                "kod" : "fk",
+                "id" : "https://data.sfa.se/fk/bolagsverket/organisations-formkoder/fk",
+                "version" : 1,
+                "namn" : "Försäkringskassan"
+              },
+              "juridiskFormkodKod" : {
+                "kod" : "statliga-myndigheter-81",
+                "id" : "https://data.sfa.se/fk/bolagsverket/juridiska-formkoder/statliga-myndigheter-81",
+                "version" : 1,
+                "namn" : "Statliga myndigheter"
+              },
+              "organisationsIdentitetsKod" : {
+                "kod" : "organisationsnummer",
+                "id" : "https://data.sfa.se/fk/bolagsverket/organisationsidentitetskoder/organisationsnummer",
+                "version" : 1,
+                "namn" : "Organisationsnummer"
+              }
+            }
+          }
+        },
+        "initierasAvIngang" : {
+          "kod" : "ansoka-om-sjukpenning",
+          "id" : "https://data.sfa.se/fk/fk-arende/ingangstyper/ansoka-om-sjukpenning",
+          "version" : 1,
+          "namn" : "Ansöka om sjukpenning",
+          "avserProdukttyp" : {
+            "kod" : "sjukpenning",
+            "id" : "https://data.sfa.se/fk/fk-arende/produkttyper/sjukpenning",
+            "version" : 1,
+            "namn" : "Sjukpenning",
+            "tillhorOrganisationsenhet" : {
+              "kod" : "forsakringskassan",
+              "id" : "https://data.sfa.se/fk/fk-arende/organisationsenheter/forsakringskassan",
+              "version" : 1,
+              "namn" : "Forsäkringskassan",
+              "tillhorOrganisation" : {
+                "kod" : "forsakringskassan",
+                "id" : "https://data.sfa.se/fk/bolagsverket/forsakringskassan",
+                "version" : 1,
+                "organisationsFormkod" : {
+                  "kod" : "fk",
+                  "id" : "https://data.sfa.se/fk/bolagsverket/organisations-formkoder/fk",
+                  "version" : 1,
+                  "namn" : "Försäkringskassan"
+                },
+                "juridiskFormkodKod" : {
+                  "kod" : "statliga-myndigheter-81",
+                  "id" : "https://data.sfa.se/fk/bolagsverket/juridiska-formkoder/statliga-myndigheter-81",
+                  "version" : 1,
+                  "namn" : "Statliga myndigheter"
+                },
+                "organisationsIdentitetsKod" : {
+                  "kod" : "organisationsnummer",
+                  "id" : "https://data.sfa.se/fk/bolagsverket/organisationsidentitetskoder/organisationsnummer",
+                  "version" : 1,
+                  "namn" : "Organisationsnummer"
+                }
+              }
+            }
+          }
+        }
+      } ]
+    },
     "utredningstyp" : "Exempelfeltyp",
     "forutsattningstyp" : "Exempelförutsättningstyp",
     "medvetenhetstyp" : "Exempelmedvetenhetstyp",
@@ -213,14 +545,14 @@
     "oskalighetsanledning" : "Exempeloskälighetstyp",
     "anledningstypForAndradBedomning" : "Exempelanledning för ändrad bedömning i Bidragsspärr",
     "bidragssparrsstatus" : "EXEMPELSTATUS",
-    "bidragssparrAndringsinformationId" : "15c02984-6c5a-451d-a468-5352d8a847c7",
+    "bidragssparrAndringsinformationId" : "3e6efcbf-6657-40a2-b690-9399fb0301ce",
     "bidragssparrAndringsinformationVersion" : 3,
     "avserBidragssparrAndringsinformation" : {
-      "id" : "15c02984-6c5a-451d-a468-5352d8a847c7",
+      "id" : "3e6efcbf-6657-40a2-b690-9399fb0301ce",
       "version" : 3,
-      "avserBidragssparr" : "019eb19d-8e0b-7a6e-926b-a9bf02cdb759",
+      "avserBidragssparr" : "019ecb45-906f-7333-a619-ce62962c2700",
       "bidragssparrVersion" : 1,
-      "avserYrkande" : "019eb19d-8e07-7ce1-a606-40c262d1ae31",
+      "avserYrkande" : "019ecb45-906b-79c4-897d-faf76ae3744b",
       "yrkandeVersion" : 1,
       "andringstyp" : "Teständringstyp",
       "andringsutfall" : "Teständringsutfall",
@@ -228,41 +560,41 @@
     }
   } ],
   "rollerIYrkandet" : [ {
-    "id" : "019eb19d-8e0b-71bb-9aec-e5cb39adaab3",
+    "id" : "019ecb45-906e-7d26-a8d3-fa54f881ac8e",
     "individ" : {
-      "id" : "019eb19d-8e0e-7ee3-b634-ed963bf4a345",
+      "id" : "019ecb45-906f-7c0f-83ed-34a0a194256c",
       "version" : 1,
       "idTyp" : "KUNDID",
       "varde" : "1942011014444",
       "avserOrganisation" : null
     },
     "yrkanderoll" : {
-      "id" : "019eb19d-8e0b-7177-b5f1-b82997824ae7",
+      "id" : "019ecb45-906f-7d4a-bc90-ac60c2422bde",
       "version" : 1,
       "yrkanderollTyp" : "BAS_SOKANDE"
     },
-    "avserYrkande" : "019eb19d-8e07-7ce1-a606-40c262d1ae31",
+    "avserYrkande" : "019ecb45-906b-79c4-897d-faf76ae3744b",
     "avserPersontyp" : {
-      "id" : "019eb19d-8e0f-7836-9103-b6d7d927ce1d",
+      "id" : "019ecb45-906f-72fe-84bf-bb3e16958711",
       "version" : 1,
       "idTyp" : {
-        "id" : "019eb19d-8e0e-7ee3-b634-ed963bf4a345",
+        "id" : "019ecb45-906f-7c0f-83ed-34a0a194256c",
         "version" : 1,
         "idTyp" : "KUNDID",
         "varde" : "1942011014444",
         "avserOrganisation" : null
       },
       "arEnIndivid" : {
-        "id" : "019eb19d-8e0f-7553-8b70-7884d23d4c4c"
+        "id" : "019ecb45-906f-7bc3-bcc8-5606754d3e8d"
       },
       "juridiskPersonForOrganisation" : null,
       "fysiskPerson" : {
-        "id" : "019eb19d-8e0f-7d16-aa1a-30fa46180379",
+        "id" : "019ecb45-906f-7fb5-9543-658c8fac61d4",
         "efternamn" : "Testsson",
         "fornamn" : "Test",
         "kon" : "Man",
         "adress" : {
-          "id" : "019eb19d-8e0f-7025-b8d0-990cb87208ab",
+          "id" : "019ecb45-906f-7eb3-a984-3e109c68cf91",
           "version" : 1,
           "careOf" : "",
           "utdelningsadress1" : "Testvägen 1",
@@ -277,41 +609,41 @@
       }
     }
   }, {
-    "id" : "019eb19d-8e0b-76ac-aa4b-6ea6a3f2e04d",
+    "id" : "019ecb45-906e-72f6-b700-06b10f63ed7f",
     "individ" : {
-      "id" : "019eb19d-8e0e-7ee3-b634-ed963bf4a345",
+      "id" : "019ecb45-906f-7c0f-83ed-34a0a194256c",
       "version" : 1,
       "idTyp" : "KUNDID",
       "varde" : "1942011014444",
       "avserOrganisation" : null
     },
     "yrkanderoll" : {
-      "id" : "019eb19d-8e0b-7bdc-b0b2-ca0c79bab7d3",
+      "id" : "019ecb45-906f-7a74-a09c-9b40139187c1",
       "version" : 1,
       "yrkanderollTyp" : "BAS_DEN_SOM_SAKFRAGAN_AVSER"
     },
-    "avserYrkande" : "019eb19d-8e07-7ce1-a606-40c262d1ae31",
+    "avserYrkande" : "019ecb45-906b-79c4-897d-faf76ae3744b",
     "avserPersontyp" : {
-      "id" : "019eb19d-8e0f-7836-9103-b6d7d927ce1d",
+      "id" : "019ecb45-906f-72fe-84bf-bb3e16958711",
       "version" : 1,
       "idTyp" : {
-        "id" : "019eb19d-8e0e-7ee3-b634-ed963bf4a345",
+        "id" : "019ecb45-906f-7c0f-83ed-34a0a194256c",
         "version" : 1,
         "idTyp" : "KUNDID",
         "varde" : "1942011014444",
         "avserOrganisation" : null
       },
       "arEnIndivid" : {
-        "id" : "019eb19d-8e0f-7553-8b70-7884d23d4c4c"
+        "id" : "019ecb45-906f-7bc3-bcc8-5606754d3e8d"
       },
       "juridiskPersonForOrganisation" : null,
       "fysiskPerson" : {
-        "id" : "019eb19d-8e0f-7d16-aa1a-30fa46180379",
+        "id" : "019ecb45-906f-7fb5-9543-658c8fac61d4",
         "efternamn" : "Testsson",
         "fornamn" : "Test",
         "kon" : "Man",
         "adress" : {
-          "id" : "019eb19d-8e0f-7025-b8d0-990cb87208ab",
+          "id" : "019ecb45-906f-7eb3-a984-3e109c68cf91",
           "version" : 1,
           "careOf" : "",
           "utdelningsadress1" : "Testvägen 1",
@@ -327,33 +659,33 @@
     }
   } ],
   "hanterasIHandlaggningar" : [ {
-    "id" : "019eb19d-8e09-7690-bb8b-4aab9c91ff88",
+    "id" : "019ecb45-906c-7f3c-9267-f709e4562e8e",
     "version" : 1,
     "avserHandlaggningsspecifikation" : {
-      "id" : "019eb19d-8e09-7ee3-ba32-8b79e62a77b5",
+      "id" : "019ecb45-906d-72ce-a73c-42841890e719",
       "bpmnUrl" : "http://example.com",
       "namn" : "testSpec",
       "beskrivning" : "Testbeskrivning för testande under tester.",
       "anvanderUppgiftsspecifikationer" : null
     },
     "avserBesvarAvAnvandare" : {
-      "id" : "019eb19d-8e0f-7535-982f-d6e0fc00a9bb",
+      "id" : "019ecb45-906f-791c-8781-7771f656aedb",
       "version" : 1,
       "idTyp" : {
-        "id" : "019eb19d-8e0e-7f76-b646-5d89c195e094",
+        "id" : "019ecb45-906f-7e41-863e-e09e510e7730",
         "version" : 1,
         "idTyp" : "KORTNUMMER",
         "varde" : "5555112233",
         "avserOrganisation" : null
       },
       "harErbjudnaDatamangder" : [ {
-        "id" : "019eb19d-8e10-76c5-ad4e-4392e4e43543",
+        "id" : "019ecb45-9070-7175-b71c-bbc2f85a2794",
         "version" : 1,
         "namn" : "TestErbjudnaDatamängder",
         "beskrivning" : "Testbeskrivning för testande under tester",
         "erbjudnaDatamangder" : "FASTSTALLD_SJUKPENNING",
         "tillhorErbjudanDatamangdsgrupp" : {
-          "id" : "019eb19d-8e10-702a-a929-3d56a4b0a076",
+          "id" : "019ecb45-906f-75a6-ad49-11d17d562e4f",
           "version" : 1,
           "namn" : "TestErbjudnaDatamängdsgrupper",
           "beskrivning" : "Testbeskrivning för testande under tester",
@@ -361,156 +693,226 @@
         }
       } ],
       "tillhorErbjudnaDatamangdsgrupper" : [ {
-        "id" : "019eb19d-8e10-702a-a929-3d56a4b0a076",
+        "id" : "019ecb45-906f-75a6-ad49-11d17d562e4f",
         "version" : 1,
         "namn" : "TestErbjudnaDatamängdsgrupper",
         "beskrivning" : "Testbeskrivning för testande under tester",
         "erbjudnaDatamangdsgrupper" : "FASTSTALLDA_DAGPENNINGAR_SFB"
       } ],
       "harBehorighetsroll" : [ {
-        "id" : "019eb19d-8e0f-7c2b-82a8-8c5c95cebfc4",
+        "id" : "019ecb45-906f-7837-953b-69c6baafae33",
         "version" : 1,
         "namn" : "Testbehörighetsrollnamn",
         "beskrivning" : "Testbehörighetsroll för testande under tester",
         "behorighetsroller" : {
-          "id" : "019eb19d-8e0f-7f82-bafb-448fde5e1518",
+          "id" : "019ecb45-906f-7c79-952e-4a7e101e47c4",
           "version" : 1,
           "behorighetsrolltyp" : "SJP_HANDLAGGARE"
         },
         "tillhorBehorighetsgrupp" : {
-          "id" : "019eb19d-8e0f-77a7-aada-ea186d3c6652",
+          "id" : "019ecb45-906f-7b36-a1e8-0f4191013d8e",
           "version" : 1,
           "namn" : "Testbehörighetsgrupp",
           "beskrivning" : "Testgrupp för testande under tester"
         }
       } ],
       "tillhorBehorighetsgrupper" : [ {
-        "id" : "019eb19d-8e0f-77a7-aada-ea186d3c6652",
+        "id" : "019ecb45-906f-7b36-a1e8-0f4191013d8e",
         "version" : 1,
         "namn" : "Testbehörighetsgrupp",
         "beskrivning" : "Testgrupp för testande under tester"
       } ],
       "avserOrganisationsenhet" : {
-        "id" : "019eb19d-8e0e-7492-8bca-573a03cc95da",
+        "id" : "019ecb45-906f-7a0c-8526-707341ea267c",
         "version" : 1,
         "namn" : "Testenhet",
         "kod" : "TE",
         "tillhorOrganisation" : {
-          "id" : "019eb19d-8e0f-77c4-aa6c-05c02045cde3",
+          "id" : "019ecb45-906f-7ebb-84c8-1d1f848d64e9",
           "version" : 1,
           "organisationsFormkod" : {
-            "id" : "019eb19d-8e0e-7c69-b092-5462a9c0e994",
+            "id" : "019ecb45-906f-709b-bc35-d59c51245496",
             "version" : 1,
-            "kod" : "A_KASSA"
+            "kod" : {
+              "kod" : "a-kassa",
+              "id" : "https://data.sfa.se/fk/bolagsverket/organisations-formkoder/a-kassa",
+              "version" : 1,
+              "namn" : "Arbetslöshetskassa"
+            }
           },
           "juridiskFormkod" : {
-            "id" : "019eb19d-8e0e-79ea-a4dc-51c1f7cec232",
+            "id" : "019ecb45-906f-73f1-8638-6ccd80641763",
             "version" : 1,
-            "kod" : "AKTIEBOLAG_OVRIGA_49"
+            "kod" : {
+              "kod" : "aktiebolag-ovriga-49",
+              "id" : "https://data.sfa.se/fk/bolagsverket/juridiska-formkoder/aktiebolag-ovriga-49",
+              "version" : 1,
+              "namn" : "Övriga Aktiebolag"
+            }
           },
           "organisationsIdentitetskod" : {
-            "id" : "019eb19d-8e0f-76bd-9a0b-04a8241354b1",
+            "id" : "019ecb45-906f-75d7-94cd-8a11b843c5ac",
             "version" : 1,
-            "kod" : "ORGANISATIONSNUMMER",
+            "kod" : {
+              "kod" : "organisationsnummer",
+              "id" : "https://data.sfa.se/fk/bolagsverket/organisationsidentitetskoder/organisationsnummer",
+              "version" : 1,
+              "namn" : "Organisationsnummer"
+            },
             "varde" : "ABAB"
           }
         }
       },
       "harYrkesroll" : {
-        "id" : "019eb19d-8e0f-7830-abec-f33f8c34f5ac",
+        "id" : "019ecb45-906f-7863-b2a2-7d35bcc25e4b",
         "version" : 1,
         "yrkesroll" : "HANDLAGGARE"
       },
       "tillhorTeam" : [ {
-        "id" : "019eb19d-8e0f-7c57-a0fe-ddd3e527eef0",
+        "id" : "019ecb45-906f-70e5-8973-6a56fd7c4aee",
         "version" : 1,
         "namn" : "Testteam",
         "teamtyp" : {
-          "id" : "019eb19d-8e0f-7186-8cfa-91307ad1c701",
+          "id" : "019ecb45-906f-7b21-9d82-268972ed4ec3",
           "version" : 1,
           "teamtyp" : "UTVECKLINGSTEAM"
         },
         "tillhorOrganisationsenhet" : {
-          "id" : "019eb19d-8e0e-7492-8bca-573a03cc95da",
+          "id" : "019ecb45-906f-7a0c-8526-707341ea267c",
           "version" : 1,
           "namn" : "Testenhet",
           "kod" : "TE",
           "tillhorOrganisation" : {
-            "id" : "019eb19d-8e0f-77c4-aa6c-05c02045cde3",
+            "id" : "019ecb45-906f-7ebb-84c8-1d1f848d64e9",
             "version" : 1,
             "organisationsFormkod" : {
-              "id" : "019eb19d-8e0e-7c69-b092-5462a9c0e994",
+              "id" : "019ecb45-906f-709b-bc35-d59c51245496",
               "version" : 1,
-              "kod" : "A_KASSA"
+              "kod" : {
+                "kod" : "a-kassa",
+                "id" : "https://data.sfa.se/fk/bolagsverket/organisations-formkoder/a-kassa",
+                "version" : 1,
+                "namn" : "Arbetslöshetskassa"
+              }
             },
             "juridiskFormkod" : {
-              "id" : "019eb19d-8e0e-79ea-a4dc-51c1f7cec232",
+              "id" : "019ecb45-906f-73f1-8638-6ccd80641763",
               "version" : 1,
-              "kod" : "AKTIEBOLAG_OVRIGA_49"
+              "kod" : {
+                "kod" : "aktiebolag-ovriga-49",
+                "id" : "https://data.sfa.se/fk/bolagsverket/juridiska-formkoder/aktiebolag-ovriga-49",
+                "version" : 1,
+                "namn" : "Övriga Aktiebolag"
+              }
             },
             "organisationsIdentitetskod" : {
-              "id" : "019eb19d-8e0f-76bd-9a0b-04a8241354b1",
+              "id" : "019ecb45-906f-75d7-94cd-8a11b843c5ac",
               "version" : 1,
-              "kod" : "ORGANISATIONSNUMMER",
+              "kod" : {
+                "kod" : "organisationsnummer",
+                "id" : "https://data.sfa.se/fk/bolagsverket/organisationsidentitetskoder/organisationsnummer",
+                "version" : 1,
+                "namn" : "Organisationsnummer"
+              },
               "varde" : "ABAB"
             }
           }
         },
-        "kontaktAnvandare" : "019eb19d-8e0f-7535-982f-d6e0fc00a9bb"
+        "kontaktAnvandare" : "019ecb45-906f-791c-8781-7771f656aedb"
       } ]
     },
     "handlaggningsIDTyp" : {
-      "id" : "019eb19d-8e0a-7c8e-8a16-e48b9e311c25",
+      "id" : "019ecb45-906d-7b9c-83f7-1550a323901b",
       "version" : 5,
       "handlaggningsIDTyper" : "AST_ARENDE"
     },
     "handlaggningsIdVarde" : "AST_ARENDE",
-    "skapadTS" : "2026-05-31T14:59:13.8666784+02:00",
-    "avslutadTS" : "2026-06-10T14:59:13.8666784+02:00"
+    "skapadTS" : "2026-06-05T14:33:15.0170922+02:00",
+    "avslutadTS" : "2026-06-15T14:33:15.0170922+02:00"
   } ],
   "avserBesvarAvBeslut" : {
-    "id" : "019eb19d-8e0a-7339-b72c-36375aa604f1",
+    "id" : "019ecb45-906e-7127-8918-a10e1d7aa63a",
     "version" : 1,
-    "beslutsDatum" : "2026-06-10T14:59:13.7788612+02:00",
+    "beslutsDatum" : "2026-06-15T14:33:14.9326102+02:00",
     "beslutsfattare" : {
-      "id" : "019eb19d-8e0e-7ee3-b634-ed963bf4a345",
+      "id" : "019ecb45-906f-7c0f-83ed-34a0a194256c",
       "version" : 1,
       "idTyp" : "KUNDID",
       "varde" : "1942011014444",
       "avserOrganisation" : null
     },
     "beslutsrader" : [ {
-      "id" : "019eb19d-8e0a-7341-8c45-568715edfbf1",
+      "id" : "019ecb45-906e-78dd-b26a-40bbb40906d4",
       "version" : 1,
-      "avserSakfragaStallningstaganden" : [ "019eb19d-8e0b-7a6e-926b-a9bf02cdb759" ],
+      "avserSakfragaStallningstaganden" : [ "019ecb45-906f-7333-a619-ce62962c2700" ],
       "beslutstyp" : {
-        "id" : "019eb19d-8e0a-726a-924a-9749ec1e3b02",
+        "id" : "019ecb45-906e-7510-a590-6c7ef369e534",
         "versionsbesluttyp" : "SLUTGILTIGT"
       },
       "beslutsutfallstyp" : {
-        "id" : "019eb19d-8e0b-77a0-a8d0-3f83a39ab78a",
+        "id" : "019ecb45-906e-7c19-a97a-7da240baf8b7",
         "version" : 1,
         "beslutsutfall" : "BEVILJAT"
       },
       "avslutstyp" : {
-        "id" : "019eb19d-8e0a-7a98-bcab-d097f0b92feb",
+        "id" : "019ecb45-906e-7844-b93c-651c7a755ea2",
         "version" : 1,
         "avslutstyp" : "SAKFRAGA_PAPROVAD"
       }
     } ]
   },
   "yrkandeStatus" : {
-    "id" : "019eb19d-8e0b-77a0-834d-f88c642b8075",
+    "id" : "019ecb45-906e-7d1a-8790-92d2de80a99d",
     "version" : 1,
     "status" : "YRKAT"
   },
   "avsikt" : {
-    "id" : "019eb19d-8e0b-7320-9e1f-95f0017f3346",
+    "id" : "019ecb45-906e-723e-9d0a-0500109c1b05",
     "version" : 1,
     "avsiktstyp" : "NY"
   },
-  "yrkandeDatum" : "2026-06-10T14:59:15.2494812+02:00",
-  "avserIngang" : "BIDRAGSSPARR",
-  "from" : "2026-06-10T14:59:15.2494812+02:00",
-  "tom" : "2026-06-11T14:59:15.2494812+02:00"
+  "yrkandeDatum" : "2026-06-15T14:33:16.6045733+02:00",
+  "avserIngang" : {
+    "kod" : "bsp",
+    "id" : "https://data.sfa.se/fk/fk-arende/ingangstyper/bsp",
+    "version" : 1,
+    "namn" : "Bidragsspärr",
+    "avserProdukttyp" : {
+      "kod" : "bsp",
+      "id" : "https://data.sfa.se/fk/fk-arende/produkttyper/bsp",
+      "version" : 1,
+      "namn" : "Bidragsspärr",
+      "tillhorOrganisationsenhet" : {
+        "kod" : "forsakringskassan",
+        "id" : "https://data.sfa.se/fk/fk-arende/organisationsenheter/forsakringskassan",
+        "version" : 1,
+        "namn" : "Forsäkringskassan",
+        "tillhorOrganisation" : {
+          "kod" : "forsakringskassan",
+          "id" : "https://data.sfa.se/fk/bolagsverket/forsakringskassan",
+          "version" : 1,
+          "organisationsFormkod" : {
+            "kod" : "fk",
+            "id" : "https://data.sfa.se/fk/bolagsverket/organisations-formkoder/fk",
+            "version" : 1,
+            "namn" : "Försäkringskassan"
+          },
+          "juridiskFormkodKod" : {
+            "kod" : "statliga-myndigheter-81",
+            "id" : "https://data.sfa.se/fk/bolagsverket/juridiska-formkoder/statliga-myndigheter-81",
+            "version" : 1,
+            "namn" : "Statliga myndigheter"
+          },
+          "organisationsIdentitetsKod" : {
+            "kod" : "organisationsnummer",
+            "id" : "https://data.sfa.se/fk/bolagsverket/organisationsidentitetskoder/organisationsnummer",
+            "version" : 1,
+            "namn" : "Organisationsnummer"
+          }
+        }
+      }
+    }
+  },
+  "from" : "2026-06-15T14:33:16.6045733+02:00",
+  "tom" : "2026-06-16T14:33:16.6045733+02:00"
 }

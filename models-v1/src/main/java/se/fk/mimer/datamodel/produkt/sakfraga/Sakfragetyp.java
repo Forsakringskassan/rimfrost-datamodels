@@ -4,10 +4,9 @@ import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
-import se.fk.mimer.datamodel.produkt.Produkt;
-import se.fk.mimer.datamodel.produkt.ingang.Ingang;
-import se.fk.mimer.datamodel.referensdata.forman.AnknytandeSakfragetyper;
-import se.fk.mimer.datamodel.referensdata.forman.BerattigadeSakfragetyper;
+import se.fk.mimer.datamodel.referensdata.forman.Ingangstyper;
+import se.fk.mimer.datamodel.referensdata.forman.Produkttyper;
+import se.fk.mimer.datamodel.referensdata.forman.Sakfragetyper;
 import se.fk.mimer.datamodel.referensdata.forman.Sakfragetypkategorier;
 
 import java.util.Collection;
@@ -23,19 +22,17 @@ public class Sakfragetyp
 {
     private UUID id;
     private int version;
-    private BerattigadeSakfragetyper berattigadSakfragetyp;
-    private AnknytandeSakfragetyper anknytandeSakfragetyp;
+    private Sakfragetyper sakfragetyp;
     private Sakfragetypkategorier sakfragetypkategori;
-    private Collection<Produkt> tillhorProdukt;
-    private Collection<Ingang> initierasAvIngangar;
+    private Collection<Produkttyper> tillhorProdukt;
+    private Collection<Ingangstyper> initierasAvIngangar;
     private String beskrivning;
 
-    public Sakfragetyp(UUID id, int version, BerattigadeSakfragetyper berattigadSakfragetyp, AnknytandeSakfragetyper anknytandeSakfragetyp, Sakfragetypkategorier sakfragetypkategori, Collection<Produkt> tillhorProdukt, Collection<Ingang> initierasAvIngangar, String beskrivning)
+    public Sakfragetyp( UUID id, int version, Sakfragetyper sakfragetyp, Sakfragetypkategorier sakfragetypkategori, Collection<Produkttyper> tillhorProdukt, Collection<Ingangstyper> initierasAvIngangar, String beskrivning)
     {
         this.id = Objects.requireNonNull(id, "id can't be null");
         this.version = version;
-        this.berattigadSakfragetyp = Objects.requireNonNull(berattigadSakfragetyp, "berattigadSakfragetyp can't be null");
-        this.anknytandeSakfragetyp = Objects.requireNonNull(anknytandeSakfragetyp, "anknytandeSakfragetyp can't be null");
+        this.sakfragetyp = Objects.requireNonNull(sakfragetyp, "sakfragetyp can't be null");
         this.sakfragetypkategori = Objects.requireNonNull(sakfragetypkategori, "sakfragetypkategori can't be null");
         this.tillhorProdukt = Objects.requireNonNull(tillhorProdukt, "tillhorProdukt can't be null");
         if(tillhorProdukt.isEmpty())

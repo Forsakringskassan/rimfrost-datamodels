@@ -8,6 +8,7 @@ import se.fk.mimer.datamodel.fixtures.regel.RegelFixtures;
 import se.fk.mimer.datamodel.fixtures.utils.CompleteFixtureIDValues;
 import se.fk.mimer.datamodel.fixtures.utils.TestValues;
 import se.fk.mimer.datamodel.fixtures.yrkande.YrkandeFixtures;
+import se.fk.mimer.datamodel.referensdata.forman.Sakfragetyper;
 import se.fk.mimer.datamodel.referensdata.sakfraga.stallningstagande.Beloppstyper;
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.somgerrattentill.Beloppstyp;
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.somgerrattentill.ersattning.Berakningsgrund;
@@ -66,7 +67,7 @@ public class ErsattningFixtures
                     .godkandRegler( List.of( RegelFixtures.createGodkandRegel1() ) )
                     .avslagPaGrundAvRegler( List.of( RegelFixtures.createAvslagenRegel() ) )
                     .faststallsForYrkande( CompleteFixtureIDValues.YRKANDE_ID )
-                    .avserSakfragetyp( SakfragetypFixtures.createSakfragetyp() )
+                    .avserSakfragetyp( Sakfragetyper.ERSATTNING_FOR_TANDVARD )
                     .ersattningsBelopp( 100.0 )
                     .beloppsTyp( createBeloppstyp() )
                     .periodisering( createPeriodisering() )
@@ -101,7 +102,7 @@ public class ErsattningFixtures
                     .godkandRegler( List.of( RegelFixtures.createGodkandRegel2() ) )
                     .avslagPaGrundAvRegler( List.of( RegelFixtures.createAvslagenRegel() ) )
                     .faststallsForYrkande( CompleteFixtureIDValues.YRKANDE_ID )
-                    .avserSakfragetyp( SakfragetypFixtures.createSakfragetyp() )
+                    .avserSakfragetyp( Sakfragetyper.ERSATTNING_FOR_TANDVARD )
                     .ersattningsBelopp( 80.0 )
                     .beloppsTyp( createBeloppstyp() )
                     .periodisering( createPeriodisering() )

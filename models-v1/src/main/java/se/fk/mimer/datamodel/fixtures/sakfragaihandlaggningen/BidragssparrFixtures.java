@@ -2,10 +2,10 @@ package se.fk.mimer.datamodel.fixtures.sakfragaihandlaggningen;
 
 import se.fk.mimer.datamodel.fixtures.PersonFixtures;
 import se.fk.mimer.datamodel.fixtures.regel.RegelFixtures;
-import se.fk.mimer.datamodel.fixtures.SakfragetypFixtures;
 import se.fk.mimer.datamodel.fixtures.utils.CompleteFixtureIDValues;
 import se.fk.mimer.datamodel.fixtures.utils.TestValues;
 import se.fk.mimer.datamodel.fixtures.yrkande.YrkandeFixtures;
+import se.fk.mimer.datamodel.referensdata.forman.Sakfragetyper;
 import se.fk.mimer.datamodel.referensdata.formansspecifik.bidragssparr.Bidragssparrstyper;
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.medanknytningtillformaner.bidragssparr.Bidragssparr;
 
@@ -33,7 +33,7 @@ public class BidragssparrFixtures
                     .godkandRegler( List.of( RegelFixtures.createGodkandRegel1() ) )
                     .avslagPaGrundAvRegler( List.of( RegelFixtures.createAvslagenRegel() ) )
                     .faststallsForYrkande( CompleteFixtureIDValues.YRKANDE_ID )
-                    .avserSakfragetyp( SakfragetypFixtures.createSakfragetyp() )
+                    .avserSakfragetyp( Sakfragetyper.BIDRAGSSPARR )
                     .yrkandeVersion( 1 )
                     .utredningId( 1234509876 )
                     .kundid( "1942010144441" )

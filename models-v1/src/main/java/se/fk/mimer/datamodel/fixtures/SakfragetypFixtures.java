@@ -2,8 +2,9 @@ package se.fk.mimer.datamodel.fixtures;
 
 import se.fk.mimer.datamodel.fixtures.utils.CompleteFixtureIDValues;
 import se.fk.mimer.datamodel.produkt.sakfraga.Sakfragetyp;
-import se.fk.mimer.datamodel.referensdata.forman.AnknytandeSakfragetyper;
-import se.fk.mimer.datamodel.referensdata.forman.BerattigadeSakfragetyper;
+import se.fk.mimer.datamodel.referensdata.forman.Ingangstyper;
+import se.fk.mimer.datamodel.referensdata.forman.Produkttyper;
+import se.fk.mimer.datamodel.referensdata.forman.Sakfragetyper;
 import se.fk.mimer.datamodel.referensdata.forman.Sakfragetypkategorier;
 
 import java.util.List;
@@ -24,11 +25,10 @@ public class SakfragetypFixtures
                     .id( CompleteFixtureIDValues.SAKFRAGETYP_ID )
                     .version( 1 )
                     .beskrivning( "Testsakfråga" )
-                    .tillhorProdukt( List.of( ProduktFixtures.createProdukt() ) )
-                    .berattigadSakfragetyp( BerattigadeSakfragetyper.SJUKPENNING )
-                    .anknytandeSakfragetyp( AnknytandeSakfragetyper.BIDRAGSSPARR )
+                    .tillhorProdukt( List.of( Produkttyper.BIDRAGSSPARR ) )
+                    .sakfragetyp( Sakfragetyper.SJUKPENNING )
                     .sakfragetypkategori( Sakfragetypkategorier.DAGERSATTNING )
-                    .initierasAvIngangar( List.of( IngangFixtures.createIngang() ) )
+                    .initierasAvIngangar( List.of( Ingangstyper.BIDRAGSSPARR ) )
                     .build();
         }
         return  SAKFRAGETYP;
