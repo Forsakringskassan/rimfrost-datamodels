@@ -6,6 +6,7 @@ import se.fk.mimer.datamodel.person.FysiskPerson;
 import se.fk.mimer.datamodel.person.Individ;
 import se.fk.mimer.datamodel.person.Persontyp;
 import se.fk.mimer.datamodel.person.adress.Folkbokforingsadress;
+import se.fk.mimer.datamodel.referensdata.organisation.Organisationer;
 
 public class PersonFixtures
 {
@@ -18,6 +19,7 @@ public class PersonFixtures
     public static FysiskPerson FYSISK_PERSON;
     public static EnskildNaringsidkare ENSKILD_NARINGSIDKARE;
     public static Persontyp PERSONTYP;
+    public static Persontyp JURIDISK_PERSONTYP;
 
     public static Folkbokforingsadress createFolkbokforingsadress()
     {
@@ -84,5 +86,21 @@ public class PersonFixtures
                     .build();
         }
         return PERSONTYP;
+    }
+
+    public static Persontyp createJuridiskPersontyp()
+    {
+        if( JURIDISK_PERSONTYP == null )
+        {
+            JURIDISK_PERSONTYP = Persontyp.builder()
+                    .id( CompleteFixtureIDValues.JURIDISKPERSONTYP_ID )
+                    .version( 1 )
+                    .idTyp( IDTypFixtures.createIdTypKortnummer() )
+                    .arEnIndivid( createIndivid() )
+                    .juridiskPersonForOrganisation( Organisationer.FORSAKRINGSKASSAN )
+                    .enskildNaringsidkare( createEnskildNaringsidkare() )
+                    .build();
+        }
+        return JURIDISK_PERSONTYP;
     }
 }

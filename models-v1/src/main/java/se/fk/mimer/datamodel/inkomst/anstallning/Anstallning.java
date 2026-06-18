@@ -5,8 +5,8 @@ import lombok.Setter;
 import lombok.experimental.SuperBuilder;
 import lombok.extern.jackson.Jacksonized;
 import se.fk.mimer.datamodel.anvandare.behorighet.Yrkesroll;
-import se.fk.mimer.datamodel.organisation.Organisation;
 import se.fk.mimer.datamodel.person.FysiskPerson;
+import se.fk.mimer.datamodel.referensdata.organisation.Organisationer;
 
 import java.time.ZonedDateTime;
 import java.util.Objects;
@@ -24,11 +24,11 @@ public class Anstallning
     private int anstallninggradProcent;
     private ZonedDateTime forstaAnstallningsdag;
     private ZonedDateTime sistaAnstallningsdag;
-    private Organisation harAvtalMedOrganisation;
+    private Organisationer harAvtalMedOrganisation;
     private FysiskPerson avserFysiskPerson;
     private Yrkesroll avserRoll;
 
-    public Anstallning(UUID id, ZonedDateTime forstaAnstallningsdag, Organisation harAvtalMedOrganisation, FysiskPerson avserFysiskPerson, Yrkesroll avserRoll)
+    public Anstallning(UUID id, ZonedDateTime forstaAnstallningsdag, Organisationer harAvtalMedOrganisation, FysiskPerson avserFysiskPerson, Yrkesroll avserRoll)
     {
         this.id = Objects.requireNonNull(id, "id can't be null");
         this.forstaAnstallningsdag = Objects.requireNonNull(forstaAnstallningsdag, "forstaAnstallningsdag can't be null");

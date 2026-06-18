@@ -3,6 +3,7 @@ package se.fk.mimer.datamodel.fixtures;
 import se.fk.mimer.datamodel.IDTyp;
 import se.fk.mimer.datamodel.fixtures.utils.CompleteFixtureIDValues;
 import se.fk.mimer.datamodel.referensdata.IDTyper;
+import se.fk.mimer.datamodel.referensdata.organisation.Organisationer;
 
 public class IDTypFixtures
 {
@@ -38,6 +39,7 @@ public class IDTypFixtures
                     .version( 1 )
                     .idTyp( IDTyper.KORTNUMMER )
                     .varde( "5555112233")
+                    .avserOrganisation( Organisationer.FORSAKRINGSKASSAN )
                     .build();
         }
         return ID_TYP_KORTNUMMER;

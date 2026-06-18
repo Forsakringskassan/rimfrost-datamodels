@@ -1,3 +1,23 @@
+## 0.4.4
+
+Datum: 2026-06-18
+
+Hotfix
+- Vissa objekt pekade fortfarande på dataobjektet Organisation när de skulle peka på enumet Organisationer.
+- Lade till vissa saknade Fixtures.
+
+## 0.4.3
+
+Datum: 2026-06-15
+
+Nytt
+- Organisationsenheter och Organisationer representeras nu via Enumkonstanter i enumarna Organisationsenheter och Organisationer.
+
+Ändringar
+- Yrkande pekar på enumet Ingangstyper istället för en Ingang. Detta skapar en automatisk referenskedja via enumkonstanterna.
+- SakfragaIHandlaggningen pekar på Sakfragetyper enumet istället för Sakfragetyp. Detta skapar en automatisk referenskedja via enumkonstanter.
+- Uppdaterat Sakfragetyper, Produkttyper och Ingangstyper enumen med referenskedjor.
+
 ## 0.4.2
 
 Datum: 2026-06-10

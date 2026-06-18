@@ -8,6 +8,7 @@ import se.fk.mimer.datamodel.organisation.OrganisationsIdentitet;
 import se.fk.mimer.datamodel.organisation.Organisationsenhet;
 import se.fk.mimer.datamodel.person.Funktionar;
 import se.fk.mimer.datamodel.referensdata.organisation.JuridiskFormkodKoder;
+import se.fk.mimer.datamodel.referensdata.organisation.Organisationer;
 import se.fk.mimer.datamodel.referensdata.organisation.OrganisationsFormkoder;
 import se.fk.mimer.datamodel.referensdata.organisation.OrganisationsIdentitetsKoder;
 
@@ -101,10 +102,10 @@ public class OrganisationsFixtures
             FUNKTIONAR = Funktionar.builder()
                     .id( CompleteFixtureIDValues.FUNKTIONAR_ID )
                     .version( 1 )
-                    .organisationsFormkod( createOrganisationsForm() )
-                    .juridiskFormkod( createJuridiskFormkod() )
-                    .organisationsIdentitet( createOrganisationsIdentitet() )
-                    .harFunktionIOrganisation( createOrganisation() )
+                    .organisationsFormkod( OrganisationsFormkoder.FK )
+                    .juridiskFormkod( JuridiskFormkodKoder.ALLMANNA_FORSAKRINGSKASSOR_85 )
+                    .organisationsIdentitet( OrganisationsIdentitetsKoder.ORGANISATIONSNUMMER )
+                    .harFunktionIOrganisation( Organisationer.FORSAKRINGSKASSAN )
                     .arPerson( PersonFixtures.createFysiskPerson() )
                     .build();
         }

@@ -12,6 +12,7 @@ import se.fk.mimer.datamodel.inkomst.anstallning.AvtaladLoneformanstyp;
 import se.fk.mimer.datamodel.inkomst.anstallning.Bisyssla;
 import se.fk.mimer.datamodel.referensdata.anvandare.Yrkesroller;
 import se.fk.mimer.datamodel.referensdata.inkomst.Loneformaner;
+import se.fk.mimer.datamodel.referensdata.organisation.Organisationer;
 
 public class AnstallningFixtures
 {
@@ -49,7 +50,7 @@ public class AnstallningFixtures
                     .anstallninggradProcent( 100 )
                     .forstaAnstallningsdag( TestValues.now().minusYears( 10 ) )
                     .sistaAnstallningsdag( TestValues.now().plusDays( 5 ) )
-                    .harAvtalMedOrganisation( OrganisationsFixtures.createOrganisation() )
+                    .harAvtalMedOrganisation( Organisationer.FORSAKRINGSKASSAN )
                     .avserFysiskPerson( PersonFixtures.createFysiskPerson() )
                     .avserRoll( createYrkesroll() )
                     .build();
@@ -107,7 +108,7 @@ public class AnstallningFixtures
                     .anstallninggradProcent( 20 )
                     .forstaAnstallningsdag( TestValues.now().minusYears( 3 ) )
                     .sistaAnstallningsdag( TestValues.now().plusYears( 2 ) )
-                    .harAvtalMedOrganisation( OrganisationsFixtures.createOrganisation() )
+                    .harAvtalMedOrganisation( Organisationer.FORSAKRINGSKASSAN )
                     .avserFysiskPerson( PersonFixtures.createFysiskPerson() )
                     .avserRoll( createYrkesroll() )
                     .build();

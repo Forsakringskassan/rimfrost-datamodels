@@ -4,8 +4,8 @@ import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
-import se.fk.mimer.datamodel.organisation.Organisation;
 import se.fk.mimer.datamodel.referensdata.IDTyper;
+import se.fk.mimer.datamodel.referensdata.organisation.Organisationer;
 
 import java.util.Optional;
 import java.util.UUID;
@@ -21,13 +21,13 @@ public class IDTyp
     private int version;
     private IDTyper idTyp;
     private String varde;
-    private Organisation avserOrganisation;
+    private Organisationer avserOrganisation;
 
-    public Optional<Organisation> getAvserOrganisation()
+    public Optional<Organisationer> getAvserOrganisation()
     {
         return Optional.ofNullable( avserOrganisation );
     }
-    public IDTyp(UUID id, int version, IDTyper idTyp,String varde, Organisation avserOrganisation)
+    public IDTyp(UUID id, int version, IDTyper idTyp,String varde, Organisationer avserOrganisation)
     {
         this.id = Objects.requireNonNull(id, "id can't be null");
         this.version = version;

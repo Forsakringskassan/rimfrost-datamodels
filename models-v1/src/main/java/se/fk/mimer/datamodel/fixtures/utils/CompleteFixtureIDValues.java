@@ -107,4 +107,5 @@ public class CompleteFixtureIDValues
     public static final UUID TJANSTGORINGITOTALFORSVARET_ID = Generators.timeBasedEpochGenerator().generate();
     public static final UUID TJANSTGORINGITOTALFORSVARETGAMMAL_ID = Generators.timeBasedEpochGenerator().generate();
     public static final UUID TJANSTGORINGSSTATUS_ID = Generators.timeBasedEpochGenerator().generate();
+    public static final UUID JURIDISKPERSONTYP_ID = Generators.timeBasedEpochGenerator().generate();
 }

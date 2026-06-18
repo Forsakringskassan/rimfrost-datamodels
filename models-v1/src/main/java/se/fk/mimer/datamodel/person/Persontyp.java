@@ -5,7 +5,7 @@ import lombok.Getter;
 import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
 import se.fk.mimer.datamodel.IDTyp;
-import se.fk.mimer.datamodel.organisation.Organisation;
+import se.fk.mimer.datamodel.referensdata.organisation.Organisationer;
 
 import java.util.Objects;
 import java.util.Optional;
@@ -21,11 +21,11 @@ public class Persontyp
     private int version;
     private IDTyp idTyp;
     private Individ arEnIndivid;
-    private Organisation juridiskPersonForOrganisation;
+    private Organisationer juridiskPersonForOrganisation;
     private FysiskPerson fysiskPerson;
     private EnskildNaringsidkare enskildNaringsidkare;
 
-    public Persontyp(UUID id, int version, IDTyp idTyp, Individ arEnIndivid, Organisation juridiskPersonForOrganisation, FysiskPerson fysiskPerson,  EnskildNaringsidkare enskildNaringsidkare)
+    public Persontyp(UUID id, int version, IDTyp idTyp, Individ arEnIndivid, Organisationer juridiskPersonForOrganisation, FysiskPerson fysiskPerson,  EnskildNaringsidkare enskildNaringsidkare)
     {
         this.id = Objects.requireNonNull(id, "id can't be null");
         this.version = version;
@@ -36,7 +36,7 @@ public class Persontyp
         this.enskildNaringsidkare = enskildNaringsidkare;
     }
 
-    public Optional<Organisation> getJuridiskPersonForOrganisation()
+    public Optional<Organisationer> getJuridiskPersonForOrganisation()
     {
         return Optional.ofNullable( juridiskPersonForOrganisation );
     }
