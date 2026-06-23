@@ -1,3 +1,10 @@
+## 0.4.5
+
+Datum: 2026-06-22
+
+Ändringar
+- Lade till Berakningsgrund in i CodecRegistries.
+
 ## 0.4.4
 
 Datum: 2026-06-18

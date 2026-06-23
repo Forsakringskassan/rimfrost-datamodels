@@ -71,6 +71,7 @@ import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.m
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.medanknytningtillformaner.bidragssparr.GrundForBidragssparrutredning;
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.somgerrattentill.Beloppstyp;
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.somgerrattentill.RattenTillPeriod;
+import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.somgerrattentill.ersattning.Berakningsgrund;
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.somgerrattentill.ersattning.Ersattning;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.Stallningstagande;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.Stallningstagandetyp;
@@ -261,6 +262,7 @@ public final class CodecRegistries
                 entry( RollIResultatet.class, "RollIResultatet" ),
                 entry( Avsiktstyp.class, "Avsiktstyp" ),
                 entry( Yrkandestatus.class, "Yrkandestatus" ),
+                entry( Berakningsgrund.class, "Berakningsgrund" ),
                 entry( Berakningsgrunder.class, "Berakningsgrunder" ),
                 entry( IDTyp.class, "IDTyp" ),
                 entry( Periodisering.class, "Periodisering" ),
@@ -362,6 +364,7 @@ public final class CodecRegistries
                 entry( "RollIResultatet", RollIResultatet.class ),
                 entry( "Avsiktstyp", Avsiktstyp.class ),
                 entry( "Yrkandestatus", Yrkandestatus.class ),
+                entry( "Berakningsgrund", Berakningsgrund.class ),
                 entry( "Berakningsgrunder", Berakningsgrunder.class ),
                 entry( "IDTyp", IDTyp.class ),
                 entry( "Periodisering", Periodisering.class ),
