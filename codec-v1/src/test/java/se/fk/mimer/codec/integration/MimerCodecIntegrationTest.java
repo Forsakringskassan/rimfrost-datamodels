@@ -60,7 +60,7 @@ class MimerCodecIntegrationTest
     @Test
     void encode_decodedYrkande_preserves_exact_payload_bytes_and_prints_jsonld() {
         // Arrange
-        Yrkande yrkande = YrkandeFixtures.createYrkande();
+        Yrkande yrkande = YrkandeFixtures.createYrkandeWithAllSakfragaStallningstaganden();
         Object rawData = yrkande;
 
         EncodeRequest request = EncodeRequest.builder()
@@ -75,7 +75,6 @@ class MimerCodecIntegrationTest
         debugPrintPayload( "ENCODED JSON-LD", dataleverans );
 
         byte[] originalPayloadBytes = PAYLOAD_CODEC.decode( dataleverans.getPayload() );
-
         // Decode
         DecodedPayload decoded = codec.decodeYrkande( dataleverans );
 
@@ -117,7 +116,7 @@ class MimerCodecIntegrationTest
     @Test
     void extracts_rawData_and_data_as_json_bytes() throws Exception {
         // Arrange
-        Yrkande yrkande = YrkandeFixtures.createYrkande();
+        Yrkande yrkande = YrkandeFixtures.createYrkandeWithAllSakfragaStallningstaganden();
         Object rawData = yrkande;
 
         EncodeRequest request = EncodeRequest.builder()

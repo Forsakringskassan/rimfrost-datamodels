@@ -1,3 +1,10 @@
+## 0.4.7
+
+Datum: 2026-06-24
+
+Ändringar
+- Rättade till buggar i flera subklasser av SakfragaStallningstagande.
+
 ## 0.4.6
 
 Datum: 2026-06-24

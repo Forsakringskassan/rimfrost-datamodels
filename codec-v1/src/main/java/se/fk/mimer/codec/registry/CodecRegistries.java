@@ -111,6 +111,7 @@ public final class CodecRegistries
 
         Map<Class<?>, String> classToVariant = Map.ofEntries(
                 entry( Bisyssla.class, "Bisyssla" ),
+                entry( Anstallning.class, "Anstallning" ),
                 entry( InkomstAvKapital.class, "InkomstAvKapital" ),
                 entry( InkomstAvNaringsverksamhet.class, "InkonstAvNaringsverksamhet" ),
                 entry( InkomstAvTjanst.class, "InkomstAvTjanst" ),
@@ -125,17 +126,19 @@ public final class CodecRegistries
                 entry( Ersattning.class, "Ersattning" ),
                 entry( Bidragssparr.class, "Bidragssparr" ),
                 entry( Betalningsbelopp.class, "Betalningsbelopp" ),
-                entry( SjukpenninggrundandeInkomst.class, "SjukpenninggrundandeInkomst" ),
                 entry( StallningstagandeIHandlaggningen.class, "StallningstagandeIHandlaggningen" ),
+                entry( SjukpenninggrundandeInkomst.class, "SjukpenninggrundandeInkomst" ),
                 entry( StallningstagenKostnad.class, "StallningstagenKostnad" ),
                 entry( StallningstagenInkomst.class, "StallningstagenInkomst" ),
                 entry( StallningstagenBosattningOchEllerArbeteISverige.class,
-                        "StallningstagenBosattningEllerArbeteISverige" ),
-                entry( StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner.class, "StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner" )
+                        "StallningstagenBosattningOchEllerArbeteISverige" ),
+                entry( StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner.class,
+                        "StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner" )
         );
 
         Map<String, Class<?>> variantToClass = Map.ofEntries(
                 entry( "Bisyssla", Bisyssla.class ),
+                entry( "Anstallning", Anstallning.class ),
                 entry( "InkomstAvKapital", InkomstAvKapital.class ),
                 entry( "InkonstAvNaringsverksamhet", InkomstAvNaringsverksamhet.class ),
                 entry( "InkomstAvTjanst", InkomstAvTjanst.class ),
@@ -154,7 +157,7 @@ public final class CodecRegistries
                 entry( "StallningstagandeIHandlaggningen", StallningstagandeIHandlaggningen.class ),
                 entry( "StallningstagenKostnad", StallningstagenKostnad.class ),
                 entry( "StallningstagenInkomst", StallningstagenInkomst.class ),
-                entry( "StallningstagenBosattningEllerArbeteISverige",
+                entry( "StallningstagenBosattningOchEllerArbeteISverige",
                         StallningstagenBosattningOchEllerArbeteISverige.class ),
                 entry( "StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner",
                         StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner.class )
@@ -239,7 +242,7 @@ public final class CodecRegistries
                 entry( Stallningstagandetyp.class, "Stallningstagandetyp" ),
                 entry( StallningstagandeIHandlaggningen.class, "StallningstagandeIHandlaggningen" ),
                 entry( StallningstagenBosattningOchEllerArbeteISverige.class,
-                        "StallningstagenBosattningEllerArbeteISverige" ),
+                        "StallningstagenBosattningOchEllerArbeteISverige" ),
                 entry( StallningstagenInkomst.class, "StallningstagenInkomst" ),
                 entry( StallningstagenKostnad.class, "StallningstagenKostnad" ),
                 entry( StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner.class, "StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner" ),
@@ -340,7 +343,7 @@ public final class CodecRegistries
                 entry( "Stallningstagande", Stallningstagande.class ),
                 entry( "Stallningstagandetyp", Stallningstagandetyp.class ),
                 entry( "StallningstagandeIHandlaggningen", StallningstagandeIHandlaggningen.class ),
-                entry( "StallningstagenBosattningEllerArbeteISverige",
+                entry( "StallningstagenBosattningOchEllerArbeteISverige",
                         StallningstagenBosattningOchEllerArbeteISverige.class ),
                 entry( "StallningstagenInkomst", StallningstagenInkomst.class ),
                 entry( "StallningstagenKostnad", StallningstagenKostnad.class ),

@@ -5,9 +5,9 @@ import lombok.Setter;
 import lombok.experimental.SuperBuilder;
 import lombok.extern.jackson.Jacksonized;
 import se.fk.mimer.datamodel.Periodisering;
+import se.fk.mimer.datamodel.referensdata.formansspecifik.ersattning.Beloppstyper;
+import se.fk.mimer.datamodel.referensdata.formansspecifik.ersattning.Berakningsgrunder;
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.SakfragaIHandlaggningen;
-import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.somgerrattentill.Beloppstyp;
-import se.fk.mimer.datamodel.Berakningsgrunder;
 
 import java.util.ArrayList;
 import java.util.Objects;
@@ -26,55 +26,50 @@ public class Ersattning extends SakfragaIHandlaggningen
 {
 
     private Double ersattningsBelopp;
-    private Beloppstyp beloppsTyp;
+    private Beloppstyper beloppsTyp;
     private Periodisering periodisering;
     private int omfattningProcent;
     private List<Ersattning> samordnasMedErsattningar;
-    private List<Berakningsgrund> berakningsgrunder;
+    private List<Berakningsgrunder> berakningsgrund;
 
-    public Ersattning(Double ersattningsBelopp, Beloppstyp beloppsTyp, Periodisering periodisering, int omfattningProcent, List<Ersattning> samordnasMedErsattningar, List<Berakningsgrund> berakningsgrunder)
+    public Ersattning(Double ersattningsBelopp, Beloppstyper beloppsTyp, Periodisering periodisering, int omfattningProcent, List<Ersattning> samordnasMedErsattningar, List<Berakningsgrunder> berakningsgrund )
     {
         this.ersattningsBelopp = Objects.requireNonNull(ersattningsBelopp, "ersattningsBelopp can't be null");
         this.beloppsTyp = Objects.requireNonNull(beloppsTyp, "beloppsTyp can't be null");
         this.periodisering = Objects.requireNonNull(periodisering, "periodisering can't be null");
         this.omfattningProcent = omfattningProcent;
         this.samordnasMedErsattningar = Objects.requireNonNull(samordnasMedErsattningar, "samordnasMedErsattningar can't be null");
-        this.berakningsgrunder = Objects.requireNonNull(berakningsgrunder, "berakningsgrunder can't be null");
+        this.berakningsgrund = Objects.requireNonNull( berakningsgrund, "berakningsgrunder can't be null");
     }
 
-    public void addBerakningsgrund( UUID id, Berakningsgrunder berakningsgrund )
+    public void addBerakningsgrund( Berakningsgrunder berakningsgrund )
     {
-        if( berakningsgrunder == null )
+        if( this.berakningsgrund == null )
         {
-            berakningsgrunder = new ArrayList<>();
+            this.berakningsgrund = new ArrayList<>();
         }
-        Berakningsgrund nyGrund = Berakningsgrund.builder()
-                .id(id)
-                .version( 1 )
-                .berakningsgrunder( berakningsgrund )
-                .build();
-        berakningsgrunder.add( nyGrund );
+        this.berakningsgrund.add( berakningsgrund );
     }
 
-    public boolean removeBerakningsgrund( UUID id )
+    public boolean removeBerakningsgrund( String kod )
     {
-        if( berakningsgrunder == null || berakningsgrunder.isEmpty()  )
+        if( berakningsgrund == null || berakningsgrund.isEmpty()  )
         {
             return false;
         }
-        Optional<Berakningsgrund> toRemove = berakningsgrunder.stream()
-                .filter( b -> b.getId().equals( id ) )
+        Optional<Berakningsgrunder> toRemove = berakningsgrund.stream()
+                .filter( b -> b.getKod().equals( kod ) )
                 .findFirst();
         if( toRemove.isPresent() )
         {
-            berakningsgrunder.remove( toRemove.get() );
+            berakningsgrund.remove( toRemove.get() );
             return true;
         }
         return false;
     }
 
-    public Collection<Berakningsgrund> getBerakningsgrunder()
+    public Collection<Berakningsgrunder> getBerakningsgrund()
     {
-        return List.copyOf( berakningsgrunder );
+        return List.copyOf( berakningsgrund );
     }
 }

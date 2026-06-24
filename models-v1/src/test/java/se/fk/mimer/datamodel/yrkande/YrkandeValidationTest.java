@@ -42,7 +42,7 @@ public class YrkandeValidationTest
     @Test
     void valid_yrkan_hasNoViolations()
     {
-        Yrkande yrkande = YrkandeFixtures.createYrkande();
+        Yrkande yrkande = YrkandeFixtures.createYrkandeWithAllSakfragaStallningstaganden();
         var violations = validator.validate( yrkande );
         assertTrue( violations.isEmpty(), () -> "Violations: " + violations );
     }
@@ -50,7 +50,7 @@ public class YrkandeValidationTest
     @Test
     void valid_yrkande_canBeSerialized() throws IOException
     {
-        Yrkande yrkande = YrkandeFixtures.createYrkande();
+        Yrkande yrkande = YrkandeFixtures.createYrkandeWithAllSakfragaStallningstaganden();
         assertDoesNotThrow( () -> mapper.writeValueAsString( yrkande ) );
         String yrkandeJson = mapper.writerWithDefaultPrettyPrinter().writeValueAsString( yrkande );
         Path target = Path.of( "src", "main", "java", "se", "fk", "mimer", "datamodel", "fixtures",
@@ -63,7 +63,7 @@ public class YrkandeValidationTest
     @Test
     void valid_yrkande_canBeDeserialized() throws JsonProcessingException
     {
-        Yrkande yrkande = YrkandeFixtures.createYrkande();
+        Yrkande yrkande = YrkandeFixtures.createYrkandeWithAllSakfragaStallningstaganden();
         String yrkandeJson = mapper.writeValueAsString( yrkande );
         assertDoesNotThrow( () -> mapper.readValue( yrkandeJson, Yrkande.class ) );
         Yrkande deserializedYrkande = mapper.readValue( yrkandeJson, Yrkande.class );

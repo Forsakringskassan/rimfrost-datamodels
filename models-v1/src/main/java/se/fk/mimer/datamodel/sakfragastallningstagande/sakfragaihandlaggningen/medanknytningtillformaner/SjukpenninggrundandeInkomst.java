@@ -18,21 +18,21 @@ import java.util.Objects;
 @SuperBuilder
 public class SjukpenninggrundandeInkomst extends SakfragaIHandlaggningen
 {
-    private SFBInkomsttyp SFBInkomstTyp;
-    private Double SFBInkomstBelopp;
-    private ZonedDateTime SFBInkomstDatum;
-    private ZonedDateTime SFBInkomstFrom;
-    private ZonedDateTime SFBInkomstTom;
+    private SFBInkomsttyp sfbInkomsttyp;
+    private Double sfbInkomstBelopp;
+    private ZonedDateTime sfbInkomstDatum;
+    private ZonedDateTime sfbInkomstFrom;
+    private ZonedDateTime sfbInkomstTom;
     private Periodisering periodisering;
     private Collection<Inkomst> avserInkomst;
 
-    public SjukpenninggrundandeInkomst(SFBInkomsttyp SFBInkomstTyp,Double SFBInkomstBelopp, ZonedDateTime SFBInkomstDatum, ZonedDateTime SFBInkomstFrom, ZonedDateTime SFBInkomstTom, Periodisering periodisering, Collection<Inkomst> avserInkomst)
+    public SjukpenninggrundandeInkomst( SFBInkomsttyp sfbInkomsttyp, Double sfbInkomstBelopp, ZonedDateTime sfbInkomstDatum, ZonedDateTime sfbInkomstFrom, ZonedDateTime sfbInkomstTom, Periodisering periodisering, Collection<Inkomst> avserInkomst)
     {
-        this.SFBInkomstTyp = Objects.requireNonNull(SFBInkomstTyp,"SFBInkomstTyp can't be null");
-        this.SFBInkomstBelopp = Objects.requireNonNull(SFBInkomstBelopp,"SFBInkomstBelopp can't be null");
-        this.SFBInkomstDatum = Objects.requireNonNull(SFBInkomstDatum,"SFBInkomstDatum can't be null");
-        this.SFBInkomstFrom = Objects.requireNonNull(SFBInkomstFrom,"SFBInkomstFrom can't be null");
-        this.SFBInkomstTom = Objects.requireNonNull(SFBInkomstTom,"SFBInkomstTom can't be null");
+        this.sfbInkomsttyp = Objects.requireNonNull( sfbInkomsttyp,"sfbInkomstTyp can't be null");
+        this.sfbInkomstBelopp = Objects.requireNonNull( sfbInkomstBelopp,"sfbInkomstBelopp can't be null");
+        this.sfbInkomstDatum = Objects.requireNonNull(sfbInkomstDatum,"sfbInkomstDatum can't be null");
+        this.sfbInkomstFrom = Objects.requireNonNull(sfbInkomstFrom,"sfbInkomstFrom can't be null");
+        this.sfbInkomstTom = Objects.requireNonNull(sfbInkomstTom,"sfbInkomstTom can't be null");
         this.periodisering = Objects.requireNonNull(periodisering,"periodisering can't be null");
         this.avserInkomst = Objects.requireNonNull(avserInkomst,"avserInkomst can't be null");
     }

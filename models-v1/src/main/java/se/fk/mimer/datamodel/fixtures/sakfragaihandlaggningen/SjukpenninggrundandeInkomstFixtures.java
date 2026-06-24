@@ -1,7 +1,6 @@
 package se.fk.mimer.datamodel.fixtures.sakfragaihandlaggningen;
 
 import se.fk.mimer.datamodel.fixtures.PersonFixtures;
-import se.fk.mimer.datamodel.fixtures.SakfragetypFixtures;
 import se.fk.mimer.datamodel.fixtures.inkomst.InkomstFixtures;
 import se.fk.mimer.datamodel.fixtures.regel.RegelFixtures;
 import se.fk.mimer.datamodel.fixtures.utils.CompleteFixtureIDValues;
@@ -41,11 +40,11 @@ public class SjukpenninggrundandeInkomstFixtures
         if ( SJUKPENNINGGRUNDANDE_INKOMST == null )
         {
             SJUKPENNINGGRUNDANDE_INKOMST = SjukpenninggrundandeInkomst.builder()
-                    .SFBInkomstTyp( createSFBInkomsttyp() )
-                    .SFBInkomstBelopp( 200.0 )
-                    .SFBInkomstDatum( TestValues.now().minusDays( 25 ) )
-                    .SFBInkomstFrom( TestValues.now().minusDays( 25 ) )
-                    .SFBInkomstTom( TestValues.now().minusDays( 10 ) )
+                    .sfbInkomsttyp( createSFBInkomsttyp() )
+                    .sfbInkomstBelopp( 200.0 )
+                    .sfbInkomstDatum( TestValues.now().minusDays( 25 ) )
+                    .sfbInkomstFrom( TestValues.now().minusDays( 25 ) )
+                    .sfbInkomstTom( TestValues.now().minusDays( 10 ) )
                     .periodisering( ErsattningFixtures.createPeriodisering() )
                     .avserInkomst( List.of( InkomstFixtures.createInkomstAvTjanst() ) )
                     .avserSakfragetyp( Sakfragetyper.SJUKPENNINGGRUNDANDE_INKOMST )

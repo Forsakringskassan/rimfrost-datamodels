@@ -19,9 +19,10 @@ public class Berakningsgrund
     private UUID id;
     private int version;
     private Berakningsgrunder berakningsgrunder;
+    private String varde;
 
 
-    public Berakningsgrund(UUID id, int version, Berakningsgrunder berakningsgrunder )
+    public Berakningsgrund(UUID id, int version, Berakningsgrunder berakningsgrunder, String varde )
     {
         this.id = Objects.requireNonNull(id, "id can't be null");
         if(version < 1)
@@ -30,11 +31,6 @@ public class Berakningsgrund
         }
         this.version = version;
         this.berakningsgrunder = Objects.requireNonNull(berakningsgrunder,"berakningsgrunder can't be null");
-    }
-
-
-    public String getVarde()
-    {
-        return berakningsgrunder.getBerakningsgrunder().toString();
+        this.varde = varde;
     }
 }

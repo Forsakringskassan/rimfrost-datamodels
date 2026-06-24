@@ -1,17 +1,15 @@
 package se.fk.mimer.datamodel.fixtures.sakfragaihandlaggningen;
 
-import se.fk.mimer.datamodel.Berakningsgrunder;
 import se.fk.mimer.datamodel.Periodisering;
 import se.fk.mimer.datamodel.fixtures.PersonFixtures;
-import se.fk.mimer.datamodel.fixtures.SakfragetypFixtures;
 import se.fk.mimer.datamodel.fixtures.regel.RegelFixtures;
 import se.fk.mimer.datamodel.fixtures.utils.CompleteFixtureIDValues;
 import se.fk.mimer.datamodel.fixtures.utils.TestValues;
 import se.fk.mimer.datamodel.fixtures.yrkande.YrkandeFixtures;
 import se.fk.mimer.datamodel.referensdata.forman.Sakfragetyper;
-import se.fk.mimer.datamodel.referensdata.sakfraga.stallningstagande.Beloppstyper;
+import se.fk.mimer.datamodel.referensdata.formansspecifik.ersattning.Beloppstyper;
+import se.fk.mimer.datamodel.referensdata.formansspecifik.ersattning.Berakningsgrunder;
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.somgerrattentill.Beloppstyp;
-import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.somgerrattentill.ersattning.Berakningsgrund;
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.somgerrattentill.ersattning.Ersattning;
 
 import java.util.List;
@@ -69,20 +67,13 @@ public class ErsattningFixtures
                     .faststallsForYrkande( CompleteFixtureIDValues.YRKANDE_ID )
                     .avserSakfragetyp( Sakfragetyper.ERSATTNING_FOR_TANDVARD )
                     .ersattningsBelopp( 100.0 )
-                    .beloppsTyp( createBeloppstyp() )
+                    .beloppsTyp( Beloppstyper.INKOMSTBASERAD )
                     .periodisering( createPeriodisering() )
                     .omfattningProcent( 100 )
                     .samordnasMedErsattningar( List.of( createOldErsattning() ) )
                     .build();
 
-            ERSATTNING.addBerakningsgrund(
-                    CompleteFixtureIDValues.BERAKNINGSGRUNDER_ID,
-                    Berakningsgrunder.builder()
-                            .id(CompleteFixtureIDValues.BERAKNINGSGRUNDER_ID)
-                            .version(1)
-                            .berakningsgrunder(se.fk.mimer.datamodel.referensdata.sakfraga.somgerrattentill.Berakningsgrunder.ARBETSBASERAD_AKASSA)
-                            .build()
-            );
+            ERSATTNING.addBerakningsgrund( Berakningsgrunder.ARBETSBASERAD_AKASSA );
         }
 
         return ERSATTNING;
@@ -104,11 +95,11 @@ public class ErsattningFixtures
                     .faststallsForYrkande( CompleteFixtureIDValues.YRKANDE_ID )
                     .avserSakfragetyp( Sakfragetyper.ERSATTNING_FOR_TANDVARD )
                     .ersattningsBelopp( 80.0 )
-                    .beloppsTyp( createBeloppstyp() )
+                    .beloppsTyp( Beloppstyper.INKOMSTBASERAD )
                     .periodisering( createPeriodisering() )
                     .omfattningProcent( 80 )
                     .samordnasMedErsattningar( List.of() )
-                    .berakningsgrunder( List.of() )
+                    .berakningsgrund( List.of() )
                     .build();
         }
         return ERSATTNING_GAMMAL;

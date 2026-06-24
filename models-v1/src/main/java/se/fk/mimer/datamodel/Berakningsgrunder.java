@@ -16,9 +16,9 @@ public class Berakningsgrunder
 {
     private UUID id;
     private int version;
-    private se.fk.mimer.datamodel.referensdata.sakfraga.somgerrattentill.Berakningsgrunder berakningsgrunder;
+    private se.fk.mimer.datamodel.referensdata.formansspecifik.ersattning.Berakningsgrunder berakningsgrunder;
 
-    public Berakningsgrunder(UUID id, int version, se.fk.mimer.datamodel.referensdata.sakfraga.somgerrattentill.Berakningsgrunder berakningsgrunder)
+    public Berakningsgrunder(UUID id, int version, se.fk.mimer.datamodel.referensdata.formansspecifik.ersattning.Berakningsgrunder berakningsgrunder)
     {
         this.id = Objects.requireNonNull(id, "id can't be null");
         this.version = version;

@@ -4,7 +4,7 @@ import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
-import se.fk.mimer.datamodel.referensdata.sakfraga.stallningstagande.Beloppstyper;
+import se.fk.mimer.datamodel.referensdata.formansspecifik.ersattning.Beloppstyper;
 
 import java.util.Objects;
 import java.util.UUID;
