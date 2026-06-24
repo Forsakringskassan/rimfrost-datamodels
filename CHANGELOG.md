@@ -1,3 +1,10 @@
+## 0.4.6
+
+Datum: 2026-06-24
+
+Ändringar
+- Rättade felstavning i Sakfragetyper enumet.
+
 ## 0.4.5
 
 Datum: 2026-06-22

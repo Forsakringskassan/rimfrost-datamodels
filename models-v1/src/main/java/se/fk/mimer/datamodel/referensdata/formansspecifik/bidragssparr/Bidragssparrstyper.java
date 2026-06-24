@@ -45,7 +45,7 @@ public enum Bidragssparrstyper
             "Merkostnadsersattning", "merkostnadsersattning", List.of( Sakfragetyper.MERKOSTNADSERSATTNING,
             Sakfragetyper.MERKOSTNADSERSATTNING_MED_GARANTINIVA ) ),
     NARSTAENDEPENNING( "https://data.sfa.se/fk/fk-arende/bidragssparrstyper/narstaendepenning", 1, "Narstaendepenning",
-            "narstaendepenning", List.of( Sakfragetyper.NARSTAENDPENNING ) ),
+            "narstaendepenning", List.of( Sakfragetyper.NARSTAENDEPENNING ) ),
     OMVARDNADSBIDRAG( "https://data.sfa.se/fk/fk-arende/bidragssparrstyper/omvardnadsbidrag", 1, "Omvårdnadsbidrag",
             "omvardnadsbidrag", List.of( Sakfragetyper.OMVARDNADSBIDRAG, Sakfragetyper.FERIEOMVARDNADSBIDRAG ) ),
     SJUKERSATTNING( "https://data.sfa.se/fk/fk-arende/bidragssparrstyper/sjukersattning", 1, "Sjukersättning",
