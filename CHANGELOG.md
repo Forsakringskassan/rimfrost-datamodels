@@ -1,3 +1,19 @@
+# Changelog
+
+## 0.4.8
+
+- Datum: 2026-06-25
+- Branch: `feature/DST-60-codec-fixa-faltkollision-i-nodetraverser`
+
+**Ändringar**:
+- Gjort om mappningen i `FieldToClassMapBuilder` till `Map<String, Map<String, Class<?>>>` med strukturen
+  `deklarerande klass → (fältnamn → fälttyp)`. Varje fält indexeras under den
+  klass som faktiskt deklarerar det.
+- `NodeTraverser` fick en hjälpmetod som vid traversering vandrar upp
+  arvshierarkin från den faktiska klassen mot `Object` tills rätt fälttyp hittas.
+  Det garanterar att subklasser hittar ärvda fält, och att fält med samma namn i
+  olika klasser aldrig kan kollidera.
+
 ## 0.4.7
 
 Datum: 2026-06-24

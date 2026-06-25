@@ -29,25 +29,34 @@ public class FieldToClassMapBuilder {
 
     private FieldToClassMapBuilder() {}
 
-    public static Map<String, Class<?>> build(
-            Collection<Class<?>> registeredClasses
-    )
+    /**
+     * Bygger en mappning: ägarklass -> (fältnamn -> fälttyp).
+     * Löser kollisioner där olika klasser delar fältnamn men har olika typer.
+     */
+    public static Map<String, Map<String, Class<?>>> build(
+            Collection<Class<?>> registeredClasses)
     {
-        Map<String, Class<?>> map = new HashMap<>();
+        Map<String, Map<String, Class<?>>> map = new HashMap<>();
 
-        for (Class<?> clazz : registeredClasses)
-        {
-            for (Field field : getAllFields(clazz))
-            {
-                Class<?> fieldType = resolvedFieldType(field);
-                if (fieldType != null && registeredClasses.contains(fieldType))
-                {
-                    map.put(field.getName(), fieldType);
+        for (Class<?> clazz : registeredClasses) {
+            // Iterera varje klass i hierarkin separat
+            Class<?> current = clazz;
+            while (current != null && current != Object.class) {
+                for (Field field : current.getDeclaredFields()) {
+                    Class<?> fieldType = resolvedFieldType(field);
+                    if (fieldType != null && registeredClasses.contains(fieldType)) {
+                        // Nyckel = deklarerande klass, inte subklassen
+                        map.computeIfAbsent(current.getSimpleName(), k -> new HashMap<>())
+                                .put(field.getName(), fieldType);
+                    }
                 }
-
+                current = current.getSuperclass();
             }
         }
-        return Map.copyOf(map);
+
+        Map<String, Map<String, Class<?>>> immutable = new HashMap<>();
+        map.forEach((k, v) -> immutable.put(k, Map.copyOf(v)));
+        return Map.copyOf(immutable);
     }
 
     private static List<Field> getAllFields(Class<?> clazz)

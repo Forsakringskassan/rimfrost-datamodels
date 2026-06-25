@@ -32,7 +32,7 @@ public class JsonLdGraphBuilderTest {
 
         TypeRegistry typeRegistry = CodecRegistries.createTypeRegistry();
         FieldNameResolver fieldResolver = new FieldNameResolver();
-        Map<String, Class<?>> fieldToClass = FieldToClassMapBuilder.build(
+        Map<String, Map<String, Class<?>>> fieldToClass = FieldToClassMapBuilder.build(
                 typeRegistry.getRegisteredClasses()
         );
         NodeTraverser traverser = new NodeTraverser(

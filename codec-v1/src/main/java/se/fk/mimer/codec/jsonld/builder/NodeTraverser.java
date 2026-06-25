@@ -26,18 +26,18 @@ public class NodeTraverser {
 
     private final FieldNameResolver fieldResolver;
     private final TypeRegistry typeRegistry;
-    private final Map<String, Class<?>> fieldToClass;
+    private final Map<String, Map<String, Class<?>>> fieldToClassByOwner;
     private final ObjectMapper mapper;
 
     public NodeTraverser(
             FieldNameResolver fieldResolver,
             TypeRegistry typeRegistry,
-            Map<String, Class<?>> fieldToClass,
-            ObjectMapper mapper )
+            Map<String, Map<String, Class<?>>> fieldToClassByOwner,
+            ObjectMapper mapper)
     {
         this.fieldResolver = fieldResolver;
         this.typeRegistry = typeRegistry;
-        this.fieldToClass = fieldToClass;
+        this.fieldToClassByOwner = fieldToClassByOwner;
         this.mapper = mapper;
     }
 
@@ -53,10 +53,12 @@ public class NodeTraverser {
         ObjectNode out = mapper.createObjectNode();
         boolean isGraphNode = isGraphNode(source, declaredClass);
 
-        if (isGraphNode) {
-            Class<?> actualClass = resolveActualClass(source, declaredClass);
-            String uuid = source.get("id").asText();
+        Class<?> actualClass = isGraphNode
+                ? resolveActualClass(source, declaredClass)
+                : declaredClass;
 
+        if (isGraphNode) {
+            String uuid = source.get("id").asText();
             out.put(JsonLdKeys.ID, JsonLdPrefix.META.apply(uuid));
             out.put(JsonLdKeys.TYPE, JsonLdPrefix.DOMAIN.apply(actualClass.getSimpleName()));
             out.put(JsonLdKeys.TYPE_ID, typeRegistry.typeIdForClass(actualClass));
@@ -69,21 +71,37 @@ public class NodeTraverser {
             if (JsonLdKeys.VARIANT.equals(rawKey)) return;
 
             String mappedKey = fieldResolver.resolve(rawKey);
-            Class<?> nested = fieldToClass.getOrDefault(rawKey, Object.class);
+            // Vandra upp hierarkin för att hitta rätt typ för fältet
+            Class<?> nested = resolveFieldClass(actualClass, rawKey);
 
             if (value.isObject()) {
                 out.set(mappedKey, traverse(value, nested));
-            }
-            else if (value.isArray()) {
+            } else if (value.isArray()) {
                 out.set(mappedKey, traverseArray(value, nested));
-            }
-            else {
+            } else {
                 out.set(mappedKey, value);
             }
-
         });
 
         return out;
+    }
+
+    /**
+     * Letar efter fälttypen längs hela arvshierarkin för actualClass.
+     * Börjar i den mest specifika klassen och vandrar mot Object.
+     */
+    private Class<?> resolveFieldClass(Class<?> actualClass, String fieldName) {
+        Class<?> current = actualClass;
+        while (current != null && current != Object.class) {
+            Map<String, Class<?>> fieldsForClass =
+                    fieldToClassByOwner.get(current.getSimpleName());
+            if (fieldsForClass != null) {
+                Class<?> found = fieldsForClass.get(fieldName);
+                if (found != null) return found;
+            }
+            current = current.getSuperclass();
+        }
+        return Object.class;
     }
 
     private boolean isGraphNode(JsonNode source, Class<?> declaredClass) {

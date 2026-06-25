@@ -57,7 +57,8 @@ public final class MimerCodecFactory
         ContextProvider contextProvider = new StaticContextProvider();
         ContextBuilder contextBuilder = new ContextBuilder(contextProvider, mappers.raw());
         FieldNameResolver fieldResolver = new FieldNameResolver();
-        Map<String, Class<?>> fieldToClass = FieldToClassMapBuilder.build(typeRegistry.getRegisteredClasses());
+        Map<String, Map<String, Class<?>>> fieldToClass =
+                FieldToClassMapBuilder.build(typeRegistry.getRegisteredClasses());
 
         NodeTraverser traverser = new NodeTraverser(
                 fieldResolver,
