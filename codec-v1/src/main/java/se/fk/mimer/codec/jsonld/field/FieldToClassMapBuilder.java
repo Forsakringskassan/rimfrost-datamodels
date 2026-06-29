@@ -77,9 +77,6 @@ public class FieldToClassMapBuilder {
         if (type.isPrimitive() || type == String.class) {
             return null;
         }
-        if (type.isEnum()) {
-            return null;
-        }
 
         if (Collection.class.isAssignableFrom(type))
         {

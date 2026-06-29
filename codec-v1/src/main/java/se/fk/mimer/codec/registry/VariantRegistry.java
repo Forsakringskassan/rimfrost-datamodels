@@ -1,6 +1,7 @@
 package se.fk.mimer.codec.registry;
 
 import java.util.Map;
+import java.util.Set;
 
 /**
  * Registry för variant-baserad polymorfism.
@@ -35,4 +36,11 @@ public interface VariantRegistry
     static VariantRegistry empty() {
         return new DefaultVariantRegistry( Map.of(), Map.of() );
     }
+
+    /**
+     * Returnerar alla klasser registrerade i detta registry.
+     *
+     * @return oföränderlig samlig av registrerade klasser
+     */
+    Set<Class<?>> getRegisteredClasses();
 }

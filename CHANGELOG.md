@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.4.9
+
+- Datum: 2026-06-26
+- Branch: `feature/DST-250-undersok-saknar-labels-for-enum-noderna-i-grafen`
+
+**Ändringar**:
+- Förenklat registrering av klasser i CodecRegistries samt implementerat tester
+- Fixat så att enums nu taggas i json-ldn vilket löser dublett och "missing labels" problemet i neo4j
+
 ## 0.4.8
 
 - Datum: 2026-06-25

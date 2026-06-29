@@ -6,19 +6,16 @@ import se.fk.mimer.datamodel.IDTyp;
 import se.fk.mimer.datamodel.Periodisering;
 import se.fk.mimer.datamodel.Verksamhetslogiktyper;
 import se.fk.mimer.datamodel.anvandare.Anvandare;
-import se.fk.mimer.datamodel.anvandare.ErbjudnaDatamangdsgrupper;
 import se.fk.mimer.datamodel.anvandare.ErbjudnaDatamangder;
+import se.fk.mimer.datamodel.anvandare.ErbjudnaDatamangdsgrupper;
 import se.fk.mimer.datamodel.anvandare.Team;
 import se.fk.mimer.datamodel.anvandare.Teamtyp;
 import se.fk.mimer.datamodel.anvandare.behorighet.Behorighetsgrupper;
 import se.fk.mimer.datamodel.anvandare.behorighet.Behorighetsroll;
 import se.fk.mimer.datamodel.anvandare.behorighet.Behorighetsroller;
 import se.fk.mimer.datamodel.anvandare.behorighet.Yrkesroll;
-import se.fk.mimer.datamodel.handlaggning.HandlaggningsIDTyp;
-import se.fk.mimer.datamodel.produkt.Produkt;
-import se.fk.mimer.datamodel.produkt.ingang.Ingang;
-import se.fk.mimer.datamodel.produkt.sakfraga.Sakfragetyp;
 import se.fk.mimer.datamodel.handlaggning.Handlaggning;
+import se.fk.mimer.datamodel.handlaggning.HandlaggningsIDTyp;
 import se.fk.mimer.datamodel.handlaggning.Handlaggningsspecifikation;
 import se.fk.mimer.datamodel.handlaggning.uppgift.Basuppgift;
 import se.fk.mimer.datamodel.handlaggning.uppgift.FSSAInformationstyp;
@@ -48,14 +45,34 @@ import se.fk.mimer.datamodel.organisation.Organisation;
 import se.fk.mimer.datamodel.organisation.OrganisationsForm;
 import se.fk.mimer.datamodel.organisation.OrganisationsIdentitet;
 import se.fk.mimer.datamodel.organisation.Organisationsenhet;
+import se.fk.mimer.datamodel.person.EnskildNaringsidkare;
 import se.fk.mimer.datamodel.person.Funktionar;
 import se.fk.mimer.datamodel.person.FysiskPerson;
 import se.fk.mimer.datamodel.person.Individ;
 import se.fk.mimer.datamodel.person.Persontyp;
-import se.fk.mimer.datamodel.person.EnskildNaringsidkare;
 import se.fk.mimer.datamodel.person.adress.Adress;
 import se.fk.mimer.datamodel.person.adress.Folkbokforingsadress;
+import se.fk.mimer.datamodel.produkt.Produkt;
+import se.fk.mimer.datamodel.produkt.ingang.Ingang;
+import se.fk.mimer.datamodel.produkt.sakfraga.Sakfragetyp;
+import se.fk.mimer.datamodel.referensdata.forman.Ingangstyper;
 import se.fk.mimer.datamodel.referensdata.forman.Produkttyper;
+import se.fk.mimer.datamodel.referensdata.forman.Sakfragetyper;
+import se.fk.mimer.datamodel.referensdata.forman.Sakfragetypkategorier;
+import se.fk.mimer.datamodel.referensdata.formansspecifik.bidragssparr.Bidragssparrstyper;
+import se.fk.mimer.datamodel.referensdata.formansspecifik.ersattning.Beloppstyper;
+import se.fk.mimer.datamodel.referensdata.handlaggning.HandlaggningsIDTyper;
+import se.fk.mimer.datamodel.referensdata.handlaggning.Regelutfallstyper;
+import se.fk.mimer.datamodel.referensdata.inkomst.Ersattningsradtyper;
+import se.fk.mimer.datamodel.referensdata.inkomst.Ersattningstyper;
+import se.fk.mimer.datamodel.referensdata.inkomst.Loneformaner;
+import se.fk.mimer.datamodel.referensdata.organisation.JuridiskFormkodKoder;
+import se.fk.mimer.datamodel.referensdata.organisation.Organisationer;
+import se.fk.mimer.datamodel.referensdata.organisation.OrganisationsFormkoder;
+import se.fk.mimer.datamodel.referensdata.organisation.OrganisationsIdentitetsKoder;
+import se.fk.mimer.datamodel.referensdata.organisation.Organisationsenheter;
+import se.fk.mimer.datamodel.referensdata.person.Foretradartyp;
+import se.fk.mimer.datamodel.referensdata.person.Funktionarstyp;
 import se.fk.mimer.datamodel.regel.Lagrum;
 import se.fk.mimer.datamodel.regel.ParagrafArtikel;
 import se.fk.mimer.datamodel.regel.Punkt;
@@ -74,8 +91,8 @@ import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.s
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.somgerrattentill.ersattning.Berakningsgrund;
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.somgerrattentill.ersattning.Ersattning;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.Stallningstagande;
-import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.Stallningstagandetyp;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagandeIHandlaggningen;
+import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.Stallningstagandetyp;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenBosattningOchEllerArbeteISverige;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenInkomst;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenKostnad;
@@ -98,71 +115,47 @@ import se.fk.mimer.datamodel.yrkande.roller.RollIResultatet;
 import se.fk.mimer.datamodel.yrkande.roller.RollIYrkande;
 import se.fk.mimer.datamodel.yrkande.roller.Yrkanderoll;
 
+import java.util.Collections;
+import java.util.HashMap;
 import java.util.Map;
-
-import static java.util.Map.entry;
+import java.util.Set;
+import java.util.stream.Collectors;
 
 public final class CodecRegistries
 {
-    private CodecRegistries() {}
+    private CodecRegistries()
+    {
+    }
 
     public static VariantRegistry createVariantRegistry()
     {
-
-        Map<Class<?>, String> classToVariant = Map.ofEntries(
-                entry( Bisyssla.class, "Bisyssla" ),
-                entry( Anstallning.class, "Anstallning" ),
-                entry( InkomstAvKapital.class, "InkomstAvKapital" ),
-                entry( InkomstAvNaringsverksamhet.class, "InkonstAvNaringsverksamhet" ),
-                entry( InkomstAvTjanst.class, "InkomstAvTjanst" ),
-                entry( Folkbokforingsadress.class, "Folkbokforingsadress" ),
-                entry( Tjansteanteckning.class, "Tjansteanteckning" ),
-                entry( Uppgift.class, "Uppgift" ),
-                entry( ParagrafArtikel.class, "ParagrafArtikel" ),
-                entry( Stycke.class, "Stycke" ),
-                entry( Punkt.class, "Punkt" ),
-                entry( SakfragaIHandlaggningen.class, "SakfragaIHandlaggningen" ),
-                entry( RattenTillPeriod.class, "RattenTillPeriod" ),
-                entry( Ersattning.class, "Ersattning" ),
-                entry( Bidragssparr.class, "Bidragssparr" ),
-                entry( Betalningsbelopp.class, "Betalningsbelopp" ),
-                entry( StallningstagandeIHandlaggningen.class, "StallningstagandeIHandlaggningen" ),
-                entry( SjukpenninggrundandeInkomst.class, "SjukpenninggrundandeInkomst" ),
-                entry( StallningstagenKostnad.class, "StallningstagenKostnad" ),
-                entry( StallningstagenInkomst.class, "StallningstagenInkomst" ),
-                entry( StallningstagenBosattningOchEllerArbeteISverige.class,
-                        "StallningstagenBosattningOchEllerArbeteISverige" ),
-                entry( StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner.class,
-                        "StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner" )
+        Set<Class<?>> classList = Set.of(
+                Bisyssla.class,
+                Anstallning.class,
+                InkomstAvKapital.class,
+                InkomstAvNaringsverksamhet.class,
+                InkomstAvTjanst.class,
+                Folkbokforingsadress.class,
+                Tjansteanteckning.class,
+                Uppgift.class,
+                ParagrafArtikel.class,
+                Stycke.class,
+                Punkt.class,
+                SakfragaIHandlaggningen.class,
+                RattenTillPeriod.class,
+                Ersattning.class,
+                Bidragssparr.class,
+                Betalningsbelopp.class,
+                StallningstagandeIHandlaggningen.class,
+                SjukpenninggrundandeInkomst.class,
+                StallningstagenKostnad.class,
+                StallningstagenInkomst.class,
+                StallningstagenBosattningOchEllerArbeteISverige.class,
+                StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner.class
         );
 
-        Map<String, Class<?>> variantToClass = Map.ofEntries(
-                entry( "Bisyssla", Bisyssla.class ),
-                entry( "Anstallning", Anstallning.class ),
-                entry( "InkomstAvKapital", InkomstAvKapital.class ),
-                entry( "InkonstAvNaringsverksamhet", InkomstAvNaringsverksamhet.class ),
-                entry( "InkomstAvTjanst", InkomstAvTjanst.class ),
-                entry( "Folkbokforingsadress", Folkbokforingsadress.class ),
-                entry( "Tjansteanteckning", Tjansteanteckning.class ),
-                entry( "Uppgift", Uppgift.class ),
-                entry( "ParagrafArtikel", ParagrafArtikel.class ),
-                entry( "Stycke", Stycke.class ),
-                entry( "Punkt", Punkt.class ),
-                entry( "SakfragaIHandlaggningen", SakfragaIHandlaggningen.class ),
-                entry( "RattenTillPeriod", RattenTillPeriod.class ),
-                entry( "Ersattning", Ersattning.class ),
-                entry( "Bidragssparr", Bidragssparr.class ),
-                entry( "Betalningsbelopp", Betalningsbelopp.class ),
-                entry( "SjukpenninggrundandeInkomst", SjukpenninggrundandeInkomst.class ),
-                entry( "StallningstagandeIHandlaggningen", StallningstagandeIHandlaggningen.class ),
-                entry( "StallningstagenKostnad", StallningstagenKostnad.class ),
-                entry( "StallningstagenInkomst", StallningstagenInkomst.class ),
-                entry( "StallningstagenBosattningOchEllerArbeteISverige",
-                        StallningstagenBosattningOchEllerArbeteISverige.class ),
-                entry( "StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner",
-                        StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner.class )
-        );
-
+        Map<Class<?>, String> classToVariant = classListToMap( classList );
+        Map<String, Class<?>> variantToClass = reverse( classToVariant );
 
         return new DefaultVariantRegistry( classToVariant, variantToClass );
     }
@@ -171,208 +164,149 @@ public final class CodecRegistries
     {
         String modelVersion = CodecConfig.MODEL_VERSION;
 
-        Map<Class<?>, String> classToTypeToken = Map.ofEntries(
-                entry( EnskildNaringsidkare.class, "EnskildNaringsidkare"),
-                entry( Individ.class, "Individ" ),
-                entry( Anvandare.class, "Anvandare" ),
-                entry( ErbjudnaDatamangdsgrupper.class, "ErbjudnaDatamangdsgrupper" ),
-                entry( ErbjudnaDatamangder.class, "ErbjudnaDatamangder" ),
-                entry( Team.class, "Team" ),
-                entry( Teamtyp.class, "Teamtyp" ),
-                entry( Behorighetsgrupper.class, "Behorighetsgrupper" ),
-                entry( Behorighetsroll.class, "Behorighetsroll" ),
-                entry( Behorighetsroller.class, "Behorighetsroller" ),
-                entry( Yrkesroll.class, "Yrkesroll" ),
-                entry( Produkt.class, "Produkt" ),
-                entry( Produkttyper.class, "Produkttyper" ),
-                entry( Ingang.class, "Ingang" ),
-                entry( Sakfragetyp.class, "Sakfragetyp" ),
-                entry( Handlaggning.class, "Handlaggning" ),
-                entry( HandlaggningsIDTyp.class, "HandlaggningsIDTyp" ),
-                entry( Handlaggningsspecifikation.class, "Handlaggningsspecifikation" ),
-                entry( AbstraktProcessbeskrivning.class, "AbstraktProcessbeskrivning" ),
-                entry( Regelutfallstyp.class, "Regelutfallstyp" ),
-                entry( Basuppgift.class, "Basuppgift" ),
-                entry( FSSAInformationstyp.class, "FSSAInformationstyp" ),
-                entry( Informationsobjekt.class, "Informationsobjekt" ),
-                entry( Tjansteanteckning.class, "Tjansteanteckning" ),
-                entry( Uppgift.class, "Uppgift" ),
-                entry( Uppgiftsspecifikation.class, "Uppgiftsspecifikation" ),
-                entry( Uppgiftsstatustyp.class, "Uppgiftsstatustyper" ),
-                entry( Anstallning.class, "Anstallning" ),
-                entry( AvtaladLon.class, "AvataladLon" ),
-                entry( AvtaladLoneforman.class, "AvtaladLoneforman" ),
-                entry( AvtaladLoneformanstyp.class, "AvtaladLoneformanstyp" ),
-                entry( Bisyssla.class, "Bisyssla" ),
-                entry( Ersattningsrad.class, "Ersattningsrad" ),
-                entry( ErsattningsradTyp.class, "ErsaattningsradTyp" ),
-                entry( SpecificeradErsattningsperiod.class, "SpecificeradErsattningsperiod" ),
-                entry( UtbetaldAllmanErsattning.class, "UtbetaldAllmanErsattning" ),
-                entry( UtbetaldAllmanErsattningsrad.class, "UtbetaldAllmanErsattningsrad" ),
-                entry( Inkomst.class, "Inkomst" ),
-                entry( InkomstAvKapital.class, "InkomstAvKapital" ),
-                entry( InkomstAvNaringsverksamhet.class, "InkomstAvNaringsverksamhet" ),
-                entry( InkomstAvTjanst.class, "InkomstAvTjanst" ),
-                entry( JuridiskFormkod.class, "JuridiskFormkod" ),
-                entry( Organisation.class, "Organisation" ),
-                entry( Organisationsenhet.class, "Organisationsenhet" ),
-                entry( OrganisationsForm.class, "OrganisationsForm" ),
-                entry( OrganisationsIdentitet.class, "OrganisationsIdentitet" ),
-                entry( Adress.class, "Adress" ),
-                entry( Folkbokforingsadress.class, "Folkbokforingsadress" ),
-                entry( Funktionar.class, "Funktionar" ),
-                entry( FysiskPerson.class, "FysiskPerson" ),
-                entry( Persontyp.class, "Persontyp" ),
-                entry( Lagrum.class, "Lagrum" ),
-                entry( ParagrafArtikel.class, "ParagrafArtikel" ),
-                entry( Punkt.class, "Punkt" ),
-                entry( Regel.class, "Regel" ),
-                entry( Stycke.class, "Stycke" ),
-                entry( AnledningIngenBidragssparr.class, "AnledningIngenBidragssparr" ),
-                entry( Bidragssparr.class, "Bidragssparr" ),
-                entry( GrundForBidragssparrutredning.class, "GrundForBidragssparrutredning" ),
-                entry( Betalningsbelopp.class, "Betalningsbelopp" ),
-                entry( SFBInkomsttyp.class, "SFBInkomsttyp" ),
-                entry( SjukpenninggrundandeInkomst.class, "SjukpenninggrundandeInkomst" ),
-                entry( Ersattning.class, "Ersattning" ),
-                entry( Beloppstyp.class, "Beloppstyp" ),
-                entry( RattenTillPeriod.class, "RattenTillPeriod" ),
-                entry( SakfragaIHandlaggningen.class, "SakfragaIHandlaggningen" ),
-                entry( Stallningstagande.class, "Stallningstagande" ),
-                entry( Stallningstagandetyp.class, "Stallningstagandetyp" ),
-                entry( StallningstagandeIHandlaggningen.class, "StallningstagandeIHandlaggningen" ),
-                entry( StallningstagenBosattningOchEllerArbeteISverige.class,
-                        "StallningstagenBosattningOchEllerArbeteISverige" ),
-                entry( StallningstagenInkomst.class, "StallningstagenInkomst" ),
-                entry( StallningstagenKostnad.class, "StallningstagenKostnad" ),
-                entry( StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner.class, "StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner" ),
-                entry( StallningstagnaInkomsttyper.class, "StallningstagnaInkomsttyper" ),
-                entry( StallningstagnaKostnadstyper.class, "StallningstagnaKostnadstyper" ),
-                entry( SakfragaStallningstagande.class, "SakfragaStallningstagande" ),
-                entry( PlikttypForTjanstgoringITotalforsvaret.class, "PlikttypForTjanstgoringITotalforsvaret" ),
-                entry( TjanstgoringITotalforsvaret.class, "TjanstgoringITotalforsvaret" ),
-                entry( TjanstgoringsstatusForTjanstgoringITotalforsvaret.class,
-                        "TjanstgoringsstatusForTjanstgoringITotalforsvaret" ),
-                entry( TjanstgoringstypITotalforsvaret.class, "TjanstgoringstypITotalforsvaret" ),
-                entry( Yrkande.class, "Yrkande" ),
-                entry( Avslutstyp.class, "Avslutstyp" ),
-                entry( Beslut.class, "Beslut" ),
-                entry( Beslutsrad.class, "Beslutsrad" ),
-                entry( Beslutstyp.class, "Beslutstyp" ),
-                entry( Beslutsutfallstyp.class, "Beslutsutfallstyp" ),
-                entry( Yrkanderoll.class, "Yrkanderoll" ),
-                entry( RollIYrkande.class, "RollIYrkande" ),
-                entry( RollIResultatet.class, "RollIResultatet" ),
-                entry( Avsiktstyp.class, "Avsiktstyp" ),
-                entry( Yrkandestatus.class, "Yrkandestatus" ),
-                entry( Berakningsgrund.class, "Berakningsgrund" ),
-                entry( Berakningsgrunder.class, "Berakningsgrunder" ),
-                entry( IDTyp.class, "IDTyp" ),
-                entry( Periodisering.class, "Periodisering" ),
-                entry( Verksamhetslogiktyper.class, "Verksamhetslogiktyper" )
+        Set<Class<?>> classList = Set.of(
+                EnskildNaringsidkare.class,
+                Individ.class,
+                Anvandare.class,
+                ErbjudnaDatamangdsgrupper.class,
+                ErbjudnaDatamangder.class,
+                Team.class,
+                Teamtyp.class,
+                Behorighetsgrupper.class,
+                Behorighetsroll.class,
+                Behorighetsroller.class,
+                Yrkesroll.class,
+                Produkt.class,
+                Produkttyper.class,
+                Ingang.class,
+                Sakfragetyp.class,
+                Handlaggning.class,
+                HandlaggningsIDTyp.class,
+                Handlaggningsspecifikation.class,
+                AbstraktProcessbeskrivning.class,
+                Regelutfallstyp.class,
+                Basuppgift.class,
+                FSSAInformationstyp.class,
+                Informationsobjekt.class,
+                Tjansteanteckning.class,
+                Uppgift.class,
+                Uppgiftsspecifikation.class,
+                Uppgiftsstatustyp.class,
+                Anstallning.class,
+                AvtaladLon.class,
+                AvtaladLoneforman.class,
+                AvtaladLoneformanstyp.class,
+                Bisyssla.class,
+                Ersattningsrad.class,
+                ErsattningsradTyp.class,
+                SpecificeradErsattningsperiod.class,
+                UtbetaldAllmanErsattning.class,
+                UtbetaldAllmanErsattningsrad.class,
+                Inkomst.class,
+                InkomstAvKapital.class,
+                InkomstAvNaringsverksamhet.class,
+                InkomstAvTjanst.class,
+                JuridiskFormkod.class,
+                Organisation.class,
+                Organisationsenhet.class,
+                OrganisationsForm.class,
+                OrganisationsIdentitet.class,
+                Adress.class,
+                Folkbokforingsadress.class,
+                Funktionar.class,
+                FysiskPerson.class,
+                Persontyp.class,
+                Lagrum.class,
+                ParagrafArtikel.class,
+                Punkt.class,
+                Regel.class,
+                Stycke.class,
+                AnledningIngenBidragssparr.class,
+                Bidragssparr.class,
+                GrundForBidragssparrutredning.class,
+                Betalningsbelopp.class,
+                SFBInkomsttyp.class,
+                SjukpenninggrundandeInkomst.class,
+                Ersattning.class,
+                Beloppstyp.class,
+                RattenTillPeriod.class,
+                SakfragaIHandlaggningen.class,
+                Stallningstagande.class,
+                Stallningstagandetyp.class,
+                StallningstagandeIHandlaggningen.class,
+                StallningstagenBosattningOchEllerArbeteISverige.class,
+                StallningstagenInkomst.class,
+                StallningstagenKostnad.class,
+                StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner.class,
+                StallningstagnaInkomsttyper.class,
+                StallningstagnaKostnadstyper.class,
+                SakfragaStallningstagande.class,
+                PlikttypForTjanstgoringITotalforsvaret.class,
+                TjanstgoringITotalforsvaret.class,
+                TjanstgoringsstatusForTjanstgoringITotalforsvaret.class,
+                TjanstgoringstypITotalforsvaret.class,
+                Yrkande.class,
+                Avslutstyp.class,
+                Beslut.class,
+                Beslutsrad.class,
+                Beslutstyp.class,
+                Beslutsutfallstyp.class,
+                Yrkanderoll.class,
+                RollIYrkande.class,
+                RollIResultatet.class,
+                Avsiktstyp.class,
+                Yrkandestatus.class,
+                Berakningsgrund.class,
+                Berakningsgrunder.class,
+                IDTyp.class,
+                Periodisering.class,
+                Verksamhetslogiktyper.class,
+                Bidragssparrstyper.class,
+                Sakfragetyper.class,
+                Sakfragetypkategorier.class,
+                Ingangstyper.class,
+                Organisationer.class,
+                Organisationsenheter.class,
+                OrganisationsFormkoder.class,
+                OrganisationsIdentitetsKoder.class,
+                JuridiskFormkodKoder.class,
+                Beloppstyper.class,
+                HandlaggningsIDTyper.class,
+                Regelutfallstyper.class,
+                Ersattningsradtyper.class,
+                Ersattningstyper.class,
+                Loneformaner.class,
+                Foretradartyp.class,
+                Funktionarstyp.class
         );
 
-        Map<String, Class<?>> typeTokenToClass = Map.ofEntries(
-                entry( "EnskildNaringsidkare", EnskildNaringsidkare.class ),
-                entry( "Individ", Individ.class ),
-                entry( "Anvandare", Anvandare.class ),
-                entry( "SakfragaStallningstagande", SakfragaStallningstagande.class ),
-                entry( "SakfragaIHandlaggningen", SakfragaIHandlaggningen.class ),
-                entry( "ErbjudnaDatamangdsgrupper", ErbjudnaDatamangdsgrupper.class ),
-                entry( "ErbjudnaDatamangder", ErbjudnaDatamangder.class ),
-                entry( "Team", Team.class ),
-                entry( "Teamtyp", Teamtyp.class ),
-                entry( "Behorighetsgrupper", Behorighetsgrupper.class ),
-                entry( "Behorighetsroll", Behorighetsroll.class ),
-                entry( "Behorighetsroller", Behorighetsroller.class),
-                entry( "Yrkesroll", Yrkesroll.class ),
-                entry( "Produkt", Produkt.class ),
-                entry( "Produkttyper", Produkttyper.class ),
-                entry( "Ingang", Ingang.class ),
-                entry( "Sakfragetyp", Sakfragetyp.class ),
-                entry( "Handlaggning", Handlaggning.class ),
-                entry( "HandlaggningsIDTyp", HandlaggningsIDTyp.class ),
-                entry( "Handlaggningsspecifikation", Handlaggningsspecifikation.class ),
-                entry( "AbstraktProcessbeskrivning", AbstraktProcessbeskrivning.class ),
-                entry( "Regelutfallstyp", Regelutfallstyp.class ),
-                entry( "Basuppgift", Basuppgift.class ),
-                entry( "FSSAInformationstyp", FSSAInformationstyp.class ),
-                entry( "Informationsobjekt", Informationsobjekt.class ),
-                entry( "Tjansteanteckning", Tjansteanteckning.class ),
-                entry( "Uppgift", Uppgift.class ),
-                entry( "Uppgiftsspecifikation", Uppgiftsspecifikation.class ),
-                entry( "Uppgiftsstatustyper", Uppgiftsstatustyp.class ),
-                entry( "Anstallning", Anstallning.class ),
-                entry( "AvataladLon", AvtaladLon.class ),
-                entry( "AvtaladLoneforman", AvtaladLoneforman.class ),
-                entry( "AvtaladLoneformanstyp", AvtaladLoneformanstyp.class ),
-                entry( "Bisyssla", Bisyssla.class ),
-                entry( "Ersattningsrad", Ersattningsrad.class ),
-                entry( "ErsaattningsradTyp", ErsattningsradTyp.class ),
-                entry( "SpecificeradErsattningsperiod", SpecificeradErsattningsperiod.class ),
-                entry( "UtbetaldAllmanErsattning", UtbetaldAllmanErsattning.class ),
-                entry( "UtbetaldAllmanErsattningsrad", UtbetaldAllmanErsattningsrad.class ),
-                entry( "Inkomst", Inkomst.class ),
-                entry( "InkomstAvKapital", InkomstAvKapital.class ),
-                entry( "InkomstAvNaringsverksamhet", InkomstAvNaringsverksamhet.class ),
-                entry( "InkomstAvTjanst", InkomstAvTjanst.class ),
-                entry( "JuridiskFormkod", JuridiskFormkod.class ),
-                entry( "Organisation", Organisation.class ),
-                entry( "Organisationsenhet", Organisationsenhet.class ),
-                entry( "OrganisationsForm", OrganisationsForm.class ),
-                entry( "OrganisationsIdentitet", OrganisationsIdentitet.class ),
-                entry( "Adress", Adress.class ),
-                entry( "Folkbokforingsadress", Folkbokforingsadress.class ),
-                entry( "Funktionar", Funktionar.class ),
-                entry( "FysiskPerson", FysiskPerson.class ),
-                entry( "Persontyp", Persontyp.class ),
-                entry( "Lagrum", Lagrum.class ),
-                entry( "ParagrafArtikel", ParagrafArtikel.class ),
-                entry( "Punkt", Punkt.class ),
-                entry( "Regel", Regel.class ),
-                entry( "Stycke", Stycke.class ),
-                entry( "AnledningIngenBidragssparr", AnledningIngenBidragssparr.class ),
-                entry( "Bidragssparr", Bidragssparr.class ),
-                entry( "GrundForBidragssparrutredning", GrundForBidragssparrutredning.class ),
-                entry( "Betalningsbelopp", Betalningsbelopp.class ),
-                entry( "SFBInkomsttyp", SFBInkomsttyp.class ),
-                entry( "SjukpenninggrundandeInkomst", SjukpenninggrundandeInkomst.class ),
-                entry( "Ersattning", Ersattning.class ),
-                entry( "Beloppstyp", Beloppstyp.class ),
-                entry( "RattenTillPeriod", RattenTillPeriod.class ),
-                entry( "Stallningstagande", Stallningstagande.class ),
-                entry( "Stallningstagandetyp", Stallningstagandetyp.class ),
-                entry( "StallningstagandeIHandlaggningen", StallningstagandeIHandlaggningen.class ),
-                entry( "StallningstagenBosattningOchEllerArbeteISverige",
-                        StallningstagenBosattningOchEllerArbeteISverige.class ),
-                entry( "StallningstagenInkomst", StallningstagenInkomst.class ),
-                entry( "StallningstagenKostnad", StallningstagenKostnad.class ),
-                entry( "StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner",
-                        StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner.class ),
-                entry( "StallningstagnaInkomsttyper", StallningstagnaInkomsttyper.class ),
-                entry( "StallningstagnaKostnadstyper", StallningstagnaKostnadstyper.class ),
-                entry( "PlikttypForTjanstgoringITotalforsvaret", PlikttypForTjanstgoringITotalforsvaret.class ),
-                entry( "TjanstgoringITotalforsvaret", TjanstgoringITotalforsvaret.class ),
-                entry( "TjanstgoringsstatusForTjanstgoringITotalforsvaret",
-                        TjanstgoringsstatusForTjanstgoringITotalforsvaret.class ),
-                entry( "TjanstgoringstypITotalforsvaret", TjanstgoringstypITotalforsvaret.class ),
-                entry( "Yrkande", Yrkande.class ),
-                entry( "Avslutstyp", Avslutstyp.class ),
-                entry( "Beslut", Beslut.class ),
-                entry( "Beslutsrad", Beslutsrad.class ),
-                entry( "Beslutstyp", Beslutstyp.class ),
-                entry( "Beslutsutfallstyp", Beslutsutfallstyp.class ),
-                entry( "Yrkanderoll", Yrkanderoll.class ),
-                entry( "RollIYrkande", RollIYrkande.class ),
-                entry( "RollIResultatet", RollIResultatet.class ),
-                entry( "Avsiktstyp", Avsiktstyp.class ),
-                entry( "Yrkandestatus", Yrkandestatus.class ),
-                entry( "Berakningsgrund", Berakningsgrund.class ),
-                entry( "Berakningsgrunder", Berakningsgrunder.class ),
-                entry( "IDTyp", IDTyp.class ),
-                entry( "Periodisering", Periodisering.class ),
-                entry( "Verksamhetslogiktyper", Verksamhetslogiktyper.class )
-        );
+        Map<Class<?>, String> classToTypeToken = classListToMap( classList );
+        Map<String, Class<?>> typeTokenToClass = reverse( classToTypeToken );
+
         return new DefaultTypeRegistry( modelVersion, classToTypeToken, typeTokenToClass );
+    }
+
+    private static Map<Class<?>, String> classListToMap( Set<Class<?>> l )
+    {
+        return l.stream().collect(
+                Collectors.toUnmodifiableMap(
+                        e -> e, Class::getSimpleName
+                )
+        );
+    }
+
+    private static Map<String, Class<?>> reverse( Map<Class<?>, String> map )
+    {
+        Map<String, Class<?>> reversed = new HashMap<>();
+        for( Map.Entry<Class<?>, String> entry : map.entrySet() )
+        {
+            if( reversed.put( entry.getValue(), entry.getKey() ) != null )
+            {
+                throw new IllegalStateException(
+                        "Duplicate type token: " + entry.getValue()
+                );
+            }
+        }
+        return Collections.unmodifiableMap( reversed );
     }
 }

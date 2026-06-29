@@ -1,6 +1,7 @@
 package se.fk.mimer.codec.registry;
 
 import java.util.Map;
+import java.util.Set;
 
 public class DefaultVariantRegistry implements VariantRegistry
 {
@@ -41,5 +42,10 @@ public class DefaultVariantRegistry implements VariantRegistry
             + " which is not assignable to base type " + baseType.getName());
         }
         return implementationClass.asSubclass( baseType );
+    }
+
+    @Override
+    public Set<Class<?>> getRegisteredClasses() {
+        return Set.copyOf(classToVariant.keySet());
     }
 }
