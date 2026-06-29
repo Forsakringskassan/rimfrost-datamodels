@@ -73,6 +73,7 @@ import se.fk.mimer.datamodel.referensdata.organisation.OrganisationsIdentitetsKo
 import se.fk.mimer.datamodel.referensdata.organisation.Organisationsenheter;
 import se.fk.mimer.datamodel.referensdata.person.Foretradartyp;
 import se.fk.mimer.datamodel.referensdata.person.Funktionarstyp;
+import se.fk.mimer.datamodel.referensdata.sakfraga.stallningstagande.Stallningstagandetyper;
 import se.fk.mimer.datamodel.regel.Lagrum;
 import se.fk.mimer.datamodel.regel.ParagrafArtikel;
 import se.fk.mimer.datamodel.regel.Punkt;
@@ -92,7 +93,6 @@ import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.s
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.somgerrattentill.ersattning.Ersattning;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.Stallningstagande;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagandeIHandlaggningen;
-import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.Stallningstagandetyp;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenBosattningOchEllerArbeteISverige;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenInkomst;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenKostnad;
@@ -232,7 +232,6 @@ public final class CodecRegistries
                 RattenTillPeriod.class,
                 SakfragaIHandlaggningen.class,
                 Stallningstagande.class,
-                Stallningstagandetyp.class,
                 StallningstagandeIHandlaggningen.class,
                 StallningstagenBosattningOchEllerArbeteISverige.class,
                 StallningstagenInkomst.class,
@@ -277,7 +276,8 @@ public final class CodecRegistries
                 Ersattningstyper.class,
                 Loneformaner.class,
                 Foretradartyp.class,
-                Funktionarstyp.class
+                Funktionarstyp.class,
+                Stallningstagandetyper.class
         );
 
         Map<Class<?>, String> classToTypeToken = classListToMap( classList );

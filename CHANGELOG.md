@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.10
+
+- Datum: 2026-06-29
+- Branch: `feature/DST-306-models-uppdatera-stallningstagandetyper`
+
+**Ändringar**:
+- Tog bort onödig klass `Stallningstagandetyp`
+- Lagt till konstruktor och parametrar i enumet `Stallningstagandetyper`
+  - `Stallningstagande` objektet pekar nu direkt på en `Stallningstagandetyper` enum
+
 ## 0.4.9
 
 - Datum: 2026-06-26

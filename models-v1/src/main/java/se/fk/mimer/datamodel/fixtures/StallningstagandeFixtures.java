@@ -3,7 +3,6 @@ package se.fk.mimer.datamodel.fixtures;
 import se.fk.mimer.datamodel.fixtures.utils.CompleteFixtureIDValues;
 import se.fk.mimer.datamodel.referensdata.sakfraga.stallningstagande.Stallningstagandetyper;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.Stallningstagande;
-import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.Stallningstagandetyp;
 
 public class StallningstagandeFixtures
 {
@@ -12,21 +11,7 @@ public class StallningstagandeFixtures
     {
     }
 
-    public static Stallningstagandetyp STALLNINGSTAGANDETYP;
     public static Stallningstagande STALLNINGSTAGANDE;
-
-    public static Stallningstagandetyp createStallningstagandetyp()
-    {
-        if ( STALLNINGSTAGANDETYP == null )
-        {
-            STALLNINGSTAGANDETYP = Stallningstagandetyp.builder()
-                    .id( CompleteFixtureIDValues.STALLNINGSTAGANDETYPER_ID )
-                    .version( 1 )
-                    .stallningstagandetyp( Stallningstagandetyper.ARBETSFORMAGA )
-                    .build();
-        }
-        return STALLNINGSTAGANDETYP;
-    }
 
     public static Stallningstagande createStallningstagande()
     {
@@ -36,7 +21,7 @@ public class StallningstagandeFixtures
                     .id( CompleteFixtureIDValues.STALLNINGSTAGANDE_ID )
                     .version( 1 )
                     .beskrivning( "Testbeskrivning som ska testas under tester." )
-                    .stallningstagandetyp( createStallningstagandetyp() )
+                    .stallningstagandetyp( Stallningstagandetyper.BOENDEKOSTNAD )
                     .build();
         }
         return STALLNINGSTAGANDE;
