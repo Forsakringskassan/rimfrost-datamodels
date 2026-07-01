@@ -107,6 +107,7 @@ Repositoryt innehåller tre typer av moduler:
 - **Legacy-modeller**
 - **Versionerade modellfamiljer**
 - **Versionerade codecs**
+- **Versionerad test data**
 
 ## Legacy-modeller
 
@@ -408,7 +409,7 @@ Detta gör att historiska payloads alltid kan återprocessas
 
 # Fixtures och testdata
 
-I bland datamodellerna hittar vi paketet "fixtures". Detta paket innehåller precis det, Fixtures för alla klasser som
+I projektet finns modulen `test-fixtures-v1`. Denna modul innehåller precis det, Fixtures för alla klasser som
 är tänkta att snabbt och enkelt skapa fram testobjekt. Istället för att behöva manuellt skapa ett helt Yrkande-objekt
 med
 alla tillhörande länkade klasser så går det helt enkelt att kalla på YrkandeFixture och få en sådan skapad.
@@ -418,10 +419,7 @@ Persontyp skapas så pekar alla på en och samma Persontyp objekt, inte att alla
 Persontyp som flyter runt i etern utan några konkreta kopplingar till annat.
 
 ```java
-import se.fk.mimer.datamodel.fixtures.YrkandeFixture;
-
 Yrkande yrkande = YrkandeFixture.createYrkande();
-
 ```
 
 Fixtures är inte kompletta än men det finns trots det många klasser att enkelt skapa testobjekt för.

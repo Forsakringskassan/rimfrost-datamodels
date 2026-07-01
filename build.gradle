@@ -55,6 +55,7 @@ subprojects {
         systemProperty "app.url", System.getProperty("app.url")
         testLogging { events "passed", "skipped", "failed" }
         finalizedBy jacocoTestReport
+        failOnNoDiscoveredTests = false
 
         jacoco {
             excludeClassLoaders = ["*QuarkusClassLoader"]

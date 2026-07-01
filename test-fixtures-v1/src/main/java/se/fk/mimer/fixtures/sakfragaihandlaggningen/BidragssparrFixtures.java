@@ -1,0 +1,57 @@
+package se.fk.mimer.fixtures.sakfragaihandlaggningen;
+
+import se.fk.mimer.datamodel.referensdata.forman.Sakfragetyper;
+import se.fk.mimer.datamodel.referensdata.formansspecifik.bidragssparr.Bidragssparrstyper;
+import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.medanknytningtillformaner.bidragssparr.Bidragssparr;
+import se.fk.mimer.fixtures.PersonFixtures;
+import se.fk.mimer.fixtures.regel.RegelFixtures;
+import se.fk.mimer.fixtures.utils.CompleteFixtureIDValues;
+import se.fk.mimer.fixtures.utils.TestValues;
+import se.fk.mimer.fixtures.yrkande.YrkandeFixtures;
+
+import java.util.List;
+
+public class BidragssparrFixtures
+{
+    public BidragssparrFixtures()
+    {
+    }
+
+    public static Bidragssparr BIDRAGSSPARR;
+
+    public static Bidragssparr createBidragssparr()
+    {
+        if ( BIDRAGSSPARR == null )
+        {
+            BIDRAGSSPARR = Bidragssparr.builder()
+                    .id( CompleteFixtureIDValues.BIDRAGSSPARR_ID )
+                    .version( 1 )
+                    .from( TestValues.now() )
+                    .tom( TestValues.now().plusDays( 1 ) )
+                    .yrkandestatus( YrkandeFixtures.createYrkandestatus() )
+                    .avserPersontyper( List.of( PersonFixtures.createPersontyp() ) )
+                    .godkandRegler( List.of( RegelFixtures.createGodkandRegel1() ) )
+                    .avslagPaGrundAvRegler( List.of( RegelFixtures.createAvslagenRegel() ) )
+                    .faststallsForYrkande( CompleteFixtureIDValues.YRKANDE_ID )
+                    .avserSakfragetyp( Sakfragetyper.BIDRAGSSPARR )
+                    .yrkandeVersion( 1 )
+                    .utredningId( 1234509876 )
+                    .kundid( "1942010144441" )
+                    .bidragssparr( true )
+                    .utredningstyp( "Exempelfeltyp" )
+                    .forutsattningstyp( "Exempelförutsättningstyp" )
+                    .medvetenhetstyp( "Exempelmedvetenhetstyp" )
+                    .skalighetstyp( "Exempelskälighetstyp" )
+                    .oskalighetsanledning( "Exempeloskälighetstyp" )
+                    .anledningstypForAndradBedomning( "Exempelanledning för ändrad bedömning i Bidragsspärr" )
+                    .bidragssparrsstatus( "EXEMPELSTATUS" )
+                    .bidragssparrAndringsinformationId( null )
+                    .bidragssparrAndringsinformationVersion( 0 )
+                    .bidragssparrstyp( Bidragssparrstyper.KAPITEL_27_SJUKPENNING )
+                    .build();
+
+            BIDRAGSSPARR.setBidragssparrAndringsinformation( CompleteFixtureIDValues.BIDRAGSSPARRANDRINGSINFORMATION_ID, 1, "Teständringstyp", "Teständringsutfall", "TestförmånsärendeId" );
+        }
+        return BIDRAGSSPARR;
+    }
+}

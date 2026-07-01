@@ -2,7 +2,7 @@ package se.fk.mimer.codec.jackson;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.junit.jupiter.api.Test;
-import se.fk.mimer.datamodel.fixtures.dto.Dataleverans;
+import se.fk.mimer.datamodel.dto.Dataleverans;
 
 
 import java.time.Instant;

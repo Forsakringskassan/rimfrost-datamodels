@@ -10,6 +10,8 @@ jar {
 
 dependencies {
     implementation(project(":models-v1"))
+    testImplementation(project(":test-fixtures-v1"))
+
     implementation libs.jackson.jdk8
     implementation libs.hibernate.validator
     runtimeOnly libs.glassfish.expressly

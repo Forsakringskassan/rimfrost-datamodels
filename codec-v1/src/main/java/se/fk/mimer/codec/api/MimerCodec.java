@@ -4,7 +4,7 @@ import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.node.ObjectNode;
 import lombok.RequiredArgsConstructor;
-import se.fk.mimer.datamodel.fixtures.dto.Dataleverans;
+import se.fk.mimer.datamodel.dto.Dataleverans;
 import se.fk.mimer.codec.exceptions.DecodeException;
 import se.fk.mimer.codec.exceptions.EncodeException;
 import se.fk.mimer.codec.jsonld.builder.JsonLdPayloadBuilder;

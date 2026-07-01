@@ -3,7 +3,7 @@ package se.fk.mimer.codec.api;
 import jakarta.validation.constraints.NotNull;
 import lombok.Builder;
 import lombok.Value;
-import se.fk.mimer.datamodel.fixtures.dto.Metadata;
+import se.fk.mimer.datamodel.dto.Metadata;
 
 /**
  * Indata till {@link Codec#encode(EncodeRequest)}.

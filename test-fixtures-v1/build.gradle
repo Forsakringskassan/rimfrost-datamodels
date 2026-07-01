@@ -1,0 +1,51 @@
+plugins {
+    alias libs.plugins.jandex
+    id 'maven-publish'
+}
+
+jar {
+    manifest {
+        attributes 'Implementation-Version': project.version.toString()
+    }
+}
+
+dependencies {
+    implementation(project(":models-v1"))
+    testImplementation(project(":codec-v1"))
+
+    implementation libs.jackson.datatype
+    implementation libs.jackson.jdk8
+    implementation libs.java.uuid.generator
+    compileOnly libs.lombok
+    annotationProcessor( libs.lombok )
+    testCompileOnly libs.lombok
+    testAnnotationProcessor( libs.lombok )
+    testImplementation platform( libs.junit.bom )
+    testImplementation libs.junit.jupiter
+    testImplementation libs.hibernate.validator
+    testImplementation libs.glassfish.expressly
+    testImplementation platform( libs.mockito.bom )
+    testImplementation libs.mockito
+    testRuntimeOnly libs.junit.plattform
+}
+
+publishing {
+    publications {
+        model(MavenPublication) {
+            groupId = group+".test-fixtures"
+            artifactId = 'test-fixtures-v1'
+            version = version
+            from components.java
+        }
+    }
+
+    repositories {
+        maven {
+            url = uploadURLReleases
+            credentials {
+                username = uploadUser
+                password = uploadPassword
+            }
+        }
+    }
+}

@@ -1,6 +1,6 @@
 package se.fk.mimer.codec.validation;
 
-import se.fk.mimer.datamodel.fixtures.dto.Dataleverans;
+import se.fk.mimer.datamodel.dto.Dataleverans;
 import se.fk.mimer.codec.exceptions.DecodeException;
 
 import java.util.Objects;

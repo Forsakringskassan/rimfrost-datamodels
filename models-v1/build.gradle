@@ -10,7 +10,6 @@ jar {
 }
 
 dependencies {
-
     implementation libs.jackson.datatype
     implementation libs.jackson.jdk8
     implementation libs.java.uuid.generator

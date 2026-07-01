@@ -9,9 +9,9 @@ import se.fk.mimer.codec.jsonld.JsonLdKeys;
 import se.fk.mimer.codec.registry.CodecRegistries;
 import se.fk.mimer.codec.registry.TypeRegistry;
 import se.fk.mimer.codec.registry.VariantRegistry;
-import se.fk.mimer.datamodel.fixtures.PersonFixtures;
 import se.fk.mimer.datamodel.person.adress.Adress;
 import se.fk.mimer.datamodel.person.adress.Folkbokforingsadress;
+import se.fk.mimer.fixtures.PersonFixtures;
 
 import java.util.UUID;
 

@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.5.0
+
+- Datum: 2026-06-30
+- Branch: `feature/DST-66-bryta-ut-fixtures`
+
+**Ändringar**:
+- Skapat ny module för test data: `test-fixtures-v1`
+- Bytt package för DTOerna i _models-v1_ från `/fixtures/dto` till `/dto`
+- Generera json-ld fil från våra fixtures
+
 ## 0.4.10
 
 - Datum: 2026-06-29
