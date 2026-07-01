@@ -424,6 +424,12 @@ Yrkande yrkande = YrkandeFixture.createYrkande();
 
 Fixtures är inte kompletta än men det finns trots det många klasser att enkelt skapa testobjekt för.
 
+Våra fixtures erbjuder även kompletta **json** och **jsonld** exempel:
+
+```java
+String json = ExampleJsonLoader.loadYrkandeJSON();
+```
+
 ---
 
 # Sammanfattning

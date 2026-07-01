@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.5.1
+
+- Datum: 2026-07-01
+- Branch: `feature/DST-235-fix-loading-of-example-json`
+
+**Ändringar**:
+- Generera exempel json filerna till `/resource`
+- Skapat hjälp funktioner för att ladda filerna
+
 ## 0.5.0
 
 - Datum: 2026-06-30
