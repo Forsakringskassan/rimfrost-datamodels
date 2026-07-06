@@ -117,7 +117,7 @@ public class MimerCodec implements Codec
     }
 
     @Override
-    public Object toPojo( byte[] payloadBytes, Class<?> expectedBaseClass )
+    public <T> T toPojo( byte[] payloadBytes, Class<T> expectedBaseClass )
     {
         try{
             JsonNode root = parser.parse( payloadBytes );
@@ -143,7 +143,7 @@ public class MimerCodec implements Codec
             ObjectNode dataCopy = baseDataNode.deepCopy();
             JsonNode stripped = stripper.stripForDecode(dataCopy);
 
-            Object dataPojo = variantMapper.treeToValue( stripped, expectedBaseClass );
+            T dataPojo = variantMapper.treeToValue( stripped, expectedBaseClass );
             contractValidator.validate( dataPojo );
 
             return dataPojo;

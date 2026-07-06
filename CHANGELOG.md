@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.2
+
+- Datum: 2026-07-06
+- Branch: `feature/DST-318-skriv-om-topojo-metoden-i-codec`
+
+**Ändringar**:
+- `toPojo` returnerar nu en generic `<T> T` istället för `object` så att man slipper göra casting själv.
+
 ## 0.5.1
 
 - Datum: 2026-07-01

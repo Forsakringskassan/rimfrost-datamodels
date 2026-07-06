@@ -69,5 +69,5 @@ public interface Codec
      * @return Ett Object som ska vara av den förväntade klassen
      * @throws DecodeException vid strukturfel, okänd typ eller typ-mismatch
      */
-    Object toPojo( byte[] payloadBytes, Class<?> expectedBaseClass );
+    <T> T toPojo( byte[] payloadBytes, Class<T> expectedBaseClass );
 }
