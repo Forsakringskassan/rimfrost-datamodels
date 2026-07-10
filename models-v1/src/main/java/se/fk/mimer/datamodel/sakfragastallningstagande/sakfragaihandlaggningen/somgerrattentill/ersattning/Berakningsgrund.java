@@ -4,7 +4,7 @@ import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
-import se.fk.mimer.datamodel.Berakningsgrunder;
+import se.fk.mimer.datamodel.referensdata.formansspecifik.ersattning.Berakningsgrunder;
 
 import java.util.UUID;
 

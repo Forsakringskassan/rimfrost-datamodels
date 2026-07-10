@@ -1,7 +1,6 @@
 package se.fk.mimer.codec.registry;
 
 import se.fk.mimer.codec.config.CodecConfig;
-import se.fk.mimer.datamodel.Berakningsgrunder;
 import se.fk.mimer.datamodel.IDTyp;
 import se.fk.mimer.datamodel.Periodisering;
 import se.fk.mimer.datamodel.Verksamhetslogiktyper;
@@ -256,7 +255,6 @@ public final class CodecRegistries
                 Avsiktstyp.class,
                 Yrkandestatus.class,
                 Berakningsgrund.class,
-                Berakningsgrunder.class,
                 IDTyp.class,
                 Periodisering.class,
                 Verksamhetslogiktyper.class,

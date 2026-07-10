@@ -10,3 +10,6 @@ build
 # Ignore git internals
 .git
 
+# Ignore the example JSON files so they dont constantly keep getting added to new pushes
+YrkandeExempelJSON*
+

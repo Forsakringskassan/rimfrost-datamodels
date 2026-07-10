@@ -14,7 +14,9 @@ public enum Berakningsgrunder
 {
     BEDOMD_INKOMST( "https://data.sfa.se/fk/fk-arende/berakningsgrunder/bedomd-inkomst", 1, "Bedömd inkomst", "bedomd-inkomst"),
     INKOMSTBASERAD_AKASSA( "https://data.sfa.se/fk/fk-arende/berakningsgrunder/inkomstbaserad-akassa", 1, "Inkomstbaserad A-kassa", "inkomstbaserad-akassa"),
-    ARBETSBASERAD_AKASSA( "https://data.sfa.se/fk/fk-arende/berakningsgrunder/arbetsbaserad-akassa", 1, "Arbetsbaserad A-kassa", "arbetsbaserad-akassa");
+    ARBETSBASERAD_AKASSA( "https://data.sfa.se/fk/fk-arende/berakningsgrunder/arbetsbaserad-akassa", 1, "Arbetsbaserad A-kassa", "arbetsbaserad-akassa"),
+    SJUKPENNINGGRUNDANDE_INKOMST_A("https://data.sfa.se/fk/fk-arende/berakningsgrunder/sgi-a", 1, "Sjukpenninggrundande inkomst A", "sgi-a"),
+    SJUKPENNINGGRUNDANDE_INKOMST_B("https://data.sfa.se/fk/fk-arende/berakningsgrunder/sgi-a", 1, "Sjukpenninggrundande inkomst B", "sgi-b");
 
     Berakningsgrunder(String id, int version, String namn, String kod )
     {

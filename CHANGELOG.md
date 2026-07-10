@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.5.3
+
+- Datum: 2026-07-09
+- Branch: `feature/DST-326-uppdatera-berakningsgrund`
+
+**Borttaget**
+- Klassen `Berakningsgrund` är borttagen. Detta var ett överflödigt lager-på-lager klass.
+
+**Ändringar**
+- `Ersattning` pekar nu direkt på Berakningsgrunder-enumkonstanter.
+
 ## 0.5.2
 
 - Datum: 2026-07-06

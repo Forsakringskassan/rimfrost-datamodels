@@ -12,8 +12,6 @@ import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.S
 import java.util.ArrayList;
 import java.util.Objects;
 import java.util.List;
-import java.util.UUID;
-import java.util.Collection;
 import java.util.Optional;
 
 
@@ -39,7 +37,7 @@ public class Ersattning extends SakfragaIHandlaggningen
         this.periodisering = Objects.requireNonNull(periodisering, "periodisering can't be null");
         this.omfattningProcent = omfattningProcent;
         this.samordnasMedErsattningar = Objects.requireNonNull(samordnasMedErsattningar, "samordnasMedErsattningar can't be null");
-        this.berakningsgrund = Objects.requireNonNull( berakningsgrund, "berakningsgrunder can't be null");
+        this.berakningsgrund = Objects.requireNonNull( berakningsgrund, "berakningsgrund can't be null");
     }
 
     public void addBerakningsgrund( Berakningsgrunder berakningsgrund )
@@ -66,10 +64,5 @@ public class Ersattning extends SakfragaIHandlaggningen
             return true;
         }
         return false;
-    }
-
-    public Collection<Berakningsgrunder> getBerakningsgrund()
-    {
-        return List.copyOf( berakningsgrund );
     }
 }
