@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.4
+
+- Datum: 2026-08-04
+- Branch: `feature/DST-341-formansarendeId-nullable`
+
+**Ändringar**
+- `formansarendeId` kan nu vara null.
+
 ## 0.5.3
 
 - Datum: 2026-07-09

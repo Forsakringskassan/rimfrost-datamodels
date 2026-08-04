@@ -46,6 +46,6 @@ public class BidragssparrAndringsinformation
         }
         this.andringstyp = Objects.requireNonNull(andringstyp, "andringstyp can't be null");
         this.andringsutfall = Objects.requireNonNull(andringsutfall, "andringsutfall can't be null");
-        this.formansarendeId = Objects.requireNonNull(formansarendeId, "formansarendeId can't be null");
+        this.formansarendeId = formansarendeId;
     }
 }
