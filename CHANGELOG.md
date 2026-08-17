@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.5
+
+- Datum: 2026-08-14
+- Branch: `feature/DST-376-spara-klassificeringar-for-utforare-i-fritidskortets-register`
+
+**Ändringar**
+- Legacy flödets Utforare-klass har fått ett nytt fält som UFR behövde.
+
 ## 0.5.4
 
 - Datum: 2026-08-04

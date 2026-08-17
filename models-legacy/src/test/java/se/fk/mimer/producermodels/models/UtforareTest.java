@@ -41,7 +41,7 @@ class UtforareTest
     void UtforareIsValid(Utforare utforareImpl, int expectedResult) {
         Set<ConstraintViolation<Utforare>> violations = validator.validate(utforareImpl);
         System.out.println(violations.size());
-        assertEquals( violations.size(), expectedResult );
+        assertEquals( expectedResult, violations.size() );
     }
 
     @Test
@@ -60,19 +60,18 @@ class UtforareTest
         Kontouppgift validKontoBetaltjanst = new Kontouppgift( "typ789", "nr0123", Boolean.TRUE);
 
         return Stream.of(
-                Arguments.of(new Utforare(), 3),
-                Arguments.of(new Utforare(null, null, 0, null, null, null, null, null, null), 3),
-                Arguments.of(new Utforare(uuid, null, 0, null, null, null, null, null, null), 2),
-                Arguments.of(new Utforare(uuid, uuid, 0, null, null, null, null, null, null), 1),
-                Arguments.of(new Utforare(uuid, uuid, 0, null, null, null, null, null, null), 1),
-                Arguments.of(new Utforare(uuid, uuid, 0, "avserPerson", null, null, null, null, null), 0),
-                Arguments.of(new Utforare(uuid, uuid, 0, "avserPerson", new Period( date, date.plusDays( 5 ) ), "typ", "status", null, null), 0),
-                Arguments.of(new Utforare(uuid, uuid, 0, "avserPerson", new Period( date, date.plusDays( 5 ) ), "typ", "status", List.of(validKontoUtforare), List.of(validKontoBetaltjanst) ), 0),
+                Arguments.of(new Utforare(null, null, 0, null, null, null, null, null, null, 1), 3),
+                Arguments.of(new Utforare(uuid, null, 0, null, null, null, null, null, null, 1), 2),
+                Arguments.of(new Utforare(uuid, uuid, 0, null, null, null, null, null, null, 1), 1),
+                Arguments.of(new Utforare(uuid, uuid, 0, null, null, null, null, null, null, 1), 1),
+                Arguments.of(new Utforare(uuid, uuid, 0, "avserPerson", null, null, null, null, null, 1), 0),
+                Arguments.of(new Utforare(uuid, uuid, 0, "avserPerson", new Period( date, date.plusDays( 5 ) ), "typ", "status", null, null, 1), 0),
+                Arguments.of(new Utforare(uuid, uuid, 0, "avserPerson", new Period( date, date.plusDays( 5 ) ), "typ", "status", List.of(validKontoUtforare), List.of(validKontoBetaltjanst), 1 ), 0),
                 // Valid with kontoUtforare
-                Arguments.of(new Utforare(uuid, uuid, 0, "avserPerson", new Period( date, date.plusDays( 5 ) ), "typ", "status", List.of(validKontoUtforare), null), 0),
+                Arguments.of(new Utforare(uuid, uuid, 0, "avserPerson", new Period( date, date.plusDays( 5 ) ), "typ", "status", List.of(validKontoUtforare), null, 1), 0),
                 // Valid with kontoBetaltjanst but No konroUtforare
-                Arguments.of(new Utforare(uuid, uuid, 0, "avserPerson", new Period( date, date.plusDays( 5 ) ), "typ", "status", null, List.of(validKontoBetaltjanst)), 0),
-                Arguments.of(new Utforare(uuid, uuid, 0, "avserPerson", new Period( date, date.plusDays( 5 ) ), "typ", "status", Collections.emptyList(), Collections.emptyList() ), 0)
+                Arguments.of(new Utforare(uuid, uuid, 0, "avserPerson", new Period( date, date.plusDays( 5 ) ), "typ", "status", null, List.of(validKontoBetaltjanst), 1), 0),
+                Arguments.of(new Utforare(uuid, uuid, 0, "avserPerson", new Period( date, date.plusDays( 5 ) ), "typ", "status", Collections.emptyList(), Collections.emptyList(), 1 ), 0)
         );
     }
 }
