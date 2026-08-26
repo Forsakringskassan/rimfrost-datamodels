@@ -13,23 +13,23 @@ import java.util.Objects;
 @Getter
 @Setter
 @Builder
-public class ErbjudnaDatamangder
+public class ErbjudnaDatamangderClass
 {
     private UUID id;
     private int version;
     private String namn;
     private String beskrivning;
     private se.fk.mimer.datamodel.referensdata.anvandare.ErbjudnaDatamangder erbjudnaDatamangder;
-    private ErbjudnaDatamangdsgrupper tillhorErbjudanDatamangdsgrupp;
+    private ErbjudnaDatamangdsgrupperClass tillhorErbjudanDatamangdsgrupp;
 
-    public Optional<ErbjudnaDatamangdsgrupper> getTillhorErbjudanDatamangdsgrupp()
+    public Optional<ErbjudnaDatamangdsgrupperClass> getTillhorErbjudanDatamangdsgrupp()
     {
         return Optional.ofNullable( tillhorErbjudanDatamangdsgrupp );
     }
-    public  ErbjudnaDatamangder
+    public ErbjudnaDatamangderClass
             (UUID id, int version, String namn, String beskrivning,
              se.fk.mimer.datamodel.referensdata.anvandare.ErbjudnaDatamangder erbjudnaDatamangder,
-             ErbjudnaDatamangdsgrupper tillhorErbjudanDatamangdsgrupp)
+             ErbjudnaDatamangdsgrupperClass tillhorErbjudanDatamangdsgrupp)
     {
         this.id = Objects.requireNonNull(id, "id can't be null");
         this.version = version;

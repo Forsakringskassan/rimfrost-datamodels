@@ -1,8 +1,8 @@
 package se.fk.mimer.fixtures;
 
 import se.fk.mimer.datamodel.anvandare.Anvandare;
-import se.fk.mimer.datamodel.anvandare.ErbjudnaDatamangder;
-import se.fk.mimer.datamodel.anvandare.ErbjudnaDatamangdsgrupper;
+import se.fk.mimer.datamodel.anvandare.ErbjudnaDatamangderClass;
+import se.fk.mimer.datamodel.anvandare.ErbjudnaDatamangdsgrupperClass;
 import se.fk.mimer.datamodel.anvandare.Team;
 import se.fk.mimer.datamodel.anvandare.Teamtyp;
 import se.fk.mimer.fixtures.utils.CompleteFixtureIDValues;
@@ -18,8 +18,8 @@ public class AnvandareFixtures
 
     public static Teamtyp TEAMTYP;
     public static Team TEAM;
-    public static ErbjudnaDatamangdsgrupper ERBJUDNA_DATAMANGDSGRUPPER;
-    public static ErbjudnaDatamangder ERBJUDNA_DATAMANGDER;
+    public static ErbjudnaDatamangdsgrupperClass ERBJUDNA_DATAMANGDSGRUPPER;
+    public static ErbjudnaDatamangderClass ERBJUDNA_DATAMANGDER;
     public static Anvandare ANVANDARE;
 
     public static Teamtyp createTeamtyp()
@@ -51,11 +51,11 @@ public class AnvandareFixtures
         return TEAM;
     }
 
-    public static ErbjudnaDatamangdsgrupper createErbjudnaDatamangdsgrupper()
+    public static ErbjudnaDatamangdsgrupperClass createErbjudnaDatamangdsgrupper()
     {
         if (ERBJUDNA_DATAMANGDSGRUPPER == null )
         {
-            ERBJUDNA_DATAMANGDSGRUPPER = ErbjudnaDatamangdsgrupper.builder()
+            ERBJUDNA_DATAMANGDSGRUPPER = ErbjudnaDatamangdsgrupperClass.builder()
                     .id( CompleteFixtureIDValues.ERBJUDNADATAMANGDSGRUPPER_ID )
                     .version( 1 )
                     .namn( "TestErbjudnaDatamängdsgrupper" )
@@ -66,11 +66,11 @@ public class AnvandareFixtures
         return ERBJUDNA_DATAMANGDSGRUPPER;
     }
 
-    public static ErbjudnaDatamangder createErbjudnaDatamangder()
+    public static ErbjudnaDatamangderClass createErbjudnaDatamangder()
     {
         if (ERBJUDNA_DATAMANGDER == null )
         {
-            ERBJUDNA_DATAMANGDER = ErbjudnaDatamangder.builder()
+            ERBJUDNA_DATAMANGDER = ErbjudnaDatamangderClass.builder()
                     .id( CompleteFixtureIDValues.ERBJUDNADATAMANGDER_ID )
                     .version( 1 )
                     .namn( "TestErbjudnaDatamängder" )
@@ -90,8 +90,8 @@ public class AnvandareFixtures
                     .id( CompleteFixtureIDValues.ANVANDARE_ID )
                     .version( 1 )
                     .idTyp( IDTypFixtures.createIdTypKortnummer() )
-                    .harErbjudnaDatamangder( List.of( createErbjudnaDatamangder() ) )
-                    .tillhorErbjudnaDatamangdsgrupper( List.of( createErbjudnaDatamangdsgrupper() ) )
+                    .harErbjudnaDatamangderClass( List.of( createErbjudnaDatamangder() ) )
+                    .tillhorErbjudnaDatamangdsgrupperClass( List.of( createErbjudnaDatamangdsgrupper() ) )
                     .harBehorighetsroll( List.of( BehorighetsFixtures.createBehorighetsroll() ) )
                     .tillhorBehorighetsgrupper( List.of( BehorighetsFixtures.createBehorighetsgrupper() ) )
                     .avserOrganisationsenhet( OrganisationsFixtures.createOrganisationsenhet() )

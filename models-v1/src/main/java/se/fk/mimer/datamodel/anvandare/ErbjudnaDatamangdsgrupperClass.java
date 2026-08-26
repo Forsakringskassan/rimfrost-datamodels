@@ -12,7 +12,7 @@ import java.util.UUID;
 @Getter
 @Setter
 @Builder
-public class ErbjudnaDatamangdsgrupper
+public class ErbjudnaDatamangdsgrupperClass
 {
     private UUID id;
     private int version;
@@ -20,7 +20,7 @@ public class ErbjudnaDatamangdsgrupper
     private String beskrivning;
     private se.fk.mimer.datamodel.referensdata.anvandare.ErbjudnaDatamangdsgrupper erbjudnaDatamangdsgrupper;
 
-    public ErbjudnaDatamangdsgrupper(UUID id, int version, String namn, String beskrivning, se.fk.mimer.datamodel.referensdata.anvandare.ErbjudnaDatamangdsgrupper erbjudnaDatamangdsgrupper)
+    public ErbjudnaDatamangdsgrupperClass(UUID id, int version, String namn, String beskrivning, se.fk.mimer.datamodel.referensdata.anvandare.ErbjudnaDatamangdsgrupper erbjudnaDatamangdsgrupper)
     {
         this.id = Objects.requireNonNull(id, "id can't be null");
         this.version = version;

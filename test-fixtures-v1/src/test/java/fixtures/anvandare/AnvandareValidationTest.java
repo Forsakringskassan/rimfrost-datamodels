@@ -9,8 +9,8 @@ import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 import se.fk.mimer.datamodel.anvandare.Anvandare;
-import se.fk.mimer.datamodel.anvandare.ErbjudnaDatamangder;
-import se.fk.mimer.datamodel.anvandare.ErbjudnaDatamangdsgrupper;
+import se.fk.mimer.datamodel.anvandare.ErbjudnaDatamangderClass;
+import se.fk.mimer.datamodel.anvandare.ErbjudnaDatamangdsgrupperClass;
 import se.fk.mimer.fixtures.AnvandareFixtures;
 import testUtils.ObjectMapperProducer;
 
@@ -40,7 +40,7 @@ public class AnvandareValidationTest
     @Test
     void valid_erbjudnaDatamangdsgrupper_hasNoViolations()
     {
-        ErbjudnaDatamangdsgrupper ebg = AnvandareFixtures.createErbjudnaDatamangdsgrupper();
+        ErbjudnaDatamangdsgrupperClass ebg = AnvandareFixtures.createErbjudnaDatamangdsgrupper();
         var violations = validator.validate( ebg );
         assertTrue( violations.isEmpty(), () -> "Violations: " + violations );
     }
@@ -48,7 +48,7 @@ public class AnvandareValidationTest
     @Test
     void valid_erbjudnaDatamangder_hasNoViolations()
     {
-        ErbjudnaDatamangder ebm = AnvandareFixtures.createErbjudnaDatamangder();
+        ErbjudnaDatamangderClass ebm = AnvandareFixtures.createErbjudnaDatamangder();
         var violations = validator.validate( ebm );
         assertTrue( violations.isEmpty(), () -> "Violations: " + violations );
     }

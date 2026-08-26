@@ -5,8 +5,8 @@ import se.fk.mimer.datamodel.IDTyp;
 import se.fk.mimer.datamodel.Periodisering;
 import se.fk.mimer.datamodel.Verksamhetslogiktyper;
 import se.fk.mimer.datamodel.anvandare.Anvandare;
-import se.fk.mimer.datamodel.anvandare.ErbjudnaDatamangder;
-import se.fk.mimer.datamodel.anvandare.ErbjudnaDatamangdsgrupper;
+import se.fk.mimer.datamodel.anvandare.ErbjudnaDatamangderClass;
+import se.fk.mimer.datamodel.anvandare.ErbjudnaDatamangdsgrupperClass;
 import se.fk.mimer.datamodel.anvandare.Team;
 import se.fk.mimer.datamodel.anvandare.Teamtyp;
 import se.fk.mimer.datamodel.anvandare.behorighet.Behorighetsgrupper;
@@ -167,8 +167,8 @@ public final class CodecRegistries
                 EnskildNaringsidkare.class,
                 Individ.class,
                 Anvandare.class,
-                ErbjudnaDatamangdsgrupper.class,
-                ErbjudnaDatamangder.class,
+                ErbjudnaDatamangdsgrupperClass.class,
+                ErbjudnaDatamangderClass.class,
                 Team.class,
                 Teamtyp.class,
                 Behorighetsgrupper.class,
