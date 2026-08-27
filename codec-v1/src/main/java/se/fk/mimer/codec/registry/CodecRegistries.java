@@ -73,6 +73,10 @@ import se.fk.mimer.datamodel.referensdata.organisation.Organisationsenheter;
 import se.fk.mimer.datamodel.referensdata.person.Foretradartyp;
 import se.fk.mimer.datamodel.referensdata.person.Funktionarstyp;
 import se.fk.mimer.datamodel.referensdata.sakfraga.stallningstagande.Stallningstagandetyper;
+import se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret.TjanstgjoringITotalforsvaretLivscykelstatus;
+import se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret.TjanstgjoringITotalforsvaretOrdertyp;
+import se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret.TjanstgjoringITotalforsvaretPlikttyp;
+import se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret.TjanstgjoringITotalforsvaretTjanstgoringstyp;
 import se.fk.mimer.datamodel.regel.Lagrum;
 import se.fk.mimer.datamodel.regel.ParagrafArtikel;
 import se.fk.mimer.datamodel.regel.Punkt;
@@ -98,10 +102,7 @@ import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.Stalln
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagnaInkomsttyper;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagnaKostnadstyper;
-import se.fk.mimer.datamodel.tjanstgoringitotalforsvaret.PlikttypForTjanstgoringITotalforsvaret;
 import se.fk.mimer.datamodel.tjanstgoringitotalforsvaret.TjanstgoringITotalforsvaret;
-import se.fk.mimer.datamodel.tjanstgoringitotalforsvaret.TjanstgoringsstatusForTjanstgoringITotalforsvaret;
-import se.fk.mimer.datamodel.tjanstgoringitotalforsvaret.TjanstgoringstypITotalforsvaret;
 import se.fk.mimer.datamodel.yrkande.Avsiktstyp;
 import se.fk.mimer.datamodel.yrkande.Yrkande;
 import se.fk.mimer.datamodel.yrkande.Yrkandestatus;
@@ -239,10 +240,11 @@ public final class CodecRegistries
                 StallningstagnaInkomsttyper.class,
                 StallningstagnaKostnadstyper.class,
                 SakfragaStallningstagande.class,
-                PlikttypForTjanstgoringITotalforsvaret.class,
                 TjanstgoringITotalforsvaret.class,
-                TjanstgoringsstatusForTjanstgoringITotalforsvaret.class,
-                TjanstgoringstypITotalforsvaret.class,
+                TjanstgjoringITotalforsvaretLivscykelstatus.class,
+                TjanstgjoringITotalforsvaretOrdertyp.class,
+                TjanstgjoringITotalforsvaretPlikttyp.class,
+                TjanstgjoringITotalforsvaretTjanstgoringstyp.class,
                 Yrkande.class,
                 Avslutstyp.class,
                 Beslut.class,

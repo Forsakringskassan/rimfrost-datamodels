@@ -1,117 +1,117 @@
 {
   "@context" : {
-    "common" : "https://data.fk.se/common/",
-    "meta" : "https://data.fk.se/meta/",
+    "@vocab" : "https://data.fk.se/vocab/",
     "fk" : "https://data.fk.se/fk/",
-    "@vocab" : "https://data.fk.se/vocab/"
+    "meta" : "https://data.fk.se/meta/",
+    "common" : "https://data.fk.se/common/"
   },
   "@graph" : [ {
-    "@id" : "meta:019f36bf-b40f-7a29-b3e1-fab1f697bc5e",
+    "@id" : "meta:01a03dcc-a88b-763f-9c16-120b53d2e629",
     "@type" : "fk:Yrkande",
     "meta:typeId" : "urn:fk:typ:Yrkande:draft",
-    "fk:id" : "019f36bf-b40f-7a29-b3e1-fab1f697bc5e",
+    "fk:id" : "01a03dcc-a88b-763f-9c16-120b53d2e629",
     "fk:version" : 1,
     "fk:avserBeslut" : [ {
-      "@id" : "meta:019f36bf-b415-7c69-aeb9-a879fc7b01c8",
+      "@id" : "meta:01a03dcc-a88f-75ae-bbec-f914006b9819",
       "@type" : "fk:Beslut",
       "meta:typeId" : "urn:fk:typ:Beslut:draft",
-      "fk:id" : "019f36bf-b415-7c69-aeb9-a879fc7b01c8",
+      "fk:id" : "01a03dcc-a88f-75ae-bbec-f914006b9819",
       "fk:version" : 1,
-      "fk:beslutsDatum" : "2026-07-06T11:26:00.9880681+02:00",
+      "fk:beslutsDatum" : "2026-08-26T13:20:17.8153035+02:00",
       "fk:beslutsfattare" : {
-        "@id" : "meta:019f36bf-b417-7312-a6a3-bb55821ae086",
+        "@id" : "meta:01a03dcc-a890-7845-8958-206f8d8f4228",
         "@type" : "fk:IDTyp",
         "meta:typeId" : "urn:fk:typ:IDTyp:draft",
-        "fk:id" : "019f36bf-b417-7312-a6a3-bb55821ae086",
+        "fk:id" : "01a03dcc-a890-7845-8958-206f8d8f4228",
         "fk:version" : 1,
         "fk:idTyp" : "KUNDID",
         "fk:varde" : "1942011014444",
         "fk:avserOrganisation" : null
       },
       "fk:beslutsrader" : [ {
-        "@id" : "meta:019f36bf-b415-74a0-9397-1d771b108861",
+        "@id" : "meta:01a03dcc-a88f-764f-b3a9-0aea9806ebd0",
         "@type" : "fk:Beslutsrad",
         "meta:typeId" : "urn:fk:typ:Beslutsrad:draft",
-        "fk:id" : "019f36bf-b415-74a0-9397-1d771b108861",
+        "fk:id" : "01a03dcc-a88f-764f-b3a9-0aea9806ebd0",
         "fk:version" : 1,
-        "fk:avserSakfragaStallningstaganden" : [ "019f36bf-b416-7ab6-b196-9a9d6f6b8c2b" ],
+        "fk:avserSakfragaStallningstaganden" : [ "01a03dcc-a88f-7b34-9ba3-cdea11648fc6" ],
         "fk:beslutstyp" : {
-          "@id" : "meta:019f36bf-b415-7e3c-b8c3-654cbdba6964",
+          "@id" : "meta:01a03dcc-a88e-7fa2-bfbf-533c40ded066",
           "@type" : "fk:Beslutstyp",
           "meta:typeId" : "urn:fk:typ:Beslutstyp:draft",
-          "fk:id" : "019f36bf-b415-7e3c-b8c3-654cbdba6964",
+          "fk:id" : "01a03dcc-a88e-7fa2-bfbf-533c40ded066",
           "fk:versionsbesluttyp" : "SLUTGILTIGT"
         },
         "fk:beslutsutfallstyp" : {
-          "@id" : "meta:019f36bf-b416-79eb-8ab9-07700065ca08",
+          "@id" : "meta:01a03dcc-a88f-7872-88e7-d628931f4280",
           "@type" : "fk:Beslutsutfallstyp",
           "meta:typeId" : "urn:fk:typ:Beslutsutfallstyp:draft",
-          "fk:id" : "019f36bf-b416-79eb-8ab9-07700065ca08",
+          "fk:id" : "01a03dcc-a88f-7872-88e7-d628931f4280",
           "fk:version" : 1,
           "fk:beslutsutfall" : "BEVILJAT"
         },
         "fk:avslutstyp" : {
-          "@id" : "meta:019f36bf-b416-74ca-9307-269ec44c2374",
+          "@id" : "meta:01a03dcc-a88f-79c7-8577-cc4aff4e011c",
           "@type" : "fk:Avslutstyp",
           "meta:typeId" : "urn:fk:typ:Avslutstyp:draft",
-          "fk:id" : "019f36bf-b416-74ca-9307-269ec44c2374",
+          "fk:id" : "01a03dcc-a88f-79c7-8577-cc4aff4e011c",
           "fk:version" : 1,
           "fk:avslutstyp" : "SAKFRAGA_PAPROVAD"
         }
       } ]
     } ],
     "fk:avserSakfragaStallningstagande" : [ {
-      "@id" : "meta:019f36bf-b416-7ab6-b196-9a9d6f6b8c2b",
+      "@id" : "meta:01a03dcc-a88f-7b34-9ba3-cdea11648fc6",
       "@type" : "fk:Bidragssparr",
       "meta:typeId" : "urn:fk:typ:Bidragssparr:draft",
-      "fk:id" : "019f36bf-b416-7ab6-b196-9a9d6f6b8c2b",
+      "fk:id" : "01a03dcc-a88f-7b34-9ba3-cdea11648fc6",
       "fk:version" : 1,
-      "common:from" : "2026-07-06T11:26:00.9955831+02:00",
-      "common:tom" : "2026-07-07T11:26:00.9955831+02:00",
+      "common:from" : "2026-08-26T13:20:17.8218766+02:00",
+      "common:tom" : "2026-08-27T13:20:17.8218766+02:00",
       "fk:yrkandestatus" : {
-        "@id" : "meta:019f36bf-b416-7146-ade5-9cbf351077eb",
+        "@id" : "meta:01a03dcc-a88f-71b7-8c96-8a7fbac0db53",
         "@type" : "fk:Yrkandestatus",
         "meta:typeId" : "urn:fk:typ:Yrkandestatus:draft",
-        "fk:id" : "019f36bf-b416-7146-ade5-9cbf351077eb",
+        "fk:id" : "01a03dcc-a88f-71b7-8c96-8a7fbac0db53",
         "fk:version" : 1,
         "fk:status" : "YRKAT"
       },
       "fk:avserPersontyper" : [ {
-        "@id" : "meta:019f36bf-b418-77e7-80be-689e2d174ca5",
+        "@id" : "meta:01a03dcc-a891-73b1-b648-51838a780915",
         "@type" : "fk:Persontyp",
         "meta:typeId" : "urn:fk:typ:Persontyp:draft",
-        "fk:id" : "019f36bf-b418-77e7-80be-689e2d174ca5",
+        "fk:id" : "01a03dcc-a891-73b1-b648-51838a780915",
         "fk:version" : 1,
         "fk:idTyp" : {
-          "@id" : "meta:019f36bf-b417-7312-a6a3-bb55821ae086",
+          "@id" : "meta:01a03dcc-a890-7845-8958-206f8d8f4228",
           "@type" : "fk:IDTyp",
           "meta:typeId" : "urn:fk:typ:IDTyp:draft",
-          "fk:id" : "019f36bf-b417-7312-a6a3-bb55821ae086",
+          "fk:id" : "01a03dcc-a890-7845-8958-206f8d8f4228",
           "fk:version" : 1,
           "fk:idTyp" : "KUNDID",
           "fk:varde" : "1942011014444",
           "fk:avserOrganisation" : null
         },
         "fk:arEnIndivid" : {
-          "@id" : "meta:019f36bf-b418-7b14-81a4-a917abc647d5",
+          "@id" : "meta:01a03dcc-a891-7286-a5a5-f4308efb07b7",
           "@type" : "fk:Individ",
           "meta:typeId" : "urn:fk:typ:Individ:draft",
-          "fk:id" : "019f36bf-b418-7b14-81a4-a917abc647d5"
+          "fk:id" : "01a03dcc-a891-7286-a5a5-f4308efb07b7"
         },
         "fk:juridiskPersonForOrganisation" : null,
         "fk:fysiskPerson" : {
-          "@id" : "meta:019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "@id" : "meta:01a03dcc-a891-74fd-826a-beae16137583",
           "@type" : "fk:FysiskPerson",
           "meta:typeId" : "urn:fk:typ:FysiskPerson:draft",
-          "fk:id" : "019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "fk:id" : "01a03dcc-a891-74fd-826a-beae16137583",
           "fk:efternamn" : "Testsson",
           "fk:fornamn" : "Test",
           "fk:kon" : "Man",
           "fk:adress" : {
-            "@id" : "meta:019f36bf-b418-7c68-8195-79546fb750db",
+            "@id" : "meta:01a03dcc-a891-754f-8aca-599b7e8b748a",
             "@type" : "fk:Folkbokforingsadress",
             "meta:typeId" : "urn:fk:typ:Folkbokforingsadress:draft",
-            "fk:id" : "019f36bf-b418-7c68-8195-79546fb750db",
+            "fk:id" : "01a03dcc-a891-754f-8aca-599b7e8b748a",
             "fk:version" : 1,
             "fk:careOf" : "",
             "fk:utdelningsadress1" : "Testvägen 1",
@@ -127,22 +127,22 @@
           "fk:value" : "NOT IMPLEMENTED YET"
         }
       } ],
-      "fk:faststallsForYrkande" : "019f36bf-b40f-7a29-b3e1-fab1f697bc5e",
+      "fk:faststallsForYrkande" : "01a03dcc-a88b-763f-9c16-120b53d2e629",
       "fk:godkandRegler" : [ {
-        "@id" : "meta:019f36bf-b415-7f6f-8705-18f2aa9a0d22",
+        "@id" : "meta:01a03dcc-a88e-757c-b4af-c5b42baa6fe3",
         "@type" : "fk:Regel",
         "meta:typeId" : "urn:fk:typ:Regel:draft",
-        "fk:id" : "019f36bf-b415-7f6f-8705-18f2aa9a0d22",
+        "fk:id" : "01a03dcc-a88e-757c-b4af-c5b42baa6fe3",
         "fk:version" : 1,
-        "fk:regelIdFKVERA" : "27feb992-c197-4325-8873-bf7091ddca61",
+        "fk:regelIdFKVERA" : "04225f27-16e3-4915-8c89-0d5af2e01180",
         "fk:beskrivning" : "Testbeskrivning för testande under tester.",
         "fk:avslagstext" : "Testavslag",
         "fk:referensTillFordjupadRegeltolkning" : "Testfördjupning för annan regeltolkning",
         "fk:lagrum" : [ {
-          "@id" : "meta:019f36bf-b418-7e28-ad12-39982c9d5a2e",
+          "@id" : "meta:01a03dcc-a891-7d7b-935f-3ad8f499ad69",
           "@type" : "fk:ParagrafArtikel",
           "meta:typeId" : "urn:fk:typ:ParagrafArtikel:draft",
-          "fk:id" : "019f36bf-b418-7e28-ad12-39982c9d5a2e",
+          "fk:id" : "01a03dcc-a891-7d7b-935f-3ad8f499ad69",
           "fk:paragrafArtikelId" : "TestparagrafId010203",
           "fk:paragrafArtikelNamn" : "§Test, Artikel Test",
           "fk:paragraBeskrivning" : "Testbeskrivning för testande under tester.",
@@ -151,24 +151,24 @@
           "fk:rubrik" : "Testrubrik",
           "fk:underrubrik" : "Testunderrubrik",
           "fk:referensTillAnnanForfattning" : "Testbalken §3 Testkapitlet 5",
-          "fk:paragrafGiltigFrom" : "2025-07-06T11:26:01.0036314+02:00"
+          "fk:paragrafGiltigFrom" : "2025-08-26T13:20:17.8288765+02:00"
         } ]
       } ],
       "fk:avslagPaGrundAvRegler" : [ {
-        "@id" : "meta:019f36bf-b415-7beb-a265-e32e36809120",
+        "@id" : "meta:01a03dcc-a88e-72c8-83a1-93d246508926",
         "@type" : "fk:Regel",
         "meta:typeId" : "urn:fk:typ:Regel:draft",
-        "fk:id" : "019f36bf-b415-7beb-a265-e32e36809120",
+        "fk:id" : "01a03dcc-a88e-72c8-83a1-93d246508926",
         "fk:version" : 1,
-        "fk:regelIdFKVERA" : "3f2e00bb-f995-4fd9-aecb-117b5f34bdf2",
+        "fk:regelIdFKVERA" : "df6583e2-b79b-4426-99c0-cd49ae6e06cb",
         "fk:beskrivning" : "Testbeskrivning för testande under tester.",
         "fk:avslagstext" : "Testavslag",
         "fk:referensTillFordjupadRegeltolkning" : "Testfördjupning för annan regeltolkning",
         "fk:lagrum" : [ {
-          "@id" : "meta:019f36bf-b418-7162-9459-9901de1dc854",
+          "@id" : "meta:01a03dcc-a891-7eaa-94bb-efb0e71a96c8",
           "@type" : "fk:ParagrafArtikel",
           "meta:typeId" : "urn:fk:typ:ParagrafArtikel:draft",
-          "fk:id" : "019f36bf-b418-7162-9459-9901de1dc854",
+          "fk:id" : "01a03dcc-a891-7eaa-94bb-efb0e71a96c8",
           "fk:paragrafArtikelId" : "TestparagrafId030405",
           "fk:paragrafArtikelNamn" : "§Test, Artikel Test",
           "fk:paragraBeskrivning" : "Testbeskrivning för testande under tester.",
@@ -177,8 +177,8 @@
           "fk:rubrik" : "Testrubrik",
           "fk:underrubrik" : "Testunderrubrik",
           "fk:referensTillAnnanForfattning" : "Testbalken §3 Testkapitlet 3",
-          "fk:paragrafGiltigFrom" : "2021-07-06T11:26:01.0036314+02:00",
-          "fk:paragrafGiltigTom" : "2025-07-06T11:26:01.00463+02:00"
+          "fk:paragrafGiltigFrom" : "2021-08-26T13:20:17.8298708+02:00",
+          "fk:paragrafGiltigTom" : "2025-08-26T13:20:17.8298708+02:00"
         } ]
       } ],
       "fk:avserSakfragetyp" : {
@@ -818,71 +818,71 @@
       "fk:oskalighetsanledning" : "Exempeloskälighetstyp",
       "fk:anledningstypForAndradBedomning" : "Exempelanledning för ändrad bedömning i Bidragsspärr",
       "fk:bidragssparrsstatus" : "EXEMPELSTATUS",
-      "fk:bidragssparrAndringsinformationId" : "019f36bf-b417-73c0-bfd6-b7d8e7dbaf03",
+      "fk:bidragssparrAndringsinformationId" : "01a03dcc-a890-7377-882b-a3314f1165ff",
       "fk:bidragssparrAndringsinformationVersion" : 1,
       "fk:avserBidragssparrAndringsinformation" : {
-        "fk:id" : "019f36bf-b417-73c0-bfd6-b7d8e7dbaf03",
+        "fk:id" : "01a03dcc-a890-7377-882b-a3314f1165ff",
         "fk:version" : 1,
-        "fk:avserBidragssparr" : "019f36bf-b416-7ab6-b196-9a9d6f6b8c2b",
+        "fk:avserBidragssparr" : "01a03dcc-a88f-7b34-9ba3-cdea11648fc6",
         "fk:bidragssparrVersion" : 1,
-        "fk:avserYrkande" : "019f36bf-b40f-7a29-b3e1-fab1f697bc5e",
+        "fk:avserYrkande" : "01a03dcc-a88b-763f-9c16-120b53d2e629",
         "fk:yrkandeVersion" : 1,
         "fk:andringstyp" : "Teständringstyp",
         "fk:andringsutfall" : "Teständringsutfall",
         "fk:formansarendeId" : "TestförmånsärendeId"
       }
     }, {
-      "@id" : "meta:019f36bf-b416-72f5-b754-07c836aced11",
+      "@id" : "meta:01a03dcc-a88f-7935-8b8d-dd00a9e1e552",
       "@type" : "fk:Ersattning",
       "meta:typeId" : "urn:fk:typ:Ersattning:draft",
-      "fk:id" : "019f36bf-b416-72f5-b754-07c836aced11",
+      "fk:id" : "01a03dcc-a88f-7935-8b8d-dd00a9e1e552",
       "fk:version" : 2,
-      "common:from" : "2026-07-06T11:26:01.0327657+02:00",
-      "common:tom" : "2026-07-07T11:26:01.0327657+02:00",
+      "common:from" : "2026-08-26T13:20:17.851486+02:00",
+      "common:tom" : "2026-08-27T13:20:17.851486+02:00",
       "fk:yrkandestatus" : {
-        "@id" : "meta:019f36bf-b416-7146-ade5-9cbf351077eb",
+        "@id" : "meta:01a03dcc-a88f-71b7-8c96-8a7fbac0db53",
         "@type" : "fk:Yrkandestatus",
         "meta:typeId" : "urn:fk:typ:Yrkandestatus:draft",
-        "fk:id" : "019f36bf-b416-7146-ade5-9cbf351077eb",
+        "fk:id" : "01a03dcc-a88f-71b7-8c96-8a7fbac0db53",
         "fk:version" : 1,
         "fk:status" : "YRKAT"
       },
       "fk:avserPersontyper" : [ {
-        "@id" : "meta:019f36bf-b418-77e7-80be-689e2d174ca5",
+        "@id" : "meta:01a03dcc-a891-73b1-b648-51838a780915",
         "@type" : "fk:Persontyp",
         "meta:typeId" : "urn:fk:typ:Persontyp:draft",
-        "fk:id" : "019f36bf-b418-77e7-80be-689e2d174ca5",
+        "fk:id" : "01a03dcc-a891-73b1-b648-51838a780915",
         "fk:version" : 1,
         "fk:idTyp" : {
-          "@id" : "meta:019f36bf-b417-7312-a6a3-bb55821ae086",
+          "@id" : "meta:01a03dcc-a890-7845-8958-206f8d8f4228",
           "@type" : "fk:IDTyp",
           "meta:typeId" : "urn:fk:typ:IDTyp:draft",
-          "fk:id" : "019f36bf-b417-7312-a6a3-bb55821ae086",
+          "fk:id" : "01a03dcc-a890-7845-8958-206f8d8f4228",
           "fk:version" : 1,
           "fk:idTyp" : "KUNDID",
           "fk:varde" : "1942011014444",
           "fk:avserOrganisation" : null
         },
         "fk:arEnIndivid" : {
-          "@id" : "meta:019f36bf-b418-7b14-81a4-a917abc647d5",
+          "@id" : "meta:01a03dcc-a891-7286-a5a5-f4308efb07b7",
           "@type" : "fk:Individ",
           "meta:typeId" : "urn:fk:typ:Individ:draft",
-          "fk:id" : "019f36bf-b418-7b14-81a4-a917abc647d5"
+          "fk:id" : "01a03dcc-a891-7286-a5a5-f4308efb07b7"
         },
         "fk:juridiskPersonForOrganisation" : null,
         "fk:fysiskPerson" : {
-          "@id" : "meta:019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "@id" : "meta:01a03dcc-a891-74fd-826a-beae16137583",
           "@type" : "fk:FysiskPerson",
           "meta:typeId" : "urn:fk:typ:FysiskPerson:draft",
-          "fk:id" : "019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "fk:id" : "01a03dcc-a891-74fd-826a-beae16137583",
           "fk:efternamn" : "Testsson",
           "fk:fornamn" : "Test",
           "fk:kon" : "Man",
           "fk:adress" : {
-            "@id" : "meta:019f36bf-b418-7c68-8195-79546fb750db",
+            "@id" : "meta:01a03dcc-a891-754f-8aca-599b7e8b748a",
             "@type" : "fk:Folkbokforingsadress",
             "meta:typeId" : "urn:fk:typ:Folkbokforingsadress:draft",
-            "fk:id" : "019f36bf-b418-7c68-8195-79546fb750db",
+            "fk:id" : "01a03dcc-a891-754f-8aca-599b7e8b748a",
             "fk:version" : 1,
             "fk:careOf" : "",
             "fk:utdelningsadress1" : "Testvägen 1",
@@ -898,22 +898,22 @@
           "fk:value" : "NOT IMPLEMENTED YET"
         }
       } ],
-      "fk:faststallsForYrkande" : "019f36bf-b40f-7a29-b3e1-fab1f697bc5e",
+      "fk:faststallsForYrkande" : "01a03dcc-a88b-763f-9c16-120b53d2e629",
       "fk:godkandRegler" : [ {
-        "@id" : "meta:019f36bf-b415-7f6f-8705-18f2aa9a0d22",
+        "@id" : "meta:01a03dcc-a88e-757c-b4af-c5b42baa6fe3",
         "@type" : "fk:Regel",
         "meta:typeId" : "urn:fk:typ:Regel:draft",
-        "fk:id" : "019f36bf-b415-7f6f-8705-18f2aa9a0d22",
+        "fk:id" : "01a03dcc-a88e-757c-b4af-c5b42baa6fe3",
         "fk:version" : 1,
-        "fk:regelIdFKVERA" : "27feb992-c197-4325-8873-bf7091ddca61",
+        "fk:regelIdFKVERA" : "04225f27-16e3-4915-8c89-0d5af2e01180",
         "fk:beskrivning" : "Testbeskrivning för testande under tester.",
         "fk:avslagstext" : "Testavslag",
         "fk:referensTillFordjupadRegeltolkning" : "Testfördjupning för annan regeltolkning",
         "fk:lagrum" : [ {
-          "@id" : "meta:019f36bf-b418-7e28-ad12-39982c9d5a2e",
+          "@id" : "meta:01a03dcc-a891-7d7b-935f-3ad8f499ad69",
           "@type" : "fk:ParagrafArtikel",
           "meta:typeId" : "urn:fk:typ:ParagrafArtikel:draft",
-          "fk:id" : "019f36bf-b418-7e28-ad12-39982c9d5a2e",
+          "fk:id" : "01a03dcc-a891-7d7b-935f-3ad8f499ad69",
           "fk:paragrafArtikelId" : "TestparagrafId010203",
           "fk:paragrafArtikelNamn" : "§Test, Artikel Test",
           "fk:paragraBeskrivning" : "Testbeskrivning för testande under tester.",
@@ -922,24 +922,24 @@
           "fk:rubrik" : "Testrubrik",
           "fk:underrubrik" : "Testunderrubrik",
           "fk:referensTillAnnanForfattning" : "Testbalken §3 Testkapitlet 5",
-          "fk:paragrafGiltigFrom" : "2025-07-06T11:26:01.0036314+02:00"
+          "fk:paragrafGiltigFrom" : "2025-08-26T13:20:17.8288765+02:00"
         } ]
       } ],
       "fk:avslagPaGrundAvRegler" : [ {
-        "@id" : "meta:019f36bf-b415-7beb-a265-e32e36809120",
+        "@id" : "meta:01a03dcc-a88e-72c8-83a1-93d246508926",
         "@type" : "fk:Regel",
         "meta:typeId" : "urn:fk:typ:Regel:draft",
-        "fk:id" : "019f36bf-b415-7beb-a265-e32e36809120",
+        "fk:id" : "01a03dcc-a88e-72c8-83a1-93d246508926",
         "fk:version" : 1,
-        "fk:regelIdFKVERA" : "3f2e00bb-f995-4fd9-aecb-117b5f34bdf2",
+        "fk:regelIdFKVERA" : "df6583e2-b79b-4426-99c0-cd49ae6e06cb",
         "fk:beskrivning" : "Testbeskrivning för testande under tester.",
         "fk:avslagstext" : "Testavslag",
         "fk:referensTillFordjupadRegeltolkning" : "Testfördjupning för annan regeltolkning",
         "fk:lagrum" : [ {
-          "@id" : "meta:019f36bf-b418-7162-9459-9901de1dc854",
+          "@id" : "meta:01a03dcc-a891-7eaa-94bb-efb0e71a96c8",
           "@type" : "fk:ParagrafArtikel",
           "meta:typeId" : "urn:fk:typ:ParagrafArtikel:draft",
-          "fk:id" : "019f36bf-b418-7162-9459-9901de1dc854",
+          "fk:id" : "01a03dcc-a891-7eaa-94bb-efb0e71a96c8",
           "fk:paragrafArtikelId" : "TestparagrafId030405",
           "fk:paragrafArtikelNamn" : "§Test, Artikel Test",
           "fk:paragraBeskrivning" : "Testbeskrivning för testande under tester.",
@@ -948,8 +948,8 @@
           "fk:rubrik" : "Testrubrik",
           "fk:underrubrik" : "Testunderrubrik",
           "fk:referensTillAnnanForfattning" : "Testbalken §3 Testkapitlet 3",
-          "fk:paragrafGiltigFrom" : "2021-07-06T11:26:01.0036314+02:00",
-          "fk:paragrafGiltigTom" : "2025-07-06T11:26:01.00463+02:00"
+          "fk:paragrafGiltigFrom" : "2021-08-26T13:20:17.8298708+02:00",
+          "fk:paragrafGiltigTom" : "2025-08-26T13:20:17.8298708+02:00"
         } ]
       } ],
       "fk:avserSakfragetyp" : {
@@ -1087,66 +1087,66 @@
         "fk:namn" : "Inkomstbaserad"
       },
       "fk:periodisering" : {
-        "@id" : "meta:019f36bf-b416-7842-86bd-0b6814d5a454",
+        "@id" : "meta:01a03dcc-a88f-7bf0-a6c8-6a6d492dec7f",
         "@type" : "fk:Periodisering",
         "meta:typeId" : "urn:fk:typ:Periodisering:draft",
-        "fk:id" : "019f36bf-b416-7842-86bd-0b6814d5a454",
+        "fk:id" : "01a03dcc-a88f-7bf0-a6c8-6a6d492dec7f",
         "fk:version" : 1,
         "fk:periodisering" : "ENGANGS"
       },
       "fk:omfattningProcent" : 100,
       "fk:samordnasMedErsattningar" : [ {
-        "@id" : "meta:019f36bf-b418-7a64-aa53-37991e736e7a",
+        "@id" : "meta:01a03dcc-a891-7d9e-b899-e61cfded8440",
         "@type" : "fk:Ersattning",
         "meta:typeId" : "urn:fk:typ:Ersattning:draft",
-        "fk:id" : "019f36bf-b418-7a64-aa53-37991e736e7a",
+        "fk:id" : "01a03dcc-a891-7d9e-b899-e61cfded8440",
         "fk:version" : 1,
-        "common:from" : "2026-07-06T11:26:01.0337667+02:00",
-        "common:tom" : "2026-07-11T11:26:01.0337667+02:00",
+        "common:from" : "2026-08-26T13:20:17.851486+02:00",
+        "common:tom" : "2026-08-31T13:20:17.851486+02:00",
         "fk:yrkandestatus" : {
-          "@id" : "meta:019f36bf-b416-7146-ade5-9cbf351077eb",
+          "@id" : "meta:01a03dcc-a88f-71b7-8c96-8a7fbac0db53",
           "@type" : "fk:Yrkandestatus",
           "meta:typeId" : "urn:fk:typ:Yrkandestatus:draft",
-          "fk:id" : "019f36bf-b416-7146-ade5-9cbf351077eb",
+          "fk:id" : "01a03dcc-a88f-71b7-8c96-8a7fbac0db53",
           "fk:version" : 1,
           "fk:status" : "YRKAT"
         },
         "fk:avserPersontyper" : [ {
-          "@id" : "meta:019f36bf-b418-77e7-80be-689e2d174ca5",
+          "@id" : "meta:01a03dcc-a891-73b1-b648-51838a780915",
           "@type" : "fk:Persontyp",
           "meta:typeId" : "urn:fk:typ:Persontyp:draft",
-          "fk:id" : "019f36bf-b418-77e7-80be-689e2d174ca5",
+          "fk:id" : "01a03dcc-a891-73b1-b648-51838a780915",
           "fk:version" : 1,
           "fk:idTyp" : {
-            "@id" : "meta:019f36bf-b417-7312-a6a3-bb55821ae086",
+            "@id" : "meta:01a03dcc-a890-7845-8958-206f8d8f4228",
             "@type" : "fk:IDTyp",
             "meta:typeId" : "urn:fk:typ:IDTyp:draft",
-            "fk:id" : "019f36bf-b417-7312-a6a3-bb55821ae086",
+            "fk:id" : "01a03dcc-a890-7845-8958-206f8d8f4228",
             "fk:version" : 1,
             "fk:idTyp" : "KUNDID",
             "fk:varde" : "1942011014444",
             "fk:avserOrganisation" : null
           },
           "fk:arEnIndivid" : {
-            "@id" : "meta:019f36bf-b418-7b14-81a4-a917abc647d5",
+            "@id" : "meta:01a03dcc-a891-7286-a5a5-f4308efb07b7",
             "@type" : "fk:Individ",
             "meta:typeId" : "urn:fk:typ:Individ:draft",
-            "fk:id" : "019f36bf-b418-7b14-81a4-a917abc647d5"
+            "fk:id" : "01a03dcc-a891-7286-a5a5-f4308efb07b7"
           },
           "fk:juridiskPersonForOrganisation" : null,
           "fk:fysiskPerson" : {
-            "@id" : "meta:019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+            "@id" : "meta:01a03dcc-a891-74fd-826a-beae16137583",
             "@type" : "fk:FysiskPerson",
             "meta:typeId" : "urn:fk:typ:FysiskPerson:draft",
-            "fk:id" : "019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+            "fk:id" : "01a03dcc-a891-74fd-826a-beae16137583",
             "fk:efternamn" : "Testsson",
             "fk:fornamn" : "Test",
             "fk:kon" : "Man",
             "fk:adress" : {
-              "@id" : "meta:019f36bf-b418-7c68-8195-79546fb750db",
+              "@id" : "meta:01a03dcc-a891-754f-8aca-599b7e8b748a",
               "@type" : "fk:Folkbokforingsadress",
               "meta:typeId" : "urn:fk:typ:Folkbokforingsadress:draft",
-              "fk:id" : "019f36bf-b418-7c68-8195-79546fb750db",
+              "fk:id" : "01a03dcc-a891-754f-8aca-599b7e8b748a",
               "fk:version" : 1,
               "fk:careOf" : "",
               "fk:utdelningsadress1" : "Testvägen 1",
@@ -1162,49 +1162,49 @@
             "fk:value" : "NOT IMPLEMENTED YET"
           }
         } ],
-        "fk:faststallsForYrkande" : "019f36bf-b40f-7a29-b3e1-fab1f697bc5e",
+        "fk:faststallsForYrkande" : "01a03dcc-a88b-763f-9c16-120b53d2e629",
         "fk:godkandRegler" : [ {
-          "@id" : "meta:019f36bf-b415-7eb9-a1ae-65f507520ae8",
+          "@id" : "meta:01a03dcc-a88e-7e34-a25d-84f0f0ce8157",
           "@type" : "fk:Regel",
           "meta:typeId" : "urn:fk:typ:Regel:draft",
-          "fk:id" : "019f36bf-b415-7eb9-a1ae-65f507520ae8",
+          "fk:id" : "01a03dcc-a88e-7e34-a25d-84f0f0ce8157",
           "fk:version" : 1,
-          "fk:regelIdFKVERA" : "a1a0653c-f7ae-4a62-84e5-a8c5c2f72b7f",
+          "fk:regelIdFKVERA" : "42ad0e6b-ae3f-468d-a1f1-27e709589139",
           "fk:beskrivning" : "Testbeskrivning för testande under tester.",
           "fk:avslagstext" : "Testavslag",
           "fk:referensTillFordjupadRegeltolkning" : "Testfördjupning för annan regeltolkning",
           "fk:lagrum" : [ {
-            "@id" : "meta:019f36bf-b418-77d2-af3f-88705723105f",
+            "@id" : "meta:01a03dcc-a891-772d-b823-60e3275fd476",
             "@type" : "fk:Stycke",
             "meta:typeId" : "urn:fk:typ:Stycke:draft",
-            "fk:id" : "019f36bf-b418-77d2-af3f-88705723105f",
+            "fk:id" : "01a03dcc-a891-772d-b823-60e3275fd476",
             "fk:styckeBeskrivning" : "Testbeskrivning för testande under tester.",
             "fk:referensTillAnnanForfattning" : "Testförfattning §4 Testkapitel 7"
           }, {
-            "@id" : "meta:019f36bf-b418-739f-9632-03c50aa432ef",
+            "@id" : "meta:01a03dcc-a891-7a99-be94-c42f995930de",
             "@type" : "fk:Punkt",
             "meta:typeId" : "urn:fk:typ:Punkt:draft",
-            "fk:id" : "019f36bf-b418-739f-9632-03c50aa432ef",
+            "fk:id" : "01a03dcc-a891-7a99-be94-c42f995930de",
             "fk:punktSekvens" : "Testsekvens",
             "fk:punktBeskrivning" : "Testbeskrivning för testande under tester.",
             "fk:referensTillAnnanForfattning" : "Testförfattning §1 Testkapitel 1"
           } ]
         } ],
         "fk:avslagPaGrundAvRegler" : [ {
-          "@id" : "meta:019f36bf-b415-7beb-a265-e32e36809120",
+          "@id" : "meta:01a03dcc-a88e-72c8-83a1-93d246508926",
           "@type" : "fk:Regel",
           "meta:typeId" : "urn:fk:typ:Regel:draft",
-          "fk:id" : "019f36bf-b415-7beb-a265-e32e36809120",
+          "fk:id" : "01a03dcc-a88e-72c8-83a1-93d246508926",
           "fk:version" : 1,
-          "fk:regelIdFKVERA" : "3f2e00bb-f995-4fd9-aecb-117b5f34bdf2",
+          "fk:regelIdFKVERA" : "df6583e2-b79b-4426-99c0-cd49ae6e06cb",
           "fk:beskrivning" : "Testbeskrivning för testande under tester.",
           "fk:avslagstext" : "Testavslag",
           "fk:referensTillFordjupadRegeltolkning" : "Testfördjupning för annan regeltolkning",
           "fk:lagrum" : [ {
-            "@id" : "meta:019f36bf-b418-7162-9459-9901de1dc854",
+            "@id" : "meta:01a03dcc-a891-7eaa-94bb-efb0e71a96c8",
             "@type" : "fk:ParagrafArtikel",
             "meta:typeId" : "urn:fk:typ:ParagrafArtikel:draft",
-            "fk:id" : "019f36bf-b418-7162-9459-9901de1dc854",
+            "fk:id" : "01a03dcc-a891-7eaa-94bb-efb0e71a96c8",
             "fk:paragrafArtikelId" : "TestparagrafId030405",
             "fk:paragrafArtikelNamn" : "§Test, Artikel Test",
             "fk:paragraBeskrivning" : "Testbeskrivning för testande under tester.",
@@ -1213,8 +1213,8 @@
             "fk:rubrik" : "Testrubrik",
             "fk:underrubrik" : "Testunderrubrik",
             "fk:referensTillAnnanForfattning" : "Testbalken §3 Testkapitlet 3",
-            "fk:paragrafGiltigFrom" : "2021-07-06T11:26:01.0036314+02:00",
-            "fk:paragrafGiltigTom" : "2025-07-06T11:26:01.00463+02:00"
+            "fk:paragrafGiltigFrom" : "2021-08-26T13:20:17.8298708+02:00",
+            "fk:paragrafGiltigTom" : "2025-08-26T13:20:17.8298708+02:00"
           } ]
         } ],
         "fk:avserSakfragetyp" : {
@@ -1352,10 +1352,10 @@
           "fk:namn" : "Inkomstbaserad"
         },
         "fk:periodisering" : {
-          "@id" : "meta:019f36bf-b416-7842-86bd-0b6814d5a454",
+          "@id" : "meta:01a03dcc-a88f-7bf0-a6c8-6a6d492dec7f",
           "@type" : "fk:Periodisering",
           "meta:typeId" : "urn:fk:typ:Periodisering:draft",
-          "fk:id" : "019f36bf-b416-7842-86bd-0b6814d5a454",
+          "fk:id" : "01a03dcc-a88f-7bf0-a6c8-6a6d492dec7f",
           "fk:version" : 1,
           "fk:periodisering" : "ENGANGS"
         },
@@ -1370,57 +1370,57 @@
         "fk:namn" : "Arbetsbaserad A-kassa"
       } ]
     }, {
-      "@id" : "meta:019f36bf-b417-73c5-85d8-0b6d9387f8b9",
+      "@id" : "meta:01a03dcc-a890-7f64-b030-66219da64dd8",
       "@type" : "fk:RattenTillPeriod",
       "meta:typeId" : "urn:fk:typ:RattenTillPeriod:draft",
-      "fk:id" : "019f36bf-b417-73c5-85d8-0b6d9387f8b9",
+      "fk:id" : "01a03dcc-a890-7f64-b030-66219da64dd8",
       "fk:version" : 1,
-      "common:from" : "2026-08-10T11:26:01.035769+02:00",
-      "common:tom" : "2026-08-20T11:26:01.035769+02:00",
+      "common:from" : "2026-09-30T13:20:17.8540364+02:00",
+      "common:tom" : "2026-10-10T13:20:17.8540364+02:00",
       "fk:yrkandestatus" : {
-        "@id" : "meta:019f36bf-b416-7146-ade5-9cbf351077eb",
+        "@id" : "meta:01a03dcc-a88f-71b7-8c96-8a7fbac0db53",
         "@type" : "fk:Yrkandestatus",
         "meta:typeId" : "urn:fk:typ:Yrkandestatus:draft",
-        "fk:id" : "019f36bf-b416-7146-ade5-9cbf351077eb",
+        "fk:id" : "01a03dcc-a88f-71b7-8c96-8a7fbac0db53",
         "fk:version" : 1,
         "fk:status" : "YRKAT"
       },
       "fk:avserPersontyper" : [ {
-        "@id" : "meta:019f36bf-b418-77e7-80be-689e2d174ca5",
+        "@id" : "meta:01a03dcc-a891-73b1-b648-51838a780915",
         "@type" : "fk:Persontyp",
         "meta:typeId" : "urn:fk:typ:Persontyp:draft",
-        "fk:id" : "019f36bf-b418-77e7-80be-689e2d174ca5",
+        "fk:id" : "01a03dcc-a891-73b1-b648-51838a780915",
         "fk:version" : 1,
         "fk:idTyp" : {
-          "@id" : "meta:019f36bf-b417-7312-a6a3-bb55821ae086",
+          "@id" : "meta:01a03dcc-a890-7845-8958-206f8d8f4228",
           "@type" : "fk:IDTyp",
           "meta:typeId" : "urn:fk:typ:IDTyp:draft",
-          "fk:id" : "019f36bf-b417-7312-a6a3-bb55821ae086",
+          "fk:id" : "01a03dcc-a890-7845-8958-206f8d8f4228",
           "fk:version" : 1,
           "fk:idTyp" : "KUNDID",
           "fk:varde" : "1942011014444",
           "fk:avserOrganisation" : null
         },
         "fk:arEnIndivid" : {
-          "@id" : "meta:019f36bf-b418-7b14-81a4-a917abc647d5",
+          "@id" : "meta:01a03dcc-a891-7286-a5a5-f4308efb07b7",
           "@type" : "fk:Individ",
           "meta:typeId" : "urn:fk:typ:Individ:draft",
-          "fk:id" : "019f36bf-b418-7b14-81a4-a917abc647d5"
+          "fk:id" : "01a03dcc-a891-7286-a5a5-f4308efb07b7"
         },
         "fk:juridiskPersonForOrganisation" : null,
         "fk:fysiskPerson" : {
-          "@id" : "meta:019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "@id" : "meta:01a03dcc-a891-74fd-826a-beae16137583",
           "@type" : "fk:FysiskPerson",
           "meta:typeId" : "urn:fk:typ:FysiskPerson:draft",
-          "fk:id" : "019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "fk:id" : "01a03dcc-a891-74fd-826a-beae16137583",
           "fk:efternamn" : "Testsson",
           "fk:fornamn" : "Test",
           "fk:kon" : "Man",
           "fk:adress" : {
-            "@id" : "meta:019f36bf-b418-7c68-8195-79546fb750db",
+            "@id" : "meta:01a03dcc-a891-754f-8aca-599b7e8b748a",
             "@type" : "fk:Folkbokforingsadress",
             "meta:typeId" : "urn:fk:typ:Folkbokforingsadress:draft",
-            "fk:id" : "019f36bf-b418-7c68-8195-79546fb750db",
+            "fk:id" : "01a03dcc-a891-754f-8aca-599b7e8b748a",
             "fk:version" : 1,
             "fk:careOf" : "",
             "fk:utdelningsadress1" : "Testvägen 1",
@@ -1436,22 +1436,22 @@
           "fk:value" : "NOT IMPLEMENTED YET"
         }
       } ],
-      "fk:faststallsForYrkande" : "019f36bf-b40f-7a29-b3e1-fab1f697bc5e",
+      "fk:faststallsForYrkande" : "01a03dcc-a88b-763f-9c16-120b53d2e629",
       "fk:godkandRegler" : [ {
-        "@id" : "meta:019f36bf-b415-7f6f-8705-18f2aa9a0d22",
+        "@id" : "meta:01a03dcc-a88e-757c-b4af-c5b42baa6fe3",
         "@type" : "fk:Regel",
         "meta:typeId" : "urn:fk:typ:Regel:draft",
-        "fk:id" : "019f36bf-b415-7f6f-8705-18f2aa9a0d22",
+        "fk:id" : "01a03dcc-a88e-757c-b4af-c5b42baa6fe3",
         "fk:version" : 1,
-        "fk:regelIdFKVERA" : "27feb992-c197-4325-8873-bf7091ddca61",
+        "fk:regelIdFKVERA" : "04225f27-16e3-4915-8c89-0d5af2e01180",
         "fk:beskrivning" : "Testbeskrivning för testande under tester.",
         "fk:avslagstext" : "Testavslag",
         "fk:referensTillFordjupadRegeltolkning" : "Testfördjupning för annan regeltolkning",
         "fk:lagrum" : [ {
-          "@id" : "meta:019f36bf-b418-7e28-ad12-39982c9d5a2e",
+          "@id" : "meta:01a03dcc-a891-7d7b-935f-3ad8f499ad69",
           "@type" : "fk:ParagrafArtikel",
           "meta:typeId" : "urn:fk:typ:ParagrafArtikel:draft",
-          "fk:id" : "019f36bf-b418-7e28-ad12-39982c9d5a2e",
+          "fk:id" : "01a03dcc-a891-7d7b-935f-3ad8f499ad69",
           "fk:paragrafArtikelId" : "TestparagrafId010203",
           "fk:paragrafArtikelNamn" : "§Test, Artikel Test",
           "fk:paragraBeskrivning" : "Testbeskrivning för testande under tester.",
@@ -1460,24 +1460,24 @@
           "fk:rubrik" : "Testrubrik",
           "fk:underrubrik" : "Testunderrubrik",
           "fk:referensTillAnnanForfattning" : "Testbalken §3 Testkapitlet 5",
-          "fk:paragrafGiltigFrom" : "2025-07-06T11:26:01.0036314+02:00"
+          "fk:paragrafGiltigFrom" : "2025-08-26T13:20:17.8288765+02:00"
         } ]
       } ],
       "fk:avslagPaGrundAvRegler" : [ {
-        "@id" : "meta:019f36bf-b415-7beb-a265-e32e36809120",
+        "@id" : "meta:01a03dcc-a88e-72c8-83a1-93d246508926",
         "@type" : "fk:Regel",
         "meta:typeId" : "urn:fk:typ:Regel:draft",
-        "fk:id" : "019f36bf-b415-7beb-a265-e32e36809120",
+        "fk:id" : "01a03dcc-a88e-72c8-83a1-93d246508926",
         "fk:version" : 1,
-        "fk:regelIdFKVERA" : "3f2e00bb-f995-4fd9-aecb-117b5f34bdf2",
+        "fk:regelIdFKVERA" : "df6583e2-b79b-4426-99c0-cd49ae6e06cb",
         "fk:beskrivning" : "Testbeskrivning för testande under tester.",
         "fk:avslagstext" : "Testavslag",
         "fk:referensTillFordjupadRegeltolkning" : "Testfördjupning för annan regeltolkning",
         "fk:lagrum" : [ {
-          "@id" : "meta:019f36bf-b418-7162-9459-9901de1dc854",
+          "@id" : "meta:01a03dcc-a891-7eaa-94bb-efb0e71a96c8",
           "@type" : "fk:ParagrafArtikel",
           "meta:typeId" : "urn:fk:typ:ParagrafArtikel:draft",
-          "fk:id" : "019f36bf-b418-7162-9459-9901de1dc854",
+          "fk:id" : "01a03dcc-a891-7eaa-94bb-efb0e71a96c8",
           "fk:paragrafArtikelId" : "TestparagrafId030405",
           "fk:paragrafArtikelNamn" : "§Test, Artikel Test",
           "fk:paragraBeskrivning" : "Testbeskrivning för testande under tester.",
@@ -1486,8 +1486,8 @@
           "fk:rubrik" : "Testrubrik",
           "fk:underrubrik" : "Testunderrubrik",
           "fk:referensTillAnnanForfattning" : "Testbalken §3 Testkapitlet 3",
-          "fk:paragrafGiltigFrom" : "2021-07-06T11:26:01.0036314+02:00",
-          "fk:paragrafGiltigTom" : "2025-07-06T11:26:01.00463+02:00"
+          "fk:paragrafGiltigFrom" : "2021-08-26T13:20:17.8298708+02:00",
+          "fk:paragrafGiltigTom" : "2025-08-26T13:20:17.8298708+02:00"
         } ]
       } ],
       "fk:avserSakfragetyp" : {
@@ -1616,57 +1616,57 @@
       },
       "fk:omfattningIProcent" : 100.0
     }, {
-      "@id" : "meta:019f36bf-b417-723d-99c7-675d37d9453e",
+      "@id" : "meta:01a03dcc-a890-7c4b-b59f-6b37aac4fe4a",
       "@type" : "fk:SjukpenninggrundandeInkomst",
       "meta:typeId" : "urn:fk:typ:SjukpenninggrundandeInkomst:draft",
-      "fk:id" : "019f36bf-b417-723d-99c7-675d37d9453e",
+      "fk:id" : "01a03dcc-a890-7c4b-b59f-6b37aac4fe4a",
       "fk:version" : 1,
-      "common:from" : "2026-06-11T11:26:01.0452847+02:00",
-      "common:tom" : "2026-06-26T11:26:01.0452847+02:00",
+      "common:from" : "2026-08-01T13:20:17.8630576+02:00",
+      "common:tom" : "2026-08-16T13:20:17.8640595+02:00",
       "fk:yrkandestatus" : {
-        "@id" : "meta:019f36bf-b416-7146-ade5-9cbf351077eb",
+        "@id" : "meta:01a03dcc-a88f-71b7-8c96-8a7fbac0db53",
         "@type" : "fk:Yrkandestatus",
         "meta:typeId" : "urn:fk:typ:Yrkandestatus:draft",
-        "fk:id" : "019f36bf-b416-7146-ade5-9cbf351077eb",
+        "fk:id" : "01a03dcc-a88f-71b7-8c96-8a7fbac0db53",
         "fk:version" : 1,
         "fk:status" : "YRKAT"
       },
       "fk:avserPersontyper" : [ {
-        "@id" : "meta:019f36bf-b418-77e7-80be-689e2d174ca5",
+        "@id" : "meta:01a03dcc-a891-73b1-b648-51838a780915",
         "@type" : "fk:Persontyp",
         "meta:typeId" : "urn:fk:typ:Persontyp:draft",
-        "fk:id" : "019f36bf-b418-77e7-80be-689e2d174ca5",
+        "fk:id" : "01a03dcc-a891-73b1-b648-51838a780915",
         "fk:version" : 1,
         "fk:idTyp" : {
-          "@id" : "meta:019f36bf-b417-7312-a6a3-bb55821ae086",
+          "@id" : "meta:01a03dcc-a890-7845-8958-206f8d8f4228",
           "@type" : "fk:IDTyp",
           "meta:typeId" : "urn:fk:typ:IDTyp:draft",
-          "fk:id" : "019f36bf-b417-7312-a6a3-bb55821ae086",
+          "fk:id" : "01a03dcc-a890-7845-8958-206f8d8f4228",
           "fk:version" : 1,
           "fk:idTyp" : "KUNDID",
           "fk:varde" : "1942011014444",
           "fk:avserOrganisation" : null
         },
         "fk:arEnIndivid" : {
-          "@id" : "meta:019f36bf-b418-7b14-81a4-a917abc647d5",
+          "@id" : "meta:01a03dcc-a891-7286-a5a5-f4308efb07b7",
           "@type" : "fk:Individ",
           "meta:typeId" : "urn:fk:typ:Individ:draft",
-          "fk:id" : "019f36bf-b418-7b14-81a4-a917abc647d5"
+          "fk:id" : "01a03dcc-a891-7286-a5a5-f4308efb07b7"
         },
         "fk:juridiskPersonForOrganisation" : null,
         "fk:fysiskPerson" : {
-          "@id" : "meta:019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "@id" : "meta:01a03dcc-a891-74fd-826a-beae16137583",
           "@type" : "fk:FysiskPerson",
           "meta:typeId" : "urn:fk:typ:FysiskPerson:draft",
-          "fk:id" : "019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "fk:id" : "01a03dcc-a891-74fd-826a-beae16137583",
           "fk:efternamn" : "Testsson",
           "fk:fornamn" : "Test",
           "fk:kon" : "Man",
           "fk:adress" : {
-            "@id" : "meta:019f36bf-b418-7c68-8195-79546fb750db",
+            "@id" : "meta:01a03dcc-a891-754f-8aca-599b7e8b748a",
             "@type" : "fk:Folkbokforingsadress",
             "meta:typeId" : "urn:fk:typ:Folkbokforingsadress:draft",
-            "fk:id" : "019f36bf-b418-7c68-8195-79546fb750db",
+            "fk:id" : "01a03dcc-a891-754f-8aca-599b7e8b748a",
             "fk:version" : 1,
             "fk:careOf" : "",
             "fk:utdelningsadress1" : "Testvägen 1",
@@ -1682,22 +1682,22 @@
           "fk:value" : "NOT IMPLEMENTED YET"
         }
       } ],
-      "fk:faststallsForYrkande" : "019f36bf-b40f-7a29-b3e1-fab1f697bc5e",
+      "fk:faststallsForYrkande" : "01a03dcc-a88b-763f-9c16-120b53d2e629",
       "fk:godkandRegler" : [ {
-        "@id" : "meta:019f36bf-b415-7f6f-8705-18f2aa9a0d22",
+        "@id" : "meta:01a03dcc-a88e-757c-b4af-c5b42baa6fe3",
         "@type" : "fk:Regel",
         "meta:typeId" : "urn:fk:typ:Regel:draft",
-        "fk:id" : "019f36bf-b415-7f6f-8705-18f2aa9a0d22",
+        "fk:id" : "01a03dcc-a88e-757c-b4af-c5b42baa6fe3",
         "fk:version" : 1,
-        "fk:regelIdFKVERA" : "27feb992-c197-4325-8873-bf7091ddca61",
+        "fk:regelIdFKVERA" : "04225f27-16e3-4915-8c89-0d5af2e01180",
         "fk:beskrivning" : "Testbeskrivning för testande under tester.",
         "fk:avslagstext" : "Testavslag",
         "fk:referensTillFordjupadRegeltolkning" : "Testfördjupning för annan regeltolkning",
         "fk:lagrum" : [ {
-          "@id" : "meta:019f36bf-b418-7e28-ad12-39982c9d5a2e",
+          "@id" : "meta:01a03dcc-a891-7d7b-935f-3ad8f499ad69",
           "@type" : "fk:ParagrafArtikel",
           "meta:typeId" : "urn:fk:typ:ParagrafArtikel:draft",
-          "fk:id" : "019f36bf-b418-7e28-ad12-39982c9d5a2e",
+          "fk:id" : "01a03dcc-a891-7d7b-935f-3ad8f499ad69",
           "fk:paragrafArtikelId" : "TestparagrafId010203",
           "fk:paragrafArtikelNamn" : "§Test, Artikel Test",
           "fk:paragraBeskrivning" : "Testbeskrivning för testande under tester.",
@@ -1706,50 +1706,50 @@
           "fk:rubrik" : "Testrubrik",
           "fk:underrubrik" : "Testunderrubrik",
           "fk:referensTillAnnanForfattning" : "Testbalken §3 Testkapitlet 5",
-          "fk:paragrafGiltigFrom" : "2025-07-06T11:26:01.0036314+02:00"
+          "fk:paragrafGiltigFrom" : "2025-08-26T13:20:17.8288765+02:00"
         } ]
       }, {
-        "@id" : "meta:019f36bf-b415-7eb9-a1ae-65f507520ae8",
+        "@id" : "meta:01a03dcc-a88e-7e34-a25d-84f0f0ce8157",
         "@type" : "fk:Regel",
         "meta:typeId" : "urn:fk:typ:Regel:draft",
-        "fk:id" : "019f36bf-b415-7eb9-a1ae-65f507520ae8",
+        "fk:id" : "01a03dcc-a88e-7e34-a25d-84f0f0ce8157",
         "fk:version" : 1,
-        "fk:regelIdFKVERA" : "a1a0653c-f7ae-4a62-84e5-a8c5c2f72b7f",
+        "fk:regelIdFKVERA" : "42ad0e6b-ae3f-468d-a1f1-27e709589139",
         "fk:beskrivning" : "Testbeskrivning för testande under tester.",
         "fk:avslagstext" : "Testavslag",
         "fk:referensTillFordjupadRegeltolkning" : "Testfördjupning för annan regeltolkning",
         "fk:lagrum" : [ {
-          "@id" : "meta:019f36bf-b418-77d2-af3f-88705723105f",
+          "@id" : "meta:01a03dcc-a891-772d-b823-60e3275fd476",
           "@type" : "fk:Stycke",
           "meta:typeId" : "urn:fk:typ:Stycke:draft",
-          "fk:id" : "019f36bf-b418-77d2-af3f-88705723105f",
+          "fk:id" : "01a03dcc-a891-772d-b823-60e3275fd476",
           "fk:styckeBeskrivning" : "Testbeskrivning för testande under tester.",
           "fk:referensTillAnnanForfattning" : "Testförfattning §4 Testkapitel 7"
         }, {
-          "@id" : "meta:019f36bf-b418-739f-9632-03c50aa432ef",
+          "@id" : "meta:01a03dcc-a891-7a99-be94-c42f995930de",
           "@type" : "fk:Punkt",
           "meta:typeId" : "urn:fk:typ:Punkt:draft",
-          "fk:id" : "019f36bf-b418-739f-9632-03c50aa432ef",
+          "fk:id" : "01a03dcc-a891-7a99-be94-c42f995930de",
           "fk:punktSekvens" : "Testsekvens",
           "fk:punktBeskrivning" : "Testbeskrivning för testande under tester.",
           "fk:referensTillAnnanForfattning" : "Testförfattning §1 Testkapitel 1"
         } ]
       } ],
       "fk:avslagPaGrundAvRegler" : [ {
-        "@id" : "meta:019f36bf-b415-7beb-a265-e32e36809120",
+        "@id" : "meta:01a03dcc-a88e-72c8-83a1-93d246508926",
         "@type" : "fk:Regel",
         "meta:typeId" : "urn:fk:typ:Regel:draft",
-        "fk:id" : "019f36bf-b415-7beb-a265-e32e36809120",
+        "fk:id" : "01a03dcc-a88e-72c8-83a1-93d246508926",
         "fk:version" : 1,
-        "fk:regelIdFKVERA" : "3f2e00bb-f995-4fd9-aecb-117b5f34bdf2",
+        "fk:regelIdFKVERA" : "df6583e2-b79b-4426-99c0-cd49ae6e06cb",
         "fk:beskrivning" : "Testbeskrivning för testande under tester.",
         "fk:avslagstext" : "Testavslag",
         "fk:referensTillFordjupadRegeltolkning" : "Testfördjupning för annan regeltolkning",
         "fk:lagrum" : [ {
-          "@id" : "meta:019f36bf-b418-7162-9459-9901de1dc854",
+          "@id" : "meta:01a03dcc-a891-7eaa-94bb-efb0e71a96c8",
           "@type" : "fk:ParagrafArtikel",
           "meta:typeId" : "urn:fk:typ:ParagrafArtikel:draft",
-          "fk:id" : "019f36bf-b418-7162-9459-9901de1dc854",
+          "fk:id" : "01a03dcc-a891-7eaa-94bb-efb0e71a96c8",
           "fk:paragrafArtikelId" : "TestparagrafId030405",
           "fk:paragrafArtikelNamn" : "§Test, Artikel Test",
           "fk:paragraBeskrivning" : "Testbeskrivning för testande under tester.",
@@ -1758,8 +1758,8 @@
           "fk:rubrik" : "Testrubrik",
           "fk:underrubrik" : "Testunderrubrik",
           "fk:referensTillAnnanForfattning" : "Testbalken §3 Testkapitlet 3",
-          "fk:paragrafGiltigFrom" : "2021-07-06T11:26:01.0036314+02:00",
-          "fk:paragrafGiltigTom" : "2025-07-06T11:26:01.00463+02:00"
+          "fk:paragrafGiltigFrom" : "2021-08-26T13:20:17.8298708+02:00",
+          "fk:paragrafGiltigTom" : "2025-08-26T13:20:17.8298708+02:00"
         } ]
       } ],
       "fk:avserSakfragetyp" : {
@@ -1887,44 +1887,44 @@
         }
       },
       "fk:sfbInkomsttyp" : {
-        "@id" : "meta:019f36bf-b417-7c3f-8973-a93c0d122ea4",
+        "@id" : "meta:01a03dcc-a890-7ee2-a281-9364b5833136",
         "@type" : "fk:SFBInkomsttyp",
         "meta:typeId" : "urn:fk:typ:SFBInkomsttyp:draft",
-        "fk:id" : "019f36bf-b417-7c3f-8973-a93c0d122ea4",
+        "fk:id" : "01a03dcc-a890-7ee2-a281-9364b5833136",
         "fk:version" : 1,
         "fk:sfbinkomstTyp" : "SGI_A"
       },
       "fk:sfbInkomstBelopp" : 200.0,
-      "fk:sfbInkomstDatum" : "2026-06-11T11:26:01.0387613+02:00",
-      "fk:sfbInkomstFrom" : "2026-06-11T11:26:01.0387613+02:00",
-      "fk:sfbInkomstTom" : "2026-06-26T11:26:01.0387613+02:00",
+      "fk:sfbInkomstDatum" : "2026-08-01T13:20:17.8560623+02:00",
+      "fk:sfbInkomstFrom" : "2026-08-01T13:20:17.8560623+02:00",
+      "fk:sfbInkomstTom" : "2026-08-16T13:20:17.8560623+02:00",
       "fk:periodisering" : {
-        "@id" : "meta:019f36bf-b416-7842-86bd-0b6814d5a454",
+        "@id" : "meta:01a03dcc-a88f-7bf0-a6c8-6a6d492dec7f",
         "@type" : "fk:Periodisering",
         "meta:typeId" : "urn:fk:typ:Periodisering:draft",
-        "fk:id" : "019f36bf-b416-7842-86bd-0b6814d5a454",
+        "fk:id" : "01a03dcc-a88f-7bf0-a6c8-6a6d492dec7f",
         "fk:version" : 1,
         "fk:periodisering" : "ENGANGS"
       },
       "fk:avserInkomst" : [ {
-        "@id" : "meta:019f36bf-b418-7b34-8583-20886fa8c7f1",
+        "@id" : "meta:01a03dcc-a891-7728-b1b5-5ee500e8751e",
         "@type" : "fk:InkomstAvTjanst",
         "meta:typeId" : "urn:fk:typ:InkomstAvTjanst:draft",
-        "fk:id" : "019f36bf-b418-7b34-8583-20886fa8c7f1",
+        "fk:id" : "01a03dcc-a891-7728-b1b5-5ee500e8751e",
         "fk:version" : 1,
         "fk:avserFysiskPerson" : {
-          "@id" : "meta:019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "@id" : "meta:01a03dcc-a891-74fd-826a-beae16137583",
           "@type" : "fk:FysiskPerson",
           "meta:typeId" : "urn:fk:typ:FysiskPerson:draft",
-          "fk:id" : "019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "fk:id" : "01a03dcc-a891-74fd-826a-beae16137583",
           "fk:efternamn" : "Testsson",
           "fk:fornamn" : "Test",
           "fk:kon" : "Man",
           "fk:adress" : {
-            "@id" : "meta:019f36bf-b418-7c68-8195-79546fb750db",
+            "@id" : "meta:01a03dcc-a891-754f-8aca-599b7e8b748a",
             "@type" : "fk:Folkbokforingsadress",
             "meta:typeId" : "urn:fk:typ:Folkbokforingsadress:draft",
-            "fk:id" : "019f36bf-b418-7c68-8195-79546fb750db",
+            "fk:id" : "01a03dcc-a891-754f-8aca-599b7e8b748a",
             "fk:version" : 1,
             "fk:careOf" : "",
             "fk:utdelningsadress1" : "Testvägen 1",
@@ -1933,14 +1933,14 @@
           }
         },
         "fk:avserAnstallningar" : [ {
-          "@id" : "meta:019f36bf-b418-722c-98f8-0a44797b4902",
+          "@id" : "meta:01a03dcc-a891-795e-a266-0965ba41b77c",
           "@type" : "fk:Anstallning",
           "meta:typeId" : "urn:fk:typ:Anstallning:draft",
-          "fk:id" : "019f36bf-b418-722c-98f8-0a44797b4902",
+          "fk:id" : "01a03dcc-a891-795e-a266-0965ba41b77c",
           "fk:version" : 1,
           "fk:anstallninggradProcent" : 100,
-          "fk:forstaAnstallningsdag" : "2016-07-06T11:26:01.0437661+02:00",
-          "fk:sistaAnstallningsdag" : "2026-07-11T11:26:01.0437661+02:00",
+          "fk:forstaAnstallningsdag" : "2016-08-26T13:20:17.8590583+02:00",
+          "fk:sistaAnstallningsdag" : "2026-08-31T13:20:17.8590583+02:00",
           "fk:harAvtalMedOrganisation" : {
             "@id" : "meta:https://data.sfa.se/fk/bolagsverket/forsakringskassan",
             "@type" : "fk:Organisationer",
@@ -1977,18 +1977,18 @@
             }
           },
           "fk:avserFysiskPerson" : {
-            "@id" : "meta:019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+            "@id" : "meta:01a03dcc-a891-74fd-826a-beae16137583",
             "@type" : "fk:FysiskPerson",
             "meta:typeId" : "urn:fk:typ:FysiskPerson:draft",
-            "fk:id" : "019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+            "fk:id" : "01a03dcc-a891-74fd-826a-beae16137583",
             "fk:efternamn" : "Testsson",
             "fk:fornamn" : "Test",
             "fk:kon" : "Man",
             "fk:adress" : {
-              "@id" : "meta:019f36bf-b418-7c68-8195-79546fb750db",
+              "@id" : "meta:01a03dcc-a891-754f-8aca-599b7e8b748a",
               "@type" : "fk:Folkbokforingsadress",
               "meta:typeId" : "urn:fk:typ:Folkbokforingsadress:draft",
-              "fk:id" : "019f36bf-b418-7c68-8195-79546fb750db",
+              "fk:id" : "01a03dcc-a891-754f-8aca-599b7e8b748a",
               "fk:version" : 1,
               "fk:careOf" : "",
               "fk:utdelningsadress1" : "Testvägen 1",
@@ -1997,42 +1997,42 @@
             }
           },
           "fk:avserRoll" : {
-            "@id" : "meta:019f36bf-b418-76a9-904f-3ccf53ad2a45",
+            "@id" : "meta:01a03dcc-a891-7d17-82fd-45295d2ea800",
             "@type" : "fk:Yrkesroll",
             "meta:typeId" : "urn:fk:typ:Yrkesroll:draft",
-            "fk:id" : "019f36bf-b418-76a9-904f-3ccf53ad2a45",
+            "fk:id" : "01a03dcc-a891-7d17-82fd-45295d2ea800",
             "fk:version" : 1,
             "fk:yrkesroll" : "HANDLAGGARE"
           }
         } ],
         "fk:avserSpecificeradeErsattningsperioder" : [ {
-          "@id" : "meta:019f36bf-b418-7840-9e3b-bc65eb8dc601",
+          "@id" : "meta:01a03dcc-a891-7016-a0c3-be7a574598aa",
           "@type" : "fk:SpecificeradErsattningsperiod",
           "meta:typeId" : "urn:fk:typ:SpecificeradErsattningsperiod:draft",
-          "fk:id" : "019f36bf-b418-7840-9e3b-bc65eb8dc601",
+          "fk:id" : "01a03dcc-a891-7016-a0c3-be7a574598aa",
           "fk:version" : 1,
-          "common:from" : "2025-07-06T11:26:01.0407604+02:00",
-          "common:tom" : "2026-05-06T11:26:01.0407604+02:00",
+          "common:from" : "2025-08-26T13:20:17.8580594+02:00",
+          "common:tom" : "2026-06-26T13:20:17.8580594+02:00",
           "fk:ersattningsSummaForPeriod" : 1500.0,
           "fk:gallerForUtbetaldAllmanErsattning" : {
-            "@id" : "meta:019f36bf-b418-7a4f-a1a2-2dc49c65a53f",
+            "@id" : "meta:01a03dcc-a891-743c-a1a0-69a84f5dbebc",
             "@type" : "fk:UtbetaldAllmanErsattning",
             "meta:typeId" : "urn:fk:typ:UtbetaldAllmanErsattning:draft",
-            "fk:id" : "019f36bf-b418-7a4f-a1a2-2dc49c65a53f",
+            "fk:id" : "01a03dcc-a891-743c-a1a0-69a84f5dbebc",
             "fk:version" : 1,
-            "common:from" : "2025-07-06T11:26:01.0407604+02:00",
-            "common:tom" : "2026-05-06T11:26:01.0407604+02:00",
+            "common:from" : "2025-08-26T13:20:17.8580594+02:00",
+            "common:tom" : "2026-06-26T13:20:17.8580594+02:00",
             "fk:ersattningsSummaForPeriod" : 1500.0
           },
           "fk:gallerForAnstallning" : {
-            "@id" : "meta:019f36bf-b418-722c-98f8-0a44797b4902",
+            "@id" : "meta:01a03dcc-a891-795e-a266-0965ba41b77c",
             "@type" : "fk:Anstallning",
             "meta:typeId" : "urn:fk:typ:Anstallning:draft",
-            "fk:id" : "019f36bf-b418-722c-98f8-0a44797b4902",
+            "fk:id" : "01a03dcc-a891-795e-a266-0965ba41b77c",
             "fk:version" : 1,
             "fk:anstallninggradProcent" : 100,
-            "fk:forstaAnstallningsdag" : "2016-07-06T11:26:01.0437661+02:00",
-            "fk:sistaAnstallningsdag" : "2026-07-11T11:26:01.0437661+02:00",
+            "fk:forstaAnstallningsdag" : "2016-08-26T13:20:17.8590583+02:00",
+            "fk:sistaAnstallningsdag" : "2026-08-31T13:20:17.8590583+02:00",
             "fk:harAvtalMedOrganisation" : {
               "@id" : "meta:https://data.sfa.se/fk/bolagsverket/forsakringskassan",
               "@type" : "fk:Organisationer",
@@ -2069,18 +2069,18 @@
               }
             },
             "fk:avserFysiskPerson" : {
-              "@id" : "meta:019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+              "@id" : "meta:01a03dcc-a891-74fd-826a-beae16137583",
               "@type" : "fk:FysiskPerson",
               "meta:typeId" : "urn:fk:typ:FysiskPerson:draft",
-              "fk:id" : "019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+              "fk:id" : "01a03dcc-a891-74fd-826a-beae16137583",
               "fk:efternamn" : "Testsson",
               "fk:fornamn" : "Test",
               "fk:kon" : "Man",
               "fk:adress" : {
-                "@id" : "meta:019f36bf-b418-7c68-8195-79546fb750db",
+                "@id" : "meta:01a03dcc-a891-754f-8aca-599b7e8b748a",
                 "@type" : "fk:Folkbokforingsadress",
                 "meta:typeId" : "urn:fk:typ:Folkbokforingsadress:draft",
-                "fk:id" : "019f36bf-b418-7c68-8195-79546fb750db",
+                "fk:id" : "01a03dcc-a891-754f-8aca-599b7e8b748a",
                 "fk:version" : 1,
                 "fk:careOf" : "",
                 "fk:utdelningsadress1" : "Testvägen 1",
@@ -2089,10 +2089,10 @@
               }
             },
             "fk:avserRoll" : {
-              "@id" : "meta:019f36bf-b418-76a9-904f-3ccf53ad2a45",
+              "@id" : "meta:01a03dcc-a891-7d17-82fd-45295d2ea800",
               "@type" : "fk:Yrkesroll",
               "meta:typeId" : "urn:fk:typ:Yrkesroll:draft",
-              "fk:id" : "019f36bf-b418-76a9-904f-3ccf53ad2a45",
+              "fk:id" : "01a03dcc-a891-7d17-82fd-45295d2ea800",
               "fk:version" : 1,
               "fk:yrkesroll" : "HANDLAGGARE"
             }
@@ -2100,57 +2100,57 @@
         } ]
       } ]
     }, {
-      "@id" : "meta:019f36bf-b417-766e-937f-e9fb03e91789",
+      "@id" : "meta:01a03dcc-a890-79c3-9de7-396001946033",
       "@type" : "fk:StallningstagenKostnad",
       "meta:typeId" : "urn:fk:typ:StallningstagenKostnad:draft",
-      "fk:id" : "019f36bf-b417-766e-937f-e9fb03e91789",
+      "fk:id" : "01a03dcc-a890-79c3-9de7-396001946033",
       "fk:version" : 1,
-      "common:from" : "2026-07-09T11:26:01.050314+02:00",
-      "common:tom" : "2026-07-28T11:26:01.050314+02:00",
+      "common:from" : "2026-08-29T13:20:17.8680521+02:00",
+      "common:tom" : "2026-09-17T13:20:17.8680521+02:00",
       "fk:yrkandestatus" : {
-        "@id" : "meta:019f36bf-b416-7146-ade5-9cbf351077eb",
+        "@id" : "meta:01a03dcc-a88f-71b7-8c96-8a7fbac0db53",
         "@type" : "fk:Yrkandestatus",
         "meta:typeId" : "urn:fk:typ:Yrkandestatus:draft",
-        "fk:id" : "019f36bf-b416-7146-ade5-9cbf351077eb",
+        "fk:id" : "01a03dcc-a88f-71b7-8c96-8a7fbac0db53",
         "fk:version" : 1,
         "fk:status" : "YRKAT"
       },
       "fk:avserPersontyper" : [ {
-        "@id" : "meta:019f36bf-b418-77e7-80be-689e2d174ca5",
+        "@id" : "meta:01a03dcc-a891-73b1-b648-51838a780915",
         "@type" : "fk:Persontyp",
         "meta:typeId" : "urn:fk:typ:Persontyp:draft",
-        "fk:id" : "019f36bf-b418-77e7-80be-689e2d174ca5",
+        "fk:id" : "01a03dcc-a891-73b1-b648-51838a780915",
         "fk:version" : 1,
         "fk:idTyp" : {
-          "@id" : "meta:019f36bf-b417-7312-a6a3-bb55821ae086",
+          "@id" : "meta:01a03dcc-a890-7845-8958-206f8d8f4228",
           "@type" : "fk:IDTyp",
           "meta:typeId" : "urn:fk:typ:IDTyp:draft",
-          "fk:id" : "019f36bf-b417-7312-a6a3-bb55821ae086",
+          "fk:id" : "01a03dcc-a890-7845-8958-206f8d8f4228",
           "fk:version" : 1,
           "fk:idTyp" : "KUNDID",
           "fk:varde" : "1942011014444",
           "fk:avserOrganisation" : null
         },
         "fk:arEnIndivid" : {
-          "@id" : "meta:019f36bf-b418-7b14-81a4-a917abc647d5",
+          "@id" : "meta:01a03dcc-a891-7286-a5a5-f4308efb07b7",
           "@type" : "fk:Individ",
           "meta:typeId" : "urn:fk:typ:Individ:draft",
-          "fk:id" : "019f36bf-b418-7b14-81a4-a917abc647d5"
+          "fk:id" : "01a03dcc-a891-7286-a5a5-f4308efb07b7"
         },
         "fk:juridiskPersonForOrganisation" : null,
         "fk:fysiskPerson" : {
-          "@id" : "meta:019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "@id" : "meta:01a03dcc-a891-74fd-826a-beae16137583",
           "@type" : "fk:FysiskPerson",
           "meta:typeId" : "urn:fk:typ:FysiskPerson:draft",
-          "fk:id" : "019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "fk:id" : "01a03dcc-a891-74fd-826a-beae16137583",
           "fk:efternamn" : "Testsson",
           "fk:fornamn" : "Test",
           "fk:kon" : "Man",
           "fk:adress" : {
-            "@id" : "meta:019f36bf-b418-7c68-8195-79546fb750db",
+            "@id" : "meta:01a03dcc-a891-754f-8aca-599b7e8b748a",
             "@type" : "fk:Folkbokforingsadress",
             "meta:typeId" : "urn:fk:typ:Folkbokforingsadress:draft",
-            "fk:id" : "019f36bf-b418-7c68-8195-79546fb750db",
+            "fk:id" : "01a03dcc-a891-754f-8aca-599b7e8b748a",
             "fk:version" : 1,
             "fk:careOf" : "",
             "fk:utdelningsadress1" : "Testvägen 1",
@@ -2166,22 +2166,22 @@
           "fk:value" : "NOT IMPLEMENTED YET"
         }
       } ],
-      "fk:faststallsForYrkande" : "019f36bf-b40f-7a29-b3e1-fab1f697bc5e",
+      "fk:faststallsForYrkande" : "01a03dcc-a88b-763f-9c16-120b53d2e629",
       "fk:godkandRegler" : [ {
-        "@id" : "meta:019f36bf-b415-7f6f-8705-18f2aa9a0d22",
+        "@id" : "meta:01a03dcc-a88e-757c-b4af-c5b42baa6fe3",
         "@type" : "fk:Regel",
         "meta:typeId" : "urn:fk:typ:Regel:draft",
-        "fk:id" : "019f36bf-b415-7f6f-8705-18f2aa9a0d22",
+        "fk:id" : "01a03dcc-a88e-757c-b4af-c5b42baa6fe3",
         "fk:version" : 1,
-        "fk:regelIdFKVERA" : "27feb992-c197-4325-8873-bf7091ddca61",
+        "fk:regelIdFKVERA" : "04225f27-16e3-4915-8c89-0d5af2e01180",
         "fk:beskrivning" : "Testbeskrivning för testande under tester.",
         "fk:avslagstext" : "Testavslag",
         "fk:referensTillFordjupadRegeltolkning" : "Testfördjupning för annan regeltolkning",
         "fk:lagrum" : [ {
-          "@id" : "meta:019f36bf-b418-7e28-ad12-39982c9d5a2e",
+          "@id" : "meta:01a03dcc-a891-7d7b-935f-3ad8f499ad69",
           "@type" : "fk:ParagrafArtikel",
           "meta:typeId" : "urn:fk:typ:ParagrafArtikel:draft",
-          "fk:id" : "019f36bf-b418-7e28-ad12-39982c9d5a2e",
+          "fk:id" : "01a03dcc-a891-7d7b-935f-3ad8f499ad69",
           "fk:paragrafArtikelId" : "TestparagrafId010203",
           "fk:paragrafArtikelNamn" : "§Test, Artikel Test",
           "fk:paragraBeskrivning" : "Testbeskrivning för testande under tester.",
@@ -2190,24 +2190,24 @@
           "fk:rubrik" : "Testrubrik",
           "fk:underrubrik" : "Testunderrubrik",
           "fk:referensTillAnnanForfattning" : "Testbalken §3 Testkapitlet 5",
-          "fk:paragrafGiltigFrom" : "2025-07-06T11:26:01.0036314+02:00"
+          "fk:paragrafGiltigFrom" : "2025-08-26T13:20:17.8288765+02:00"
         } ]
       } ],
       "fk:avslagPaGrundAvRegler" : [ {
-        "@id" : "meta:019f36bf-b415-7beb-a265-e32e36809120",
+        "@id" : "meta:01a03dcc-a88e-72c8-83a1-93d246508926",
         "@type" : "fk:Regel",
         "meta:typeId" : "urn:fk:typ:Regel:draft",
-        "fk:id" : "019f36bf-b415-7beb-a265-e32e36809120",
+        "fk:id" : "01a03dcc-a88e-72c8-83a1-93d246508926",
         "fk:version" : 1,
-        "fk:regelIdFKVERA" : "3f2e00bb-f995-4fd9-aecb-117b5f34bdf2",
+        "fk:regelIdFKVERA" : "df6583e2-b79b-4426-99c0-cd49ae6e06cb",
         "fk:beskrivning" : "Testbeskrivning för testande under tester.",
         "fk:avslagstext" : "Testavslag",
         "fk:referensTillFordjupadRegeltolkning" : "Testfördjupning för annan regeltolkning",
         "fk:lagrum" : [ {
-          "@id" : "meta:019f36bf-b418-7162-9459-9901de1dc854",
+          "@id" : "meta:01a03dcc-a891-7eaa-94bb-efb0e71a96c8",
           "@type" : "fk:ParagrafArtikel",
           "meta:typeId" : "urn:fk:typ:ParagrafArtikel:draft",
-          "fk:id" : "019f36bf-b418-7162-9459-9901de1dc854",
+          "fk:id" : "01a03dcc-a891-7eaa-94bb-efb0e71a96c8",
           "fk:paragrafArtikelId" : "TestparagrafId030405",
           "fk:paragrafArtikelNamn" : "§Test, Artikel Test",
           "fk:paragraBeskrivning" : "Testbeskrivning för testande under tester.",
@@ -2216,15 +2216,15 @@
           "fk:rubrik" : "Testrubrik",
           "fk:underrubrik" : "Testunderrubrik",
           "fk:referensTillAnnanForfattning" : "Testbalken §3 Testkapitlet 3",
-          "fk:paragrafGiltigFrom" : "2021-07-06T11:26:01.0036314+02:00",
-          "fk:paragrafGiltigTom" : "2025-07-06T11:26:01.00463+02:00"
+          "fk:paragrafGiltigFrom" : "2021-08-26T13:20:17.8298708+02:00",
+          "fk:paragrafGiltigTom" : "2025-08-26T13:20:17.8298708+02:00"
         } ]
       } ],
       "fk:stallningstagande" : {
-        "@id" : "meta:019f36bf-b417-7d0f-b541-ebafe7f7b7e4",
+        "@id" : "meta:01a03dcc-a890-7382-8129-de0ba8cfe3c8",
         "@type" : "fk:Stallningstagande",
         "meta:typeId" : "urn:fk:typ:Stallningstagande:draft",
-        "fk:id" : "019f36bf-b417-7d0f-b541-ebafe7f7b7e4",
+        "fk:id" : "01a03dcc-a890-7382-8129-de0ba8cfe3c8",
         "fk:version" : 1,
         "fk:beskrivning" : "Testbeskrivning som ska testas under tester.",
         "fk:stallningstagandetyp" : {
@@ -2238,77 +2238,77 @@
         }
       },
       "fk:bedomdIKostnadTyp" : {
-        "@id" : "meta:019f36bf-b417-70ef-b10f-62429ed1b193",
+        "@id" : "meta:01a03dcc-a890-768d-9371-b45e65bc7fe7",
         "@type" : "fk:StallningstagnaKostnadstyper",
         "meta:typeId" : "urn:fk:typ:StallningstagnaKostnadstyper:draft",
-        "fk:id" : "019f36bf-b417-70ef-b10f-62429ed1b193",
+        "fk:id" : "01a03dcc-a890-768d-9371-b45e65bc7fe7",
         "fk:version" : 1,
         "fk:bedomdKostnad" : "FORSORJNINGSKOSTNAD"
       },
       "fk:bedomdKonstnadBelopp" : 1550.0,
-      "fk:bedomdKostnadDatum" : "2026-06-14T11:26:01.0483093+02:00",
-      "fk:bedomdKostnadFrom" : "2026-07-09T11:26:01.0483093+02:00",
-      "fk:bedomdKostnadTom" : "2026-07-28T11:26:01.0493114+02:00",
+      "fk:bedomdKostnadDatum" : "2026-08-04T13:20:17.8660545+02:00",
+      "fk:bedomdKostnadFrom" : "2026-08-29T13:20:17.8660545+02:00",
+      "fk:bedomdKostnadTom" : "2026-09-17T13:20:17.8660545+02:00",
       "fk:periodisering" : {
-        "@id" : "meta:019f36bf-b416-7842-86bd-0b6814d5a454",
+        "@id" : "meta:01a03dcc-a88f-7bf0-a6c8-6a6d492dec7f",
         "@type" : "fk:Periodisering",
         "meta:typeId" : "urn:fk:typ:Periodisering:draft",
-        "fk:id" : "019f36bf-b416-7842-86bd-0b6814d5a454",
+        "fk:id" : "01a03dcc-a88f-7bf0-a6c8-6a6d492dec7f",
         "fk:version" : 1,
         "fk:periodisering" : "ENGANGS"
       }
     }, {
-      "@id" : "meta:019f36bf-b417-7135-ae5c-0b15c1af18f5",
+      "@id" : "meta:01a03dcc-a890-76b7-be6e-88dccb1c6b0a",
       "@type" : "fk:StallningstagenInkomst",
       "meta:typeId" : "urn:fk:typ:StallningstagenInkomst:draft",
-      "fk:id" : "019f36bf-b417-7135-ae5c-0b15c1af18f5",
+      "fk:id" : "01a03dcc-a890-76b7-be6e-88dccb1c6b0a",
       "fk:version" : 1,
-      "common:from" : "2026-07-09T11:26:01.0523122+02:00",
-      "common:tom" : "2026-07-16T11:26:01.0523122+02:00",
+      "common:from" : "2026-08-29T13:20:17.8716098+02:00",
+      "common:tom" : "2026-09-05T13:20:17.8716098+02:00",
       "fk:yrkandestatus" : {
-        "@id" : "meta:019f36bf-b416-7146-ade5-9cbf351077eb",
+        "@id" : "meta:01a03dcc-a88f-71b7-8c96-8a7fbac0db53",
         "@type" : "fk:Yrkandestatus",
         "meta:typeId" : "urn:fk:typ:Yrkandestatus:draft",
-        "fk:id" : "019f36bf-b416-7146-ade5-9cbf351077eb",
+        "fk:id" : "01a03dcc-a88f-71b7-8c96-8a7fbac0db53",
         "fk:version" : 1,
         "fk:status" : "YRKAT"
       },
       "fk:avserPersontyper" : [ {
-        "@id" : "meta:019f36bf-b418-77e7-80be-689e2d174ca5",
+        "@id" : "meta:01a03dcc-a891-73b1-b648-51838a780915",
         "@type" : "fk:Persontyp",
         "meta:typeId" : "urn:fk:typ:Persontyp:draft",
-        "fk:id" : "019f36bf-b418-77e7-80be-689e2d174ca5",
+        "fk:id" : "01a03dcc-a891-73b1-b648-51838a780915",
         "fk:version" : 1,
         "fk:idTyp" : {
-          "@id" : "meta:019f36bf-b417-7312-a6a3-bb55821ae086",
+          "@id" : "meta:01a03dcc-a890-7845-8958-206f8d8f4228",
           "@type" : "fk:IDTyp",
           "meta:typeId" : "urn:fk:typ:IDTyp:draft",
-          "fk:id" : "019f36bf-b417-7312-a6a3-bb55821ae086",
+          "fk:id" : "01a03dcc-a890-7845-8958-206f8d8f4228",
           "fk:version" : 1,
           "fk:idTyp" : "KUNDID",
           "fk:varde" : "1942011014444",
           "fk:avserOrganisation" : null
         },
         "fk:arEnIndivid" : {
-          "@id" : "meta:019f36bf-b418-7b14-81a4-a917abc647d5",
+          "@id" : "meta:01a03dcc-a891-7286-a5a5-f4308efb07b7",
           "@type" : "fk:Individ",
           "meta:typeId" : "urn:fk:typ:Individ:draft",
-          "fk:id" : "019f36bf-b418-7b14-81a4-a917abc647d5"
+          "fk:id" : "01a03dcc-a891-7286-a5a5-f4308efb07b7"
         },
         "fk:juridiskPersonForOrganisation" : null,
         "fk:fysiskPerson" : {
-          "@id" : "meta:019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "@id" : "meta:01a03dcc-a891-74fd-826a-beae16137583",
           "@type" : "fk:FysiskPerson",
           "meta:typeId" : "urn:fk:typ:FysiskPerson:draft",
-          "fk:id" : "019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "fk:id" : "01a03dcc-a891-74fd-826a-beae16137583",
           "fk:efternamn" : "Testsson",
           "fk:fornamn" : "Test",
           "fk:kon" : "Man",
           "fk:adress" : {
-            "@id" : "meta:019f36bf-b418-7c68-8195-79546fb750db",
+            "@id" : "meta:01a03dcc-a891-754f-8aca-599b7e8b748a",
             "@type" : "fk:Folkbokforingsadress",
             "meta:typeId" : "urn:fk:typ:Folkbokforingsadress:draft",
-            "fk:id" : "019f36bf-b418-7c68-8195-79546fb750db",
+            "fk:id" : "01a03dcc-a891-754f-8aca-599b7e8b748a",
             "fk:version" : 1,
             "fk:careOf" : "",
             "fk:utdelningsadress1" : "Testvägen 1",
@@ -2324,22 +2324,22 @@
           "fk:value" : "NOT IMPLEMENTED YET"
         }
       } ],
-      "fk:faststallsForYrkande" : "019f36bf-b40f-7a29-b3e1-fab1f697bc5e",
+      "fk:faststallsForYrkande" : "01a03dcc-a88b-763f-9c16-120b53d2e629",
       "fk:godkandRegler" : [ {
-        "@id" : "meta:019f36bf-b415-7f6f-8705-18f2aa9a0d22",
+        "@id" : "meta:01a03dcc-a88e-757c-b4af-c5b42baa6fe3",
         "@type" : "fk:Regel",
         "meta:typeId" : "urn:fk:typ:Regel:draft",
-        "fk:id" : "019f36bf-b415-7f6f-8705-18f2aa9a0d22",
+        "fk:id" : "01a03dcc-a88e-757c-b4af-c5b42baa6fe3",
         "fk:version" : 1,
-        "fk:regelIdFKVERA" : "27feb992-c197-4325-8873-bf7091ddca61",
+        "fk:regelIdFKVERA" : "04225f27-16e3-4915-8c89-0d5af2e01180",
         "fk:beskrivning" : "Testbeskrivning för testande under tester.",
         "fk:avslagstext" : "Testavslag",
         "fk:referensTillFordjupadRegeltolkning" : "Testfördjupning för annan regeltolkning",
         "fk:lagrum" : [ {
-          "@id" : "meta:019f36bf-b418-7e28-ad12-39982c9d5a2e",
+          "@id" : "meta:01a03dcc-a891-7d7b-935f-3ad8f499ad69",
           "@type" : "fk:ParagrafArtikel",
           "meta:typeId" : "urn:fk:typ:ParagrafArtikel:draft",
-          "fk:id" : "019f36bf-b418-7e28-ad12-39982c9d5a2e",
+          "fk:id" : "01a03dcc-a891-7d7b-935f-3ad8f499ad69",
           "fk:paragrafArtikelId" : "TestparagrafId010203",
           "fk:paragrafArtikelNamn" : "§Test, Artikel Test",
           "fk:paragraBeskrivning" : "Testbeskrivning för testande under tester.",
@@ -2348,24 +2348,24 @@
           "fk:rubrik" : "Testrubrik",
           "fk:underrubrik" : "Testunderrubrik",
           "fk:referensTillAnnanForfattning" : "Testbalken §3 Testkapitlet 5",
-          "fk:paragrafGiltigFrom" : "2025-07-06T11:26:01.0036314+02:00"
+          "fk:paragrafGiltigFrom" : "2025-08-26T13:20:17.8288765+02:00"
         } ]
       } ],
       "fk:avslagPaGrundAvRegler" : [ {
-        "@id" : "meta:019f36bf-b415-7beb-a265-e32e36809120",
+        "@id" : "meta:01a03dcc-a88e-72c8-83a1-93d246508926",
         "@type" : "fk:Regel",
         "meta:typeId" : "urn:fk:typ:Regel:draft",
-        "fk:id" : "019f36bf-b415-7beb-a265-e32e36809120",
+        "fk:id" : "01a03dcc-a88e-72c8-83a1-93d246508926",
         "fk:version" : 1,
-        "fk:regelIdFKVERA" : "3f2e00bb-f995-4fd9-aecb-117b5f34bdf2",
+        "fk:regelIdFKVERA" : "df6583e2-b79b-4426-99c0-cd49ae6e06cb",
         "fk:beskrivning" : "Testbeskrivning för testande under tester.",
         "fk:avslagstext" : "Testavslag",
         "fk:referensTillFordjupadRegeltolkning" : "Testfördjupning för annan regeltolkning",
         "fk:lagrum" : [ {
-          "@id" : "meta:019f36bf-b418-7162-9459-9901de1dc854",
+          "@id" : "meta:01a03dcc-a891-7eaa-94bb-efb0e71a96c8",
           "@type" : "fk:ParagrafArtikel",
           "meta:typeId" : "urn:fk:typ:ParagrafArtikel:draft",
-          "fk:id" : "019f36bf-b418-7162-9459-9901de1dc854",
+          "fk:id" : "01a03dcc-a891-7eaa-94bb-efb0e71a96c8",
           "fk:paragrafArtikelId" : "TestparagrafId030405",
           "fk:paragrafArtikelNamn" : "§Test, Artikel Test",
           "fk:paragraBeskrivning" : "Testbeskrivning för testande under tester.",
@@ -2374,15 +2374,15 @@
           "fk:rubrik" : "Testrubrik",
           "fk:underrubrik" : "Testunderrubrik",
           "fk:referensTillAnnanForfattning" : "Testbalken §3 Testkapitlet 3",
-          "fk:paragrafGiltigFrom" : "2021-07-06T11:26:01.0036314+02:00",
-          "fk:paragrafGiltigTom" : "2025-07-06T11:26:01.00463+02:00"
+          "fk:paragrafGiltigFrom" : "2021-08-26T13:20:17.8298708+02:00",
+          "fk:paragrafGiltigTom" : "2025-08-26T13:20:17.8298708+02:00"
         } ]
       } ],
       "fk:stallningstagande" : {
-        "@id" : "meta:019f36bf-b417-7d0f-b541-ebafe7f7b7e4",
+        "@id" : "meta:01a03dcc-a890-7382-8129-de0ba8cfe3c8",
         "@type" : "fk:Stallningstagande",
         "meta:typeId" : "urn:fk:typ:Stallningstagande:draft",
-        "fk:id" : "019f36bf-b417-7d0f-b541-ebafe7f7b7e4",
+        "fk:id" : "01a03dcc-a890-7382-8129-de0ba8cfe3c8",
         "fk:version" : 1,
         "fk:beskrivning" : "Testbeskrivning som ska testas under tester.",
         "fk:stallningstagandetyp" : {
@@ -2396,44 +2396,44 @@
         }
       },
       "fk:bedomdInkomstTyp" : {
-        "@id" : "meta:019f36bf-b417-7906-a88a-41bd282b4885",
+        "@id" : "meta:01a03dcc-a890-73a6-810b-2be1e58e46b2",
         "@type" : "fk:StallningstagnaInkomsttyper",
         "meta:typeId" : "urn:fk:typ:StallningstagnaInkomsttyper:draft",
-        "fk:id" : "019f36bf-b417-7906-a88a-41bd282b4885",
+        "fk:id" : "01a03dcc-a890-73a6-810b-2be1e58e46b2",
         "fk:version" : 1,
         "fk:bedomdInkomst" : "HUSHALLSINKOMST"
       },
       "fk:bedomdInkomstBelopp" : 1600.0,
-      "fk:bedomdInkomstDatum" : "2026-06-30T11:26:01.0523122+02:00",
-      "fk:bedomdInkomstFrom" : "2026-07-05T11:26:01.0523122+02:00",
-      "fk:bedomdInkomstTom" : "2026-07-09T11:26:01.0523122+02:00",
+      "fk:bedomdInkomstDatum" : "2026-08-20T13:20:17.8716098+02:00",
+      "fk:bedomdInkomstFrom" : "2026-08-25T13:20:17.8716098+02:00",
+      "fk:bedomdInkomstTom" : "2026-08-29T13:20:17.8716098+02:00",
       "fk:periodisering" : {
-        "@id" : "meta:019f36bf-b416-7842-86bd-0b6814d5a454",
+        "@id" : "meta:01a03dcc-a88f-7bf0-a6c8-6a6d492dec7f",
         "@type" : "fk:Periodisering",
         "meta:typeId" : "urn:fk:typ:Periodisering:draft",
-        "fk:id" : "019f36bf-b416-7842-86bd-0b6814d5a454",
+        "fk:id" : "01a03dcc-a88f-7bf0-a6c8-6a6d492dec7f",
         "fk:version" : 1,
         "fk:periodisering" : "ENGANGS"
       },
       "fk:avserInkomst" : [ {
-        "@id" : "meta:019f36bf-b418-7b34-8583-20886fa8c7f1",
+        "@id" : "meta:01a03dcc-a891-7728-b1b5-5ee500e8751e",
         "@type" : "fk:InkomstAvTjanst",
         "meta:typeId" : "urn:fk:typ:InkomstAvTjanst:draft",
-        "fk:id" : "019f36bf-b418-7b34-8583-20886fa8c7f1",
+        "fk:id" : "01a03dcc-a891-7728-b1b5-5ee500e8751e",
         "fk:version" : 1,
         "fk:avserFysiskPerson" : {
-          "@id" : "meta:019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "@id" : "meta:01a03dcc-a891-74fd-826a-beae16137583",
           "@type" : "fk:FysiskPerson",
           "meta:typeId" : "urn:fk:typ:FysiskPerson:draft",
-          "fk:id" : "019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "fk:id" : "01a03dcc-a891-74fd-826a-beae16137583",
           "fk:efternamn" : "Testsson",
           "fk:fornamn" : "Test",
           "fk:kon" : "Man",
           "fk:adress" : {
-            "@id" : "meta:019f36bf-b418-7c68-8195-79546fb750db",
+            "@id" : "meta:01a03dcc-a891-754f-8aca-599b7e8b748a",
             "@type" : "fk:Folkbokforingsadress",
             "meta:typeId" : "urn:fk:typ:Folkbokforingsadress:draft",
-            "fk:id" : "019f36bf-b418-7c68-8195-79546fb750db",
+            "fk:id" : "01a03dcc-a891-754f-8aca-599b7e8b748a",
             "fk:version" : 1,
             "fk:careOf" : "",
             "fk:utdelningsadress1" : "Testvägen 1",
@@ -2442,14 +2442,14 @@
           }
         },
         "fk:avserAnstallningar" : [ {
-          "@id" : "meta:019f36bf-b418-722c-98f8-0a44797b4902",
+          "@id" : "meta:01a03dcc-a891-795e-a266-0965ba41b77c",
           "@type" : "fk:Anstallning",
           "meta:typeId" : "urn:fk:typ:Anstallning:draft",
-          "fk:id" : "019f36bf-b418-722c-98f8-0a44797b4902",
+          "fk:id" : "01a03dcc-a891-795e-a266-0965ba41b77c",
           "fk:version" : 1,
           "fk:anstallninggradProcent" : 100,
-          "fk:forstaAnstallningsdag" : "2016-07-06T11:26:01.0437661+02:00",
-          "fk:sistaAnstallningsdag" : "2026-07-11T11:26:01.0437661+02:00",
+          "fk:forstaAnstallningsdag" : "2016-08-26T13:20:17.8590583+02:00",
+          "fk:sistaAnstallningsdag" : "2026-08-31T13:20:17.8590583+02:00",
           "fk:harAvtalMedOrganisation" : {
             "@id" : "meta:https://data.sfa.se/fk/bolagsverket/forsakringskassan",
             "@type" : "fk:Organisationer",
@@ -2486,18 +2486,18 @@
             }
           },
           "fk:avserFysiskPerson" : {
-            "@id" : "meta:019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+            "@id" : "meta:01a03dcc-a891-74fd-826a-beae16137583",
             "@type" : "fk:FysiskPerson",
             "meta:typeId" : "urn:fk:typ:FysiskPerson:draft",
-            "fk:id" : "019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+            "fk:id" : "01a03dcc-a891-74fd-826a-beae16137583",
             "fk:efternamn" : "Testsson",
             "fk:fornamn" : "Test",
             "fk:kon" : "Man",
             "fk:adress" : {
-              "@id" : "meta:019f36bf-b418-7c68-8195-79546fb750db",
+              "@id" : "meta:01a03dcc-a891-754f-8aca-599b7e8b748a",
               "@type" : "fk:Folkbokforingsadress",
               "meta:typeId" : "urn:fk:typ:Folkbokforingsadress:draft",
-              "fk:id" : "019f36bf-b418-7c68-8195-79546fb750db",
+              "fk:id" : "01a03dcc-a891-754f-8aca-599b7e8b748a",
               "fk:version" : 1,
               "fk:careOf" : "",
               "fk:utdelningsadress1" : "Testvägen 1",
@@ -2506,42 +2506,42 @@
             }
           },
           "fk:avserRoll" : {
-            "@id" : "meta:019f36bf-b418-76a9-904f-3ccf53ad2a45",
+            "@id" : "meta:01a03dcc-a891-7d17-82fd-45295d2ea800",
             "@type" : "fk:Yrkesroll",
             "meta:typeId" : "urn:fk:typ:Yrkesroll:draft",
-            "fk:id" : "019f36bf-b418-76a9-904f-3ccf53ad2a45",
+            "fk:id" : "01a03dcc-a891-7d17-82fd-45295d2ea800",
             "fk:version" : 1,
             "fk:yrkesroll" : "HANDLAGGARE"
           }
         } ],
         "fk:avserSpecificeradeErsattningsperioder" : [ {
-          "@id" : "meta:019f36bf-b418-7840-9e3b-bc65eb8dc601",
+          "@id" : "meta:01a03dcc-a891-7016-a0c3-be7a574598aa",
           "@type" : "fk:SpecificeradErsattningsperiod",
           "meta:typeId" : "urn:fk:typ:SpecificeradErsattningsperiod:draft",
-          "fk:id" : "019f36bf-b418-7840-9e3b-bc65eb8dc601",
+          "fk:id" : "01a03dcc-a891-7016-a0c3-be7a574598aa",
           "fk:version" : 1,
-          "common:from" : "2025-07-06T11:26:01.0407604+02:00",
-          "common:tom" : "2026-05-06T11:26:01.0407604+02:00",
+          "common:from" : "2025-08-26T13:20:17.8580594+02:00",
+          "common:tom" : "2026-06-26T13:20:17.8580594+02:00",
           "fk:ersattningsSummaForPeriod" : 1500.0,
           "fk:gallerForUtbetaldAllmanErsattning" : {
-            "@id" : "meta:019f36bf-b418-7a4f-a1a2-2dc49c65a53f",
+            "@id" : "meta:01a03dcc-a891-743c-a1a0-69a84f5dbebc",
             "@type" : "fk:UtbetaldAllmanErsattning",
             "meta:typeId" : "urn:fk:typ:UtbetaldAllmanErsattning:draft",
-            "fk:id" : "019f36bf-b418-7a4f-a1a2-2dc49c65a53f",
+            "fk:id" : "01a03dcc-a891-743c-a1a0-69a84f5dbebc",
             "fk:version" : 1,
-            "common:from" : "2025-07-06T11:26:01.0407604+02:00",
-            "common:tom" : "2026-05-06T11:26:01.0407604+02:00",
+            "common:from" : "2025-08-26T13:20:17.8580594+02:00",
+            "common:tom" : "2026-06-26T13:20:17.8580594+02:00",
             "fk:ersattningsSummaForPeriod" : 1500.0
           },
           "fk:gallerForAnstallning" : {
-            "@id" : "meta:019f36bf-b418-722c-98f8-0a44797b4902",
+            "@id" : "meta:01a03dcc-a891-795e-a266-0965ba41b77c",
             "@type" : "fk:Anstallning",
             "meta:typeId" : "urn:fk:typ:Anstallning:draft",
-            "fk:id" : "019f36bf-b418-722c-98f8-0a44797b4902",
+            "fk:id" : "01a03dcc-a891-795e-a266-0965ba41b77c",
             "fk:version" : 1,
             "fk:anstallninggradProcent" : 100,
-            "fk:forstaAnstallningsdag" : "2016-07-06T11:26:01.0437661+02:00",
-            "fk:sistaAnstallningsdag" : "2026-07-11T11:26:01.0437661+02:00",
+            "fk:forstaAnstallningsdag" : "2016-08-26T13:20:17.8590583+02:00",
+            "fk:sistaAnstallningsdag" : "2026-08-31T13:20:17.8590583+02:00",
             "fk:harAvtalMedOrganisation" : {
               "@id" : "meta:https://data.sfa.se/fk/bolagsverket/forsakringskassan",
               "@type" : "fk:Organisationer",
@@ -2578,18 +2578,18 @@
               }
             },
             "fk:avserFysiskPerson" : {
-              "@id" : "meta:019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+              "@id" : "meta:01a03dcc-a891-74fd-826a-beae16137583",
               "@type" : "fk:FysiskPerson",
               "meta:typeId" : "urn:fk:typ:FysiskPerson:draft",
-              "fk:id" : "019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+              "fk:id" : "01a03dcc-a891-74fd-826a-beae16137583",
               "fk:efternamn" : "Testsson",
               "fk:fornamn" : "Test",
               "fk:kon" : "Man",
               "fk:adress" : {
-                "@id" : "meta:019f36bf-b418-7c68-8195-79546fb750db",
+                "@id" : "meta:01a03dcc-a891-754f-8aca-599b7e8b748a",
                 "@type" : "fk:Folkbokforingsadress",
                 "meta:typeId" : "urn:fk:typ:Folkbokforingsadress:draft",
-                "fk:id" : "019f36bf-b418-7c68-8195-79546fb750db",
+                "fk:id" : "01a03dcc-a891-754f-8aca-599b7e8b748a",
                 "fk:version" : 1,
                 "fk:careOf" : "",
                 "fk:utdelningsadress1" : "Testvägen 1",
@@ -2598,10 +2598,10 @@
               }
             },
             "fk:avserRoll" : {
-              "@id" : "meta:019f36bf-b418-76a9-904f-3ccf53ad2a45",
+              "@id" : "meta:01a03dcc-a891-7d17-82fd-45295d2ea800",
               "@type" : "fk:Yrkesroll",
               "meta:typeId" : "urn:fk:typ:Yrkesroll:draft",
-              "fk:id" : "019f36bf-b418-76a9-904f-3ccf53ad2a45",
+              "fk:id" : "01a03dcc-a891-7d17-82fd-45295d2ea800",
               "fk:version" : 1,
               "fk:yrkesroll" : "HANDLAGGARE"
             }
@@ -2609,57 +2609,57 @@
         } ]
       } ]
     }, {
-      "@id" : "meta:019f36bf-b417-7ce5-9239-2494759cbed8",
+      "@id" : "meta:01a03dcc-a890-73b3-9383-0e5b2ce97efb",
       "@type" : "fk:StallningstagenBosattningOchEllerArbeteISverige",
       "meta:typeId" : "urn:fk:typ:StallningstagenBosattningOchEllerArbeteISverige:draft",
-      "fk:id" : "019f36bf-b417-7ce5-9239-2494759cbed8",
+      "fk:id" : "01a03dcc-a890-73b3-9383-0e5b2ce97efb",
       "fk:version" : 1,
-      "common:from" : "2026-06-21T11:26:01.0533125+02:00",
-      "common:tom" : "2026-07-09T11:26:01.0533125+02:00",
+      "common:from" : "2026-08-11T13:20:17.8726136+02:00",
+      "common:tom" : "2026-08-29T13:20:17.8726136+02:00",
       "fk:yrkandestatus" : {
-        "@id" : "meta:019f36bf-b416-7146-ade5-9cbf351077eb",
+        "@id" : "meta:01a03dcc-a88f-71b7-8c96-8a7fbac0db53",
         "@type" : "fk:Yrkandestatus",
         "meta:typeId" : "urn:fk:typ:Yrkandestatus:draft",
-        "fk:id" : "019f36bf-b416-7146-ade5-9cbf351077eb",
+        "fk:id" : "01a03dcc-a88f-71b7-8c96-8a7fbac0db53",
         "fk:version" : 1,
         "fk:status" : "YRKAT"
       },
       "fk:avserPersontyper" : [ {
-        "@id" : "meta:019f36bf-b418-77e7-80be-689e2d174ca5",
+        "@id" : "meta:01a03dcc-a891-73b1-b648-51838a780915",
         "@type" : "fk:Persontyp",
         "meta:typeId" : "urn:fk:typ:Persontyp:draft",
-        "fk:id" : "019f36bf-b418-77e7-80be-689e2d174ca5",
+        "fk:id" : "01a03dcc-a891-73b1-b648-51838a780915",
         "fk:version" : 1,
         "fk:idTyp" : {
-          "@id" : "meta:019f36bf-b417-7312-a6a3-bb55821ae086",
+          "@id" : "meta:01a03dcc-a890-7845-8958-206f8d8f4228",
           "@type" : "fk:IDTyp",
           "meta:typeId" : "urn:fk:typ:IDTyp:draft",
-          "fk:id" : "019f36bf-b417-7312-a6a3-bb55821ae086",
+          "fk:id" : "01a03dcc-a890-7845-8958-206f8d8f4228",
           "fk:version" : 1,
           "fk:idTyp" : "KUNDID",
           "fk:varde" : "1942011014444",
           "fk:avserOrganisation" : null
         },
         "fk:arEnIndivid" : {
-          "@id" : "meta:019f36bf-b418-7b14-81a4-a917abc647d5",
+          "@id" : "meta:01a03dcc-a891-7286-a5a5-f4308efb07b7",
           "@type" : "fk:Individ",
           "meta:typeId" : "urn:fk:typ:Individ:draft",
-          "fk:id" : "019f36bf-b418-7b14-81a4-a917abc647d5"
+          "fk:id" : "01a03dcc-a891-7286-a5a5-f4308efb07b7"
         },
         "fk:juridiskPersonForOrganisation" : null,
         "fk:fysiskPerson" : {
-          "@id" : "meta:019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "@id" : "meta:01a03dcc-a891-74fd-826a-beae16137583",
           "@type" : "fk:FysiskPerson",
           "meta:typeId" : "urn:fk:typ:FysiskPerson:draft",
-          "fk:id" : "019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "fk:id" : "01a03dcc-a891-74fd-826a-beae16137583",
           "fk:efternamn" : "Testsson",
           "fk:fornamn" : "Test",
           "fk:kon" : "Man",
           "fk:adress" : {
-            "@id" : "meta:019f36bf-b418-7c68-8195-79546fb750db",
+            "@id" : "meta:01a03dcc-a891-754f-8aca-599b7e8b748a",
             "@type" : "fk:Folkbokforingsadress",
             "meta:typeId" : "urn:fk:typ:Folkbokforingsadress:draft",
-            "fk:id" : "019f36bf-b418-7c68-8195-79546fb750db",
+            "fk:id" : "01a03dcc-a891-754f-8aca-599b7e8b748a",
             "fk:version" : 1,
             "fk:careOf" : "",
             "fk:utdelningsadress1" : "Testvägen 1",
@@ -2675,22 +2675,22 @@
           "fk:value" : "NOT IMPLEMENTED YET"
         }
       } ],
-      "fk:faststallsForYrkande" : "019f36bf-b40f-7a29-b3e1-fab1f697bc5e",
+      "fk:faststallsForYrkande" : "01a03dcc-a88b-763f-9c16-120b53d2e629",
       "fk:godkandRegler" : [ {
-        "@id" : "meta:019f36bf-b415-7f6f-8705-18f2aa9a0d22",
+        "@id" : "meta:01a03dcc-a88e-757c-b4af-c5b42baa6fe3",
         "@type" : "fk:Regel",
         "meta:typeId" : "urn:fk:typ:Regel:draft",
-        "fk:id" : "019f36bf-b415-7f6f-8705-18f2aa9a0d22",
+        "fk:id" : "01a03dcc-a88e-757c-b4af-c5b42baa6fe3",
         "fk:version" : 1,
-        "fk:regelIdFKVERA" : "27feb992-c197-4325-8873-bf7091ddca61",
+        "fk:regelIdFKVERA" : "04225f27-16e3-4915-8c89-0d5af2e01180",
         "fk:beskrivning" : "Testbeskrivning för testande under tester.",
         "fk:avslagstext" : "Testavslag",
         "fk:referensTillFordjupadRegeltolkning" : "Testfördjupning för annan regeltolkning",
         "fk:lagrum" : [ {
-          "@id" : "meta:019f36bf-b418-7e28-ad12-39982c9d5a2e",
+          "@id" : "meta:01a03dcc-a891-7d7b-935f-3ad8f499ad69",
           "@type" : "fk:ParagrafArtikel",
           "meta:typeId" : "urn:fk:typ:ParagrafArtikel:draft",
-          "fk:id" : "019f36bf-b418-7e28-ad12-39982c9d5a2e",
+          "fk:id" : "01a03dcc-a891-7d7b-935f-3ad8f499ad69",
           "fk:paragrafArtikelId" : "TestparagrafId010203",
           "fk:paragrafArtikelNamn" : "§Test, Artikel Test",
           "fk:paragraBeskrivning" : "Testbeskrivning för testande under tester.",
@@ -2699,24 +2699,24 @@
           "fk:rubrik" : "Testrubrik",
           "fk:underrubrik" : "Testunderrubrik",
           "fk:referensTillAnnanForfattning" : "Testbalken §3 Testkapitlet 5",
-          "fk:paragrafGiltigFrom" : "2025-07-06T11:26:01.0036314+02:00"
+          "fk:paragrafGiltigFrom" : "2025-08-26T13:20:17.8288765+02:00"
         } ]
       } ],
       "fk:avslagPaGrundAvRegler" : [ {
-        "@id" : "meta:019f36bf-b415-7beb-a265-e32e36809120",
+        "@id" : "meta:01a03dcc-a88e-72c8-83a1-93d246508926",
         "@type" : "fk:Regel",
         "meta:typeId" : "urn:fk:typ:Regel:draft",
-        "fk:id" : "019f36bf-b415-7beb-a265-e32e36809120",
+        "fk:id" : "01a03dcc-a88e-72c8-83a1-93d246508926",
         "fk:version" : 1,
-        "fk:regelIdFKVERA" : "3f2e00bb-f995-4fd9-aecb-117b5f34bdf2",
+        "fk:regelIdFKVERA" : "df6583e2-b79b-4426-99c0-cd49ae6e06cb",
         "fk:beskrivning" : "Testbeskrivning för testande under tester.",
         "fk:avslagstext" : "Testavslag",
         "fk:referensTillFordjupadRegeltolkning" : "Testfördjupning för annan regeltolkning",
         "fk:lagrum" : [ {
-          "@id" : "meta:019f36bf-b418-7162-9459-9901de1dc854",
+          "@id" : "meta:01a03dcc-a891-7eaa-94bb-efb0e71a96c8",
           "@type" : "fk:ParagrafArtikel",
           "meta:typeId" : "urn:fk:typ:ParagrafArtikel:draft",
-          "fk:id" : "019f36bf-b418-7162-9459-9901de1dc854",
+          "fk:id" : "01a03dcc-a891-7eaa-94bb-efb0e71a96c8",
           "fk:paragrafArtikelId" : "TestparagrafId030405",
           "fk:paragrafArtikelNamn" : "§Test, Artikel Test",
           "fk:paragraBeskrivning" : "Testbeskrivning för testande under tester.",
@@ -2725,15 +2725,15 @@
           "fk:rubrik" : "Testrubrik",
           "fk:underrubrik" : "Testunderrubrik",
           "fk:referensTillAnnanForfattning" : "Testbalken §3 Testkapitlet 3",
-          "fk:paragrafGiltigFrom" : "2021-07-06T11:26:01.0036314+02:00",
-          "fk:paragrafGiltigTom" : "2025-07-06T11:26:01.00463+02:00"
+          "fk:paragrafGiltigFrom" : "2021-08-26T13:20:17.8298708+02:00",
+          "fk:paragrafGiltigTom" : "2025-08-26T13:20:17.8298708+02:00"
         } ]
       } ],
       "fk:stallningstagande" : {
-        "@id" : "meta:019f36bf-b417-7d0f-b541-ebafe7f7b7e4",
+        "@id" : "meta:01a03dcc-a890-7382-8129-de0ba8cfe3c8",
         "@type" : "fk:Stallningstagande",
         "meta:typeId" : "urn:fk:typ:Stallningstagande:draft",
-        "fk:id" : "019f36bf-b417-7d0f-b541-ebafe7f7b7e4",
+        "fk:id" : "01a03dcc-a890-7382-8129-de0ba8cfe3c8",
         "fk:version" : 1,
         "fk:beskrivning" : "Testbeskrivning som ska testas under tester.",
         "fk:stallningstagandetyp" : {
@@ -2749,57 +2749,57 @@
       "fk:bosatt" : true,
       "fk:arbetar" : true
     }, {
-      "@id" : "meta:019f36bf-b417-7e73-834c-441e7861a3b0",
+      "@id" : "meta:01a03dcc-a890-75ef-afbd-f7dffd64b0ce",
       "@type" : "fk:StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner",
       "meta:typeId" : "urn:fk:typ:StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner:draft",
-      "fk:id" : "019f36bf-b417-7e73-834c-441e7861a3b0",
+      "fk:id" : "01a03dcc-a890-75ef-afbd-f7dffd64b0ce",
       "fk:version" : 1,
-      "common:from" : "2026-06-27T11:26:01.054828+02:00",
-      "common:tom" : "2026-07-06T11:26:01.054828+02:00",
+      "common:from" : "2026-08-17T13:20:17.8746134+02:00",
+      "common:tom" : "2026-08-26T13:20:17.8746134+02:00",
       "fk:yrkandestatus" : {
-        "@id" : "meta:019f36bf-b416-7146-ade5-9cbf351077eb",
+        "@id" : "meta:01a03dcc-a88f-71b7-8c96-8a7fbac0db53",
         "@type" : "fk:Yrkandestatus",
         "meta:typeId" : "urn:fk:typ:Yrkandestatus:draft",
-        "fk:id" : "019f36bf-b416-7146-ade5-9cbf351077eb",
+        "fk:id" : "01a03dcc-a88f-71b7-8c96-8a7fbac0db53",
         "fk:version" : 1,
         "fk:status" : "YRKAT"
       },
       "fk:avserPersontyper" : [ {
-        "@id" : "meta:019f36bf-b418-77e7-80be-689e2d174ca5",
+        "@id" : "meta:01a03dcc-a891-73b1-b648-51838a780915",
         "@type" : "fk:Persontyp",
         "meta:typeId" : "urn:fk:typ:Persontyp:draft",
-        "fk:id" : "019f36bf-b418-77e7-80be-689e2d174ca5",
+        "fk:id" : "01a03dcc-a891-73b1-b648-51838a780915",
         "fk:version" : 1,
         "fk:idTyp" : {
-          "@id" : "meta:019f36bf-b417-7312-a6a3-bb55821ae086",
+          "@id" : "meta:01a03dcc-a890-7845-8958-206f8d8f4228",
           "@type" : "fk:IDTyp",
           "meta:typeId" : "urn:fk:typ:IDTyp:draft",
-          "fk:id" : "019f36bf-b417-7312-a6a3-bb55821ae086",
+          "fk:id" : "01a03dcc-a890-7845-8958-206f8d8f4228",
           "fk:version" : 1,
           "fk:idTyp" : "KUNDID",
           "fk:varde" : "1942011014444",
           "fk:avserOrganisation" : null
         },
         "fk:arEnIndivid" : {
-          "@id" : "meta:019f36bf-b418-7b14-81a4-a917abc647d5",
+          "@id" : "meta:01a03dcc-a891-7286-a5a5-f4308efb07b7",
           "@type" : "fk:Individ",
           "meta:typeId" : "urn:fk:typ:Individ:draft",
-          "fk:id" : "019f36bf-b418-7b14-81a4-a917abc647d5"
+          "fk:id" : "01a03dcc-a891-7286-a5a5-f4308efb07b7"
         },
         "fk:juridiskPersonForOrganisation" : null,
         "fk:fysiskPerson" : {
-          "@id" : "meta:019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "@id" : "meta:01a03dcc-a891-74fd-826a-beae16137583",
           "@type" : "fk:FysiskPerson",
           "meta:typeId" : "urn:fk:typ:FysiskPerson:draft",
-          "fk:id" : "019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "fk:id" : "01a03dcc-a891-74fd-826a-beae16137583",
           "fk:efternamn" : "Testsson",
           "fk:fornamn" : "Test",
           "fk:kon" : "Man",
           "fk:adress" : {
-            "@id" : "meta:019f36bf-b418-7c68-8195-79546fb750db",
+            "@id" : "meta:01a03dcc-a891-754f-8aca-599b7e8b748a",
             "@type" : "fk:Folkbokforingsadress",
             "meta:typeId" : "urn:fk:typ:Folkbokforingsadress:draft",
-            "fk:id" : "019f36bf-b418-7c68-8195-79546fb750db",
+            "fk:id" : "01a03dcc-a891-754f-8aca-599b7e8b748a",
             "fk:version" : 1,
             "fk:careOf" : "",
             "fk:utdelningsadress1" : "Testvägen 1",
@@ -2815,22 +2815,22 @@
           "fk:value" : "NOT IMPLEMENTED YET"
         }
       } ],
-      "fk:faststallsForYrkande" : "019f36bf-b40f-7a29-b3e1-fab1f697bc5e",
+      "fk:faststallsForYrkande" : "01a03dcc-a88b-763f-9c16-120b53d2e629",
       "fk:godkandRegler" : [ {
-        "@id" : "meta:019f36bf-b415-7f6f-8705-18f2aa9a0d22",
+        "@id" : "meta:01a03dcc-a88e-757c-b4af-c5b42baa6fe3",
         "@type" : "fk:Regel",
         "meta:typeId" : "urn:fk:typ:Regel:draft",
-        "fk:id" : "019f36bf-b415-7f6f-8705-18f2aa9a0d22",
+        "fk:id" : "01a03dcc-a88e-757c-b4af-c5b42baa6fe3",
         "fk:version" : 1,
-        "fk:regelIdFKVERA" : "27feb992-c197-4325-8873-bf7091ddca61",
+        "fk:regelIdFKVERA" : "04225f27-16e3-4915-8c89-0d5af2e01180",
         "fk:beskrivning" : "Testbeskrivning för testande under tester.",
         "fk:avslagstext" : "Testavslag",
         "fk:referensTillFordjupadRegeltolkning" : "Testfördjupning för annan regeltolkning",
         "fk:lagrum" : [ {
-          "@id" : "meta:019f36bf-b418-7e28-ad12-39982c9d5a2e",
+          "@id" : "meta:01a03dcc-a891-7d7b-935f-3ad8f499ad69",
           "@type" : "fk:ParagrafArtikel",
           "meta:typeId" : "urn:fk:typ:ParagrafArtikel:draft",
-          "fk:id" : "019f36bf-b418-7e28-ad12-39982c9d5a2e",
+          "fk:id" : "01a03dcc-a891-7d7b-935f-3ad8f499ad69",
           "fk:paragrafArtikelId" : "TestparagrafId010203",
           "fk:paragrafArtikelNamn" : "§Test, Artikel Test",
           "fk:paragraBeskrivning" : "Testbeskrivning för testande under tester.",
@@ -2839,24 +2839,24 @@
           "fk:rubrik" : "Testrubrik",
           "fk:underrubrik" : "Testunderrubrik",
           "fk:referensTillAnnanForfattning" : "Testbalken §3 Testkapitlet 5",
-          "fk:paragrafGiltigFrom" : "2025-07-06T11:26:01.0036314+02:00"
+          "fk:paragrafGiltigFrom" : "2025-08-26T13:20:17.8288765+02:00"
         } ]
       } ],
       "fk:avslagPaGrundAvRegler" : [ {
-        "@id" : "meta:019f36bf-b415-7beb-a265-e32e36809120",
+        "@id" : "meta:01a03dcc-a88e-72c8-83a1-93d246508926",
         "@type" : "fk:Regel",
         "meta:typeId" : "urn:fk:typ:Regel:draft",
-        "fk:id" : "019f36bf-b415-7beb-a265-e32e36809120",
+        "fk:id" : "01a03dcc-a88e-72c8-83a1-93d246508926",
         "fk:version" : 1,
-        "fk:regelIdFKVERA" : "3f2e00bb-f995-4fd9-aecb-117b5f34bdf2",
+        "fk:regelIdFKVERA" : "df6583e2-b79b-4426-99c0-cd49ae6e06cb",
         "fk:beskrivning" : "Testbeskrivning för testande under tester.",
         "fk:avslagstext" : "Testavslag",
         "fk:referensTillFordjupadRegeltolkning" : "Testfördjupning för annan regeltolkning",
         "fk:lagrum" : [ {
-          "@id" : "meta:019f36bf-b418-7162-9459-9901de1dc854",
+          "@id" : "meta:01a03dcc-a891-7eaa-94bb-efb0e71a96c8",
           "@type" : "fk:ParagrafArtikel",
           "meta:typeId" : "urn:fk:typ:ParagrafArtikel:draft",
-          "fk:id" : "019f36bf-b418-7162-9459-9901de1dc854",
+          "fk:id" : "01a03dcc-a891-7eaa-94bb-efb0e71a96c8",
           "fk:paragrafArtikelId" : "TestparagrafId030405",
           "fk:paragrafArtikelNamn" : "§Test, Artikel Test",
           "fk:paragraBeskrivning" : "Testbeskrivning för testande under tester.",
@@ -2865,15 +2865,15 @@
           "fk:rubrik" : "Testrubrik",
           "fk:underrubrik" : "Testunderrubrik",
           "fk:referensTillAnnanForfattning" : "Testbalken §3 Testkapitlet 3",
-          "fk:paragrafGiltigFrom" : "2021-07-06T11:26:01.0036314+02:00",
-          "fk:paragrafGiltigTom" : "2025-07-06T11:26:01.00463+02:00"
+          "fk:paragrafGiltigFrom" : "2021-08-26T13:20:17.8298708+02:00",
+          "fk:paragrafGiltigTom" : "2025-08-26T13:20:17.8298708+02:00"
         } ]
       } ],
       "fk:stallningstagande" : {
-        "@id" : "meta:019f36bf-b417-7d0f-b541-ebafe7f7b7e4",
+        "@id" : "meta:01a03dcc-a890-7382-8129-de0ba8cfe3c8",
         "@type" : "fk:Stallningstagande",
         "meta:typeId" : "urn:fk:typ:Stallningstagande:draft",
-        "fk:id" : "019f36bf-b417-7d0f-b541-ebafe7f7b7e4",
+        "fk:id" : "01a03dcc-a890-7382-8129-de0ba8cfe3c8",
         "fk:version" : 1,
         "fk:beskrivning" : "Testbeskrivning som ska testas under tester.",
         "fk:stallningstagandetyp" : {
@@ -2890,65 +2890,65 @@
       "fk:undantagenKravPaKvalificering" : false
     } ],
     "fk:rollerIYrkandet" : [ {
-      "@id" : "meta:019f36bf-b416-7663-a0e0-6543cc202063",
+      "@id" : "meta:01a03dcc-a88f-7db0-8065-933d771f55ed",
       "@type" : "fk:RollIYrkande",
       "meta:typeId" : "urn:fk:typ:RollIYrkande:draft",
-      "fk:id" : "019f36bf-b416-7663-a0e0-6543cc202063",
+      "fk:id" : "01a03dcc-a88f-7db0-8065-933d771f55ed",
       "fk:individ" : {
-        "@id" : "meta:019f36bf-b417-7312-a6a3-bb55821ae086",
+        "@id" : "meta:01a03dcc-a890-7845-8958-206f8d8f4228",
         "@type" : "fk:IDTyp",
         "meta:typeId" : "urn:fk:typ:IDTyp:draft",
-        "fk:id" : "019f36bf-b417-7312-a6a3-bb55821ae086",
+        "fk:id" : "01a03dcc-a890-7845-8958-206f8d8f4228",
         "fk:version" : 1,
         "fk:idTyp" : "KUNDID",
         "fk:varde" : "1942011014444",
         "fk:avserOrganisation" : null
       },
       "fk:yrkanderoll" : {
-        "@id" : "meta:019f36bf-b416-7533-b42d-c9a874bd4206",
+        "@id" : "meta:01a03dcc-a88f-71da-8c61-bed0b598e75f",
         "@type" : "fk:Yrkanderoll",
         "meta:typeId" : "urn:fk:typ:Yrkanderoll:draft",
-        "fk:id" : "019f36bf-b416-7533-b42d-c9a874bd4206",
+        "fk:id" : "01a03dcc-a88f-71da-8c61-bed0b598e75f",
         "fk:version" : 1,
         "fk:yrkanderollTyp" : "BAS_SOKANDE"
       },
-      "fk:avserYrkande" : "019f36bf-b40f-7a29-b3e1-fab1f697bc5e",
+      "fk:avserYrkande" : "01a03dcc-a88b-763f-9c16-120b53d2e629",
       "fk:avserPersontyp" : {
-        "@id" : "meta:019f36bf-b418-77e7-80be-689e2d174ca5",
+        "@id" : "meta:01a03dcc-a891-73b1-b648-51838a780915",
         "@type" : "fk:Persontyp",
         "meta:typeId" : "urn:fk:typ:Persontyp:draft",
-        "fk:id" : "019f36bf-b418-77e7-80be-689e2d174ca5",
+        "fk:id" : "01a03dcc-a891-73b1-b648-51838a780915",
         "fk:version" : 1,
         "fk:idTyp" : {
-          "@id" : "meta:019f36bf-b417-7312-a6a3-bb55821ae086",
+          "@id" : "meta:01a03dcc-a890-7845-8958-206f8d8f4228",
           "@type" : "fk:IDTyp",
           "meta:typeId" : "urn:fk:typ:IDTyp:draft",
-          "fk:id" : "019f36bf-b417-7312-a6a3-bb55821ae086",
+          "fk:id" : "01a03dcc-a890-7845-8958-206f8d8f4228",
           "fk:version" : 1,
           "fk:idTyp" : "KUNDID",
           "fk:varde" : "1942011014444",
           "fk:avserOrganisation" : null
         },
         "fk:arEnIndivid" : {
-          "@id" : "meta:019f36bf-b418-7b14-81a4-a917abc647d5",
+          "@id" : "meta:01a03dcc-a891-7286-a5a5-f4308efb07b7",
           "@type" : "fk:Individ",
           "meta:typeId" : "urn:fk:typ:Individ:draft",
-          "fk:id" : "019f36bf-b418-7b14-81a4-a917abc647d5"
+          "fk:id" : "01a03dcc-a891-7286-a5a5-f4308efb07b7"
         },
         "fk:juridiskPersonForOrganisation" : null,
         "fk:fysiskPerson" : {
-          "@id" : "meta:019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "@id" : "meta:01a03dcc-a891-74fd-826a-beae16137583",
           "@type" : "fk:FysiskPerson",
           "meta:typeId" : "urn:fk:typ:FysiskPerson:draft",
-          "fk:id" : "019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "fk:id" : "01a03dcc-a891-74fd-826a-beae16137583",
           "fk:efternamn" : "Testsson",
           "fk:fornamn" : "Test",
           "fk:kon" : "Man",
           "fk:adress" : {
-            "@id" : "meta:019f36bf-b418-7c68-8195-79546fb750db",
+            "@id" : "meta:01a03dcc-a891-754f-8aca-599b7e8b748a",
             "@type" : "fk:Folkbokforingsadress",
             "meta:typeId" : "urn:fk:typ:Folkbokforingsadress:draft",
-            "fk:id" : "019f36bf-b418-7c68-8195-79546fb750db",
+            "fk:id" : "01a03dcc-a891-754f-8aca-599b7e8b748a",
             "fk:version" : 1,
             "fk:careOf" : "",
             "fk:utdelningsadress1" : "Testvägen 1",
@@ -2965,65 +2965,65 @@
         }
       }
     }, {
-      "@id" : "meta:019f36bf-b416-701e-bae4-93703bf121a5",
+      "@id" : "meta:01a03dcc-a88f-78bb-b2b1-b77fa04d07fa",
       "@type" : "fk:RollIYrkande",
       "meta:typeId" : "urn:fk:typ:RollIYrkande:draft",
-      "fk:id" : "019f36bf-b416-701e-bae4-93703bf121a5",
+      "fk:id" : "01a03dcc-a88f-78bb-b2b1-b77fa04d07fa",
       "fk:individ" : {
-        "@id" : "meta:019f36bf-b417-7312-a6a3-bb55821ae086",
+        "@id" : "meta:01a03dcc-a890-7845-8958-206f8d8f4228",
         "@type" : "fk:IDTyp",
         "meta:typeId" : "urn:fk:typ:IDTyp:draft",
-        "fk:id" : "019f36bf-b417-7312-a6a3-bb55821ae086",
+        "fk:id" : "01a03dcc-a890-7845-8958-206f8d8f4228",
         "fk:version" : 1,
         "fk:idTyp" : "KUNDID",
         "fk:varde" : "1942011014444",
         "fk:avserOrganisation" : null
       },
       "fk:yrkanderoll" : {
-        "@id" : "meta:019f36bf-b416-7791-ae49-8c3917d42ba8",
+        "@id" : "meta:01a03dcc-a88f-7e3d-abf8-142050fab5f2",
         "@type" : "fk:Yrkanderoll",
         "meta:typeId" : "urn:fk:typ:Yrkanderoll:draft",
-        "fk:id" : "019f36bf-b416-7791-ae49-8c3917d42ba8",
+        "fk:id" : "01a03dcc-a88f-7e3d-abf8-142050fab5f2",
         "fk:version" : 1,
         "fk:yrkanderollTyp" : "BAS_DEN_SOM_SAKFRAGAN_AVSER"
       },
-      "fk:avserYrkande" : "019f36bf-b40f-7a29-b3e1-fab1f697bc5e",
+      "fk:avserYrkande" : "01a03dcc-a88b-763f-9c16-120b53d2e629",
       "fk:avserPersontyp" : {
-        "@id" : "meta:019f36bf-b418-77e7-80be-689e2d174ca5",
+        "@id" : "meta:01a03dcc-a891-73b1-b648-51838a780915",
         "@type" : "fk:Persontyp",
         "meta:typeId" : "urn:fk:typ:Persontyp:draft",
-        "fk:id" : "019f36bf-b418-77e7-80be-689e2d174ca5",
+        "fk:id" : "01a03dcc-a891-73b1-b648-51838a780915",
         "fk:version" : 1,
         "fk:idTyp" : {
-          "@id" : "meta:019f36bf-b417-7312-a6a3-bb55821ae086",
+          "@id" : "meta:01a03dcc-a890-7845-8958-206f8d8f4228",
           "@type" : "fk:IDTyp",
           "meta:typeId" : "urn:fk:typ:IDTyp:draft",
-          "fk:id" : "019f36bf-b417-7312-a6a3-bb55821ae086",
+          "fk:id" : "01a03dcc-a890-7845-8958-206f8d8f4228",
           "fk:version" : 1,
           "fk:idTyp" : "KUNDID",
           "fk:varde" : "1942011014444",
           "fk:avserOrganisation" : null
         },
         "fk:arEnIndivid" : {
-          "@id" : "meta:019f36bf-b418-7b14-81a4-a917abc647d5",
+          "@id" : "meta:01a03dcc-a891-7286-a5a5-f4308efb07b7",
           "@type" : "fk:Individ",
           "meta:typeId" : "urn:fk:typ:Individ:draft",
-          "fk:id" : "019f36bf-b418-7b14-81a4-a917abc647d5"
+          "fk:id" : "01a03dcc-a891-7286-a5a5-f4308efb07b7"
         },
         "fk:juridiskPersonForOrganisation" : null,
         "fk:fysiskPerson" : {
-          "@id" : "meta:019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "@id" : "meta:01a03dcc-a891-74fd-826a-beae16137583",
           "@type" : "fk:FysiskPerson",
           "meta:typeId" : "urn:fk:typ:FysiskPerson:draft",
-          "fk:id" : "019f36bf-b418-7f4b-b683-5bea4eb85c4d",
+          "fk:id" : "01a03dcc-a891-74fd-826a-beae16137583",
           "fk:efternamn" : "Testsson",
           "fk:fornamn" : "Test",
           "fk:kon" : "Man",
           "fk:adress" : {
-            "@id" : "meta:019f36bf-b418-7c68-8195-79546fb750db",
+            "@id" : "meta:01a03dcc-a891-754f-8aca-599b7e8b748a",
             "@type" : "fk:Folkbokforingsadress",
             "meta:typeId" : "urn:fk:typ:Folkbokforingsadress:draft",
-            "fk:id" : "019f36bf-b418-7c68-8195-79546fb750db",
+            "fk:id" : "01a03dcc-a891-754f-8aca-599b7e8b748a",
             "fk:version" : 1,
             "fk:careOf" : "",
             "fk:utdelningsadress1" : "Testvägen 1",
@@ -3041,32 +3041,32 @@
       }
     } ],
     "fk:hanterasIHandlaggningar" : [ {
-      "@id" : "meta:019f36bf-b414-7bb2-9366-d554c94bed41",
+      "@id" : "meta:01a03dcc-a88d-760b-94fd-8fcf4eb60ca4",
       "@type" : "fk:Handlaggning",
       "meta:typeId" : "urn:fk:typ:Handlaggning:draft",
-      "fk:id" : "019f36bf-b414-7bb2-9366-d554c94bed41",
+      "fk:id" : "01a03dcc-a88d-760b-94fd-8fcf4eb60ca4",
       "fk:version" : 1,
       "fk:avserHandlaggningsspecifikation" : {
-        "@id" : "meta:019f36bf-b415-72f1-9c7b-03004454bde1",
+        "@id" : "meta:01a03dcc-a88e-714e-baa1-108e95852085",
         "@type" : "fk:Handlaggningsspecifikation",
         "meta:typeId" : "urn:fk:typ:Handlaggningsspecifikation:draft",
-        "fk:id" : "019f36bf-b415-72f1-9c7b-03004454bde1",
+        "fk:id" : "01a03dcc-a88e-714e-baa1-108e95852085",
         "fk:bpmnUrl" : "http://example.com",
         "fk:namn" : "testSpec",
         "fk:beskrivning" : "Testbeskrivning för testande under tester.",
         "fk:anvanderUppgiftsspecifikationer" : null
       },
       "fk:avserBesvarAvAnvandare" : {
-        "@id" : "meta:019f36bf-b417-71db-8441-3c892c8ae707",
+        "@id" : "meta:01a03dcc-a890-7618-973a-13c9b24f0df0",
         "@type" : "fk:Anvandare",
         "meta:typeId" : "urn:fk:typ:Anvandare:draft",
-        "fk:id" : "019f36bf-b417-71db-8441-3c892c8ae707",
+        "fk:id" : "01a03dcc-a890-7618-973a-13c9b24f0df0",
         "fk:version" : 1,
         "fk:idTyp" : {
-          "@id" : "meta:019f36bf-b417-7b28-958f-1a4f8965f606",
+          "@id" : "meta:01a03dcc-a890-79c8-ba69-a83956d2ee9b",
           "@type" : "fk:IDTyp",
           "meta:typeId" : "urn:fk:typ:IDTyp:draft",
-          "fk:id" : "019f36bf-b417-7b28-958f-1a4f8965f606",
+          "fk:id" : "01a03dcc-a890-79c8-ba69-a83956d2ee9b",
           "fk:version" : 1,
           "fk:idTyp" : "KORTNUMMER",
           "fk:varde" : "5555112233",
@@ -3106,90 +3106,90 @@
             }
           }
         },
-        "fk:harErbjudnaDatamangder" : [ {
-          "@id" : "meta:019f36bf-b418-7048-b35f-e115034543db",
-          "@type" : "fk:ErbjudnaDatamangder",
-          "meta:typeId" : "urn:fk:typ:ErbjudnaDatamangder:draft",
-          "fk:id" : "019f36bf-b418-7048-b35f-e115034543db",
+        "fk:harErbjudnaDatamangderClass" : [ {
+          "@id" : "meta:01a03dcc-a891-7ea8-9574-7dbc12522b27",
+          "@type" : "fk:ErbjudnaDatamangderClass",
+          "meta:typeId" : "urn:fk:typ:ErbjudnaDatamangderClass:draft",
+          "fk:id" : "01a03dcc-a891-7ea8-9574-7dbc12522b27",
           "fk:version" : 1,
           "fk:namn" : "TestErbjudnaDatamängder",
           "fk:beskrivning" : "Testbeskrivning för testande under tester",
           "fk:erbjudnaDatamangder" : "FASTSTALLD_SJUKPENNING",
           "fk:tillhorErbjudanDatamangdsgrupp" : {
-            "@id" : "meta:019f36bf-b418-74b1-a87d-a0ba9f371872",
-            "@type" : "fk:ErbjudnaDatamangdsgrupper",
-            "meta:typeId" : "urn:fk:typ:ErbjudnaDatamangdsgrupper:draft",
-            "fk:id" : "019f36bf-b418-74b1-a87d-a0ba9f371872",
+            "@id" : "meta:01a03dcc-a891-7e87-8c4a-d8d609e53267",
+            "@type" : "fk:ErbjudnaDatamangdsgrupperClass",
+            "meta:typeId" : "urn:fk:typ:ErbjudnaDatamangdsgrupperClass:draft",
+            "fk:id" : "01a03dcc-a891-7e87-8c4a-d8d609e53267",
             "fk:version" : 1,
             "fk:namn" : "TestErbjudnaDatamängdsgrupper",
             "fk:beskrivning" : "Testbeskrivning för testande under tester",
             "fk:erbjudnaDatamangdsgrupper" : "FASTSTALLDA_DAGPENNINGAR_SFB"
           }
         } ],
-        "fk:tillhorErbjudnaDatamangdsgrupper" : [ {
-          "@id" : "meta:019f36bf-b418-74b1-a87d-a0ba9f371872",
-          "@type" : "fk:ErbjudnaDatamangdsgrupper",
-          "meta:typeId" : "urn:fk:typ:ErbjudnaDatamangdsgrupper:draft",
-          "fk:id" : "019f36bf-b418-74b1-a87d-a0ba9f371872",
+        "fk:tillhorErbjudnaDatamangdsgrupperClass" : [ {
+          "@id" : "meta:01a03dcc-a891-7e87-8c4a-d8d609e53267",
+          "@type" : "fk:ErbjudnaDatamangdsgrupperClass",
+          "meta:typeId" : "urn:fk:typ:ErbjudnaDatamangdsgrupperClass:draft",
+          "fk:id" : "01a03dcc-a891-7e87-8c4a-d8d609e53267",
           "fk:version" : 1,
           "fk:namn" : "TestErbjudnaDatamängdsgrupper",
           "fk:beskrivning" : "Testbeskrivning för testande under tester",
           "fk:erbjudnaDatamangdsgrupper" : "FASTSTALLDA_DAGPENNINGAR_SFB"
         } ],
         "fk:harBehorighetsroll" : [ {
-          "@id" : "meta:019f36bf-b417-7a8b-bb70-a00a1891a3d1",
+          "@id" : "meta:01a03dcc-a890-7491-90b6-2a7ae455ea7b",
           "@type" : "fk:Behorighetsroll",
           "meta:typeId" : "urn:fk:typ:Behorighetsroll:draft",
-          "fk:id" : "019f36bf-b417-7a8b-bb70-a00a1891a3d1",
+          "fk:id" : "01a03dcc-a890-7491-90b6-2a7ae455ea7b",
           "fk:version" : 1,
           "fk:namn" : "Testbehörighetsrollnamn",
           "fk:beskrivning" : "Testbehörighetsroll för testande under tester",
           "fk:behorighetsroller" : {
-            "@id" : "meta:019f36bf-b417-70bd-acd1-556a026098df",
+            "@id" : "meta:01a03dcc-a890-7dd1-b8c1-c9538ba35ec4",
             "@type" : "fk:Behorighetsroller",
             "meta:typeId" : "urn:fk:typ:Behorighetsroller:draft",
-            "fk:id" : "019f36bf-b417-70bd-acd1-556a026098df",
+            "fk:id" : "01a03dcc-a890-7dd1-b8c1-c9538ba35ec4",
             "fk:version" : 1,
             "fk:behorighetsrolltyp" : "SJP_HANDLAGGARE"
           },
           "fk:tillhorBehorighetsgrupp" : {
-            "@id" : "meta:019f36bf-b417-7f4c-bb73-90c5af2318dc",
+            "@id" : "meta:01a03dcc-a890-72bc-b28e-dcb770f1256d",
             "@type" : "fk:Behorighetsgrupper",
             "meta:typeId" : "urn:fk:typ:Behorighetsgrupper:draft",
-            "fk:id" : "019f36bf-b417-7f4c-bb73-90c5af2318dc",
+            "fk:id" : "01a03dcc-a890-72bc-b28e-dcb770f1256d",
             "fk:version" : 1,
             "fk:namn" : "Testbehörighetsgrupp",
             "fk:beskrivning" : "Testgrupp för testande under tester"
           }
         } ],
         "fk:tillhorBehorighetsgrupper" : [ {
-          "@id" : "meta:019f36bf-b417-7f4c-bb73-90c5af2318dc",
+          "@id" : "meta:01a03dcc-a890-72bc-b28e-dcb770f1256d",
           "@type" : "fk:Behorighetsgrupper",
           "meta:typeId" : "urn:fk:typ:Behorighetsgrupper:draft",
-          "fk:id" : "019f36bf-b417-7f4c-bb73-90c5af2318dc",
+          "fk:id" : "01a03dcc-a890-72bc-b28e-dcb770f1256d",
           "fk:version" : 1,
           "fk:namn" : "Testbehörighetsgrupp",
           "fk:beskrivning" : "Testgrupp för testande under tester"
         } ],
         "fk:avserOrganisationsenhet" : {
-          "@id" : "meta:019f36bf-b417-709c-993b-4d676d11258e",
+          "@id" : "meta:01a03dcc-a890-786b-afa6-bb808104f559",
           "@type" : "fk:Organisationsenhet",
           "meta:typeId" : "urn:fk:typ:Organisationsenhet:draft",
-          "fk:id" : "019f36bf-b417-709c-993b-4d676d11258e",
+          "fk:id" : "01a03dcc-a890-786b-afa6-bb808104f559",
           "fk:version" : 1,
           "fk:namn" : "Testenhet",
           "fk:kod" : "TE",
           "fk:tillhorOrganisation" : {
-            "@id" : "meta:019f36bf-b417-7e8f-9e60-fc43b4541ef1",
+            "@id" : "meta:01a03dcc-a890-7104-a719-04a4f5a7433e",
             "@type" : "fk:Organisation",
             "meta:typeId" : "urn:fk:typ:Organisation:draft",
-            "fk:id" : "019f36bf-b417-7e8f-9e60-fc43b4541ef1",
+            "fk:id" : "01a03dcc-a890-7104-a719-04a4f5a7433e",
             "fk:version" : 1,
             "fk:organisationsFormkod" : {
-              "@id" : "meta:019f36bf-b417-7af9-bc99-53b44d73e31e",
+              "@id" : "meta:01a03dcc-a890-70b8-b391-70c7e4ebaa79",
               "@type" : "fk:OrganisationsForm",
               "meta:typeId" : "urn:fk:typ:OrganisationsForm:draft",
-              "fk:id" : "019f36bf-b417-7af9-bc99-53b44d73e31e",
+              "fk:id" : "01a03dcc-a890-70b8-b391-70c7e4ebaa79",
               "fk:version" : 1,
               "fk:kod" : {
                 "@id" : "meta:https://data.sfa.se/fk/bolagsverket/organisations-formkoder/a-kassa",
@@ -3202,10 +3202,10 @@
               }
             },
             "fk:juridiskFormkod" : {
-              "@id" : "meta:019f36bf-b417-7f51-bbea-182984e124fa",
+              "@id" : "meta:01a03dcc-a890-783f-bf1c-ccde65b3055c",
               "@type" : "fk:JuridiskFormkod",
               "meta:typeId" : "urn:fk:typ:JuridiskFormkod:draft",
-              "fk:id" : "019f36bf-b417-7f51-bbea-182984e124fa",
+              "fk:id" : "01a03dcc-a890-783f-bf1c-ccde65b3055c",
               "fk:version" : 1,
               "fk:kod" : {
                 "@id" : "meta:https://data.sfa.se/fk/bolagsverket/juridiska-formkoder/aktiebolag-ovriga-49",
@@ -3218,10 +3218,10 @@
               }
             },
             "fk:organisationsIdentitetskod" : {
-              "@id" : "meta:019f36bf-b417-71f3-8958-4d5794e15eaf",
+              "@id" : "meta:01a03dcc-a890-7b22-8eb8-9121fecfab2a",
               "@type" : "fk:OrganisationsIdentitet",
               "meta:typeId" : "urn:fk:typ:OrganisationsIdentitet:draft",
-              "fk:id" : "019f36bf-b417-71f3-8958-4d5794e15eaf",
+              "fk:id" : "01a03dcc-a890-7b22-8eb8-9121fecfab2a",
               "fk:version" : 1,
               "fk:kod" : {
                 "@id" : "meta:https://data.sfa.se/fk/bolagsverket/organisationsidentitetskoder/organisationsnummer",
@@ -3237,47 +3237,47 @@
           }
         },
         "fk:harYrkesroll" : {
-          "@id" : "meta:019f36bf-b418-7f58-bc8d-58e32a389c84",
+          "@id" : "meta:01a03dcc-a891-7fb1-96d2-d3012c178d52",
           "@type" : "fk:Yrkesroll",
           "meta:typeId" : "urn:fk:typ:Yrkesroll:draft",
-          "fk:id" : "019f36bf-b418-7f58-bc8d-58e32a389c84",
+          "fk:id" : "01a03dcc-a891-7fb1-96d2-d3012c178d52",
           "fk:version" : 1,
           "fk:yrkesroll" : "HANDLAGGARE"
         },
         "fk:tillhorTeam" : [ {
-          "@id" : "meta:019f36bf-b417-74ff-98a3-4e0ed85c2bc0",
+          "@id" : "meta:01a03dcc-a890-7853-b78e-f240e3d58351",
           "@type" : "fk:Team",
           "meta:typeId" : "urn:fk:typ:Team:draft",
-          "fk:id" : "019f36bf-b417-74ff-98a3-4e0ed85c2bc0",
+          "fk:id" : "01a03dcc-a890-7853-b78e-f240e3d58351",
           "fk:version" : 1,
           "fk:namn" : "Testteam",
           "fk:teamtyp" : {
-            "@id" : "meta:019f36bf-b417-7de8-93f2-8b56d8616546",
+            "@id" : "meta:01a03dcc-a890-7764-b292-77af10978082",
             "@type" : "fk:Teamtyp",
             "meta:typeId" : "urn:fk:typ:Teamtyp:draft",
-            "fk:id" : "019f36bf-b417-7de8-93f2-8b56d8616546",
+            "fk:id" : "01a03dcc-a890-7764-b292-77af10978082",
             "fk:version" : 1,
             "fk:teamtyp" : "UTVECKLINGSTEAM"
           },
           "fk:tillhorOrganisationsenhet" : {
-            "@id" : "meta:019f36bf-b417-709c-993b-4d676d11258e",
+            "@id" : "meta:01a03dcc-a890-786b-afa6-bb808104f559",
             "@type" : "fk:Organisationsenhet",
             "meta:typeId" : "urn:fk:typ:Organisationsenhet:draft",
-            "fk:id" : "019f36bf-b417-709c-993b-4d676d11258e",
+            "fk:id" : "01a03dcc-a890-786b-afa6-bb808104f559",
             "fk:version" : 1,
             "fk:namn" : "Testenhet",
             "fk:kod" : "TE",
             "fk:tillhorOrganisation" : {
-              "@id" : "meta:019f36bf-b417-7e8f-9e60-fc43b4541ef1",
+              "@id" : "meta:01a03dcc-a890-7104-a719-04a4f5a7433e",
               "@type" : "fk:Organisation",
               "meta:typeId" : "urn:fk:typ:Organisation:draft",
-              "fk:id" : "019f36bf-b417-7e8f-9e60-fc43b4541ef1",
+              "fk:id" : "01a03dcc-a890-7104-a719-04a4f5a7433e",
               "fk:version" : 1,
               "fk:organisationsFormkod" : {
-                "@id" : "meta:019f36bf-b417-7af9-bc99-53b44d73e31e",
+                "@id" : "meta:01a03dcc-a890-70b8-b391-70c7e4ebaa79",
                 "@type" : "fk:OrganisationsForm",
                 "meta:typeId" : "urn:fk:typ:OrganisationsForm:draft",
-                "fk:id" : "019f36bf-b417-7af9-bc99-53b44d73e31e",
+                "fk:id" : "01a03dcc-a890-70b8-b391-70c7e4ebaa79",
                 "fk:version" : 1,
                 "fk:kod" : {
                   "@id" : "meta:https://data.sfa.se/fk/bolagsverket/organisations-formkoder/a-kassa",
@@ -3290,10 +3290,10 @@
                 }
               },
               "fk:juridiskFormkod" : {
-                "@id" : "meta:019f36bf-b417-7f51-bbea-182984e124fa",
+                "@id" : "meta:01a03dcc-a890-783f-bf1c-ccde65b3055c",
                 "@type" : "fk:JuridiskFormkod",
                 "meta:typeId" : "urn:fk:typ:JuridiskFormkod:draft",
-                "fk:id" : "019f36bf-b417-7f51-bbea-182984e124fa",
+                "fk:id" : "01a03dcc-a890-783f-bf1c-ccde65b3055c",
                 "fk:version" : 1,
                 "fk:kod" : {
                   "@id" : "meta:https://data.sfa.se/fk/bolagsverket/juridiska-formkoder/aktiebolag-ovriga-49",
@@ -3306,10 +3306,10 @@
                 }
               },
               "fk:organisationsIdentitetskod" : {
-                "@id" : "meta:019f36bf-b417-71f3-8958-4d5794e15eaf",
+                "@id" : "meta:01a03dcc-a890-7b22-8eb8-9121fecfab2a",
                 "@type" : "fk:OrganisationsIdentitet",
                 "meta:typeId" : "urn:fk:typ:OrganisationsIdentitet:draft",
-                "fk:id" : "019f36bf-b417-71f3-8958-4d5794e15eaf",
+                "fk:id" : "01a03dcc-a890-7b22-8eb8-9121fecfab2a",
                 "fk:version" : 1,
                 "fk:kod" : {
                   "@id" : "meta:https://data.sfa.se/fk/bolagsverket/organisationsidentitetskoder/organisationsnummer",
@@ -3324,87 +3324,87 @@
               }
             }
           },
-          "fk:kontaktAnvandare" : "019f36bf-b417-71db-8441-3c892c8ae707"
+          "fk:kontaktAnvandare" : "01a03dcc-a890-7618-973a-13c9b24f0df0"
         } ]
       },
       "fk:handlaggningsIDTyp" : {
-        "@id" : "meta:019f36bf-b415-71a7-b429-d42f102f8bf8",
+        "@id" : "meta:01a03dcc-a88e-73f3-950d-a90012e39655",
         "@type" : "fk:HandlaggningsIDTyp",
         "meta:typeId" : "urn:fk:typ:HandlaggningsIDTyp:draft",
-        "fk:id" : "019f36bf-b415-71a7-b429-d42f102f8bf8",
+        "fk:id" : "01a03dcc-a88e-73f3-950d-a90012e39655",
         "fk:version" : 5,
         "fk:handlaggningsIDTyper" : "AST_ARENDE"
       },
       "fk:handlaggningsIdVarde" : "AST_ARENDE",
-      "fk:skapadTS" : "2026-06-26T11:26:01.0141914+02:00",
-      "fk:avslutadTS" : "2026-07-06T11:26:01.0261945+02:00"
+      "fk:skapadTS" : "2026-08-16T13:20:17.8348868+02:00",
+      "fk:avslutadTS" : "2026-08-26T13:20:17.8474538+02:00"
     } ],
     "fk:avserBesvarAvBeslut" : {
-      "@id" : "meta:019f36bf-b415-7c69-aeb9-a879fc7b01c8",
+      "@id" : "meta:01a03dcc-a88f-75ae-bbec-f914006b9819",
       "@type" : "fk:Beslut",
       "meta:typeId" : "urn:fk:typ:Beslut:draft",
-      "fk:id" : "019f36bf-b415-7c69-aeb9-a879fc7b01c8",
+      "fk:id" : "01a03dcc-a88f-75ae-bbec-f914006b9819",
       "fk:version" : 1,
-      "fk:beslutsDatum" : "2026-07-06T11:26:00.9880681+02:00",
+      "fk:beslutsDatum" : "2026-08-26T13:20:17.8153035+02:00",
       "fk:beslutsfattare" : {
-        "@id" : "meta:019f36bf-b417-7312-a6a3-bb55821ae086",
+        "@id" : "meta:01a03dcc-a890-7845-8958-206f8d8f4228",
         "@type" : "fk:IDTyp",
         "meta:typeId" : "urn:fk:typ:IDTyp:draft",
-        "fk:id" : "019f36bf-b417-7312-a6a3-bb55821ae086",
+        "fk:id" : "01a03dcc-a890-7845-8958-206f8d8f4228",
         "fk:version" : 1,
         "fk:idTyp" : "KUNDID",
         "fk:varde" : "1942011014444",
         "fk:avserOrganisation" : null
       },
       "fk:beslutsrader" : [ {
-        "@id" : "meta:019f36bf-b415-74a0-9397-1d771b108861",
+        "@id" : "meta:01a03dcc-a88f-764f-b3a9-0aea9806ebd0",
         "@type" : "fk:Beslutsrad",
         "meta:typeId" : "urn:fk:typ:Beslutsrad:draft",
-        "fk:id" : "019f36bf-b415-74a0-9397-1d771b108861",
+        "fk:id" : "01a03dcc-a88f-764f-b3a9-0aea9806ebd0",
         "fk:version" : 1,
-        "fk:avserSakfragaStallningstaganden" : [ "019f36bf-b416-7ab6-b196-9a9d6f6b8c2b" ],
+        "fk:avserSakfragaStallningstaganden" : [ "01a03dcc-a88f-7b34-9ba3-cdea11648fc6" ],
         "fk:beslutstyp" : {
-          "@id" : "meta:019f36bf-b415-7e3c-b8c3-654cbdba6964",
+          "@id" : "meta:01a03dcc-a88e-7fa2-bfbf-533c40ded066",
           "@type" : "fk:Beslutstyp",
           "meta:typeId" : "urn:fk:typ:Beslutstyp:draft",
-          "fk:id" : "019f36bf-b415-7e3c-b8c3-654cbdba6964",
+          "fk:id" : "01a03dcc-a88e-7fa2-bfbf-533c40ded066",
           "fk:versionsbesluttyp" : "SLUTGILTIGT"
         },
         "fk:beslutsutfallstyp" : {
-          "@id" : "meta:019f36bf-b416-79eb-8ab9-07700065ca08",
+          "@id" : "meta:01a03dcc-a88f-7872-88e7-d628931f4280",
           "@type" : "fk:Beslutsutfallstyp",
           "meta:typeId" : "urn:fk:typ:Beslutsutfallstyp:draft",
-          "fk:id" : "019f36bf-b416-79eb-8ab9-07700065ca08",
+          "fk:id" : "01a03dcc-a88f-7872-88e7-d628931f4280",
           "fk:version" : 1,
           "fk:beslutsutfall" : "BEVILJAT"
         },
         "fk:avslutstyp" : {
-          "@id" : "meta:019f36bf-b416-74ca-9307-269ec44c2374",
+          "@id" : "meta:01a03dcc-a88f-79c7-8577-cc4aff4e011c",
           "@type" : "fk:Avslutstyp",
           "meta:typeId" : "urn:fk:typ:Avslutstyp:draft",
-          "fk:id" : "019f36bf-b416-74ca-9307-269ec44c2374",
+          "fk:id" : "01a03dcc-a88f-79c7-8577-cc4aff4e011c",
           "fk:version" : 1,
           "fk:avslutstyp" : "SAKFRAGA_PAPROVAD"
         }
       } ]
     },
     "fk:yrkandeStatus" : {
-      "@id" : "meta:019f36bf-b416-7146-ade5-9cbf351077eb",
+      "@id" : "meta:01a03dcc-a88f-71b7-8c96-8a7fbac0db53",
       "@type" : "fk:Yrkandestatus",
       "meta:typeId" : "urn:fk:typ:Yrkandestatus:draft",
-      "fk:id" : "019f36bf-b416-7146-ade5-9cbf351077eb",
+      "fk:id" : "01a03dcc-a88f-71b7-8c96-8a7fbac0db53",
       "fk:version" : 1,
       "fk:status" : "YRKAT"
     },
     "fk:avsikt" : {
-      "@id" : "meta:019f36bf-b416-7db5-bb4b-63e9f1522ac1",
+      "@id" : "meta:01a03dcc-a88f-74da-ac8b-94e4ecd1802e",
       "@type" : "fk:Avsiktstyp",
       "meta:typeId" : "urn:fk:typ:Avsiktstyp:draft",
-      "fk:id" : "019f36bf-b416-7db5-bb4b-63e9f1522ac1",
+      "fk:id" : "01a03dcc-a88f-74da-ac8b-94e4ecd1802e",
       "fk:version" : 1,
       "fk:avsiktstyp" : "NY"
     },
-    "fk:yrkandeDatum" : "2026-07-06T11:26:01.0106281+02:00",
+    "fk:yrkandeDatum" : "2026-08-26T13:20:17.8328756+02:00",
     "fk:avserIngang" : {
       "@id" : "meta:https://data.sfa.se/fk/fk-arende/ingangstyper/bsp",
       "@type" : "fk:Ingangstyper",
@@ -3467,7 +3467,7 @@
         }
       }
     },
-    "common:from" : "2026-07-06T11:26:01.0287131+02:00",
-    "common:tom" : "2026-07-07T11:26:01.0287131+02:00"
+    "common:from" : "2026-08-26T13:20:17.8494596+02:00",
+    "common:tom" : "2026-08-27T13:20:17.8494596+02:00"
   } ]
 }

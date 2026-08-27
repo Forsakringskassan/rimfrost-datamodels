@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.5.8
+
+- Datum: 2026-08-26
+- Branch: `feature/DST-245-justering-i-modellen-for-tjanstgoring-i-totalforsvaret`
+
+**Ändringar**
+- Uppdaterat objekt för Tjänstgöring för totalförsvarspliktiga
+  - Ändrat namn på referensdatamängerna och fälten i huduv-objektet
+  - Uppdaterat formatet på referens-data enums så att själva enumen innehåller id, version, namn och kod
+  - Lags till ny referensdatamängd för livscykelstatus
+
 ## 0.5.5
 
 - Datum: 2026-08-14
