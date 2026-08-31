@@ -5,7 +5,7 @@ import lombok.Getter;
 import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
 import se.fk.mimer.datamodel.organisation.Organisationsenhet;
-import se.fk.mimer.datamodel.person.FysiskPerson;
+import se.fk.mimer.datamodel.person.Persontyp;
 import se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret.TjanstgjoringITotalforsvaretLivscykelstatus;
 import se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret.TjanstgjoringITotalforsvaretOrdertyp;
 import se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret.TjanstgjoringITotalforsvaretPlikttyp;
@@ -24,7 +24,7 @@ public class TjanstgoringITotalforsvaret
 {
     private UUID id;
     private int version;
-    private FysiskPerson avserPerson;
+    private Persontyp avserPerson;
     private TjanstgoringITotalforsvaret ersatterTjanstgoringITotalforsvaret;
     private TjanstgjoringITotalforsvaretTjanstgoringstyp tjanstgoringstyp;
     private TjanstgjoringITotalforsvaretPlikttyp plikttyp;
@@ -37,7 +37,7 @@ public class TjanstgoringITotalforsvaret
     public TjanstgoringITotalforsvaret(
             UUID id,
             int version,
-            FysiskPerson avserPerson,
+            Persontyp avserPerson,
             TjanstgoringITotalforsvaret ersatterTjanstgoringITotalforsvaret,
             TjanstgjoringITotalforsvaretTjanstgoringstyp tjanstgoringstyp,
             TjanstgjoringITotalforsvaretPlikttyp plikttyp,

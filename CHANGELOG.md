@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.5.9
+
+- Datum: 2026-08-28
+- Branch: `feature/DST-62-koppla-objekt-mot-en-fysisk-person-eller-person-enbart-med-ett-kundid`
+
+**Ändringar**:
+- Ändrat `FysiskPerson` till `Persontyp` i objekt för Tjänstgöring för totalförsvarspliktiga
+- Påverkar enbart FTT
+
 ## 0.5.8
 
 - Datum: 2026-08-26
