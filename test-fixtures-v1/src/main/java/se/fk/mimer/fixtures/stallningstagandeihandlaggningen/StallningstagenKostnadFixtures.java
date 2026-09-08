@@ -1,8 +1,7 @@
 package se.fk.mimer.fixtures.stallningstagandeihandlaggningen;
 
-import se.fk.mimer.datamodel.referensdata.sakfraga.stallningstagande.BedomdKostnad;
+import se.fk.mimer.datamodel.referensdata.sakfraga.stallningstagande.StallningstagnaKostnadstyper;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenKostnad;
-import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagnaKostnadstyper;
 import se.fk.mimer.fixtures.PersonFixtures;
 import se.fk.mimer.fixtures.StallningstagandeFixtures;
 import se.fk.mimer.fixtures.regel.RegelFixtures;
@@ -19,28 +18,16 @@ public class StallningstagenKostnadFixtures
     {
     }
 
-    public static StallningstagnaKostnadstyper STALLNINGSTAGNA_KOSTNADSTYPER;
+    public static StallningstagnaKostnadstyper STALLNINGSTAGNA_KOSTNADSTYPER =
+            StallningstagnaKostnadstyper.FORSORJNINGSKOSTNAD;
     public static StallningstagenKostnad STALLNINGSTAGEN_KOSTNAD;
-
-    public static StallningstagnaKostnadstyper createStallningstagnaKostnadstyper()
-    {
-        if( STALLNINGSTAGNA_KOSTNADSTYPER == null )
-        {
-            STALLNINGSTAGNA_KOSTNADSTYPER = StallningstagnaKostnadstyper.builder()
-                    .id( CompleteFixtureIDValues.STALLNINGSTAGNAKOSTNADSTYPER_ID )
-                    .version( 1 )
-                    .bedomdKostnad( BedomdKostnad.FORSORJNINGSKOSTNAD )
-                    .build();
-        }
-        return STALLNINGSTAGNA_KOSTNADSTYPER;
-    }
 
     public static StallningstagenKostnad createStallningstagenKostnad()
     {
-        if ( STALLNINGSTAGEN_KOSTNAD == null )
+        if( STALLNINGSTAGEN_KOSTNAD == null )
         {
             STALLNINGSTAGEN_KOSTNAD = StallningstagenKostnad.builder()
-                    .bedomdIKostnadTyp( createStallningstagnaKostnadstyper() )
+                    .bedomdIKostnadTyp( STALLNINGSTAGNA_KOSTNADSTYPER )
                     .bedomdKonstnadBelopp( 1550.0 )
                     .bedomdKostnadDatum( TestValues.now().minusDays( 22 ) )
                     .bedomdKostnadFrom( TestValues.now().plusDays( 3 ) )

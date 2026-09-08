@@ -40,4 +40,4 @@ public enum Stallningstagandetyper
                 .findFirst()
                 .orElseThrow( () -> new MimerModelsException( "Inget värde för koden: " + kod ) );
     }
-    }
+}

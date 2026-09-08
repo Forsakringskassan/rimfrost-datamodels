@@ -1,22 +1,26 @@
-package se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret;
+package se.fk.mimer.datamodel.referensdata.sakfraga.stallningstagande;
 
 import com.fasterxml.jackson.annotation.JsonCreator;
 import com.fasterxml.jackson.annotation.JsonFormat;
 import com.fasterxml.jackson.annotation.JsonProperty;
+import lombok.Builder;
 import lombok.Getter;
+import lombok.Setter;
+import lombok.extern.jackson.Jacksonized;
 import se.fk.mimer.datamodel.exceptions.MimerModelsException;
 
 import java.util.Arrays;
+import java.util.Objects;
+import java.util.UUID;
 
 @Getter
 @JsonFormat( shape = JsonFormat.Shape.OBJECT )
-public enum TjanstgjoringITotalforsvaretLivscykelstatus
+public enum StallningstagnaKostnadstyper
 {
+    BOENDEKOSTNAD("https://data.sfa.se/fk/fk-arende/stallningstagnakostnadstyper/boendekostnad", 1, "Boendekostnad", "boendekostnad"),
+    FORSORJNINGSKOSTNAD("https://data.sfa.se/fk/fk-arende/stallningstagnakostnadstyper/forsorjningskostnad", 1, "Försörjningskostnad", "forsorjningskostnad");
 
-    AKTIV("https://data.sfa.se/fk/fk-arende/tjanstgoring-i-totalforsvaret/livscykelstatus/aktiv", 1, "Aktiv", "aktiv"),
-    ANNULLERAD("https://data.sfa.se/fk/fk-arende/tjanstgoring-i-totalforsvaret/livscykelstatus/annullerad", 1, "Annullerad", "annullerad");
-
-    TjanstgjoringITotalforsvaretLivscykelstatus( String id, int version, String namn, String kod )
+    StallningstagnaKostnadstyper( String id, int version, String namn, String kod )
     {
         this.id = id;
         this.version = version;
@@ -30,7 +34,7 @@ public enum TjanstgjoringITotalforsvaretLivscykelstatus
     private final String kod;
 
     @JsonCreator
-    public static TjanstgjoringITotalforsvaretLivscykelstatus fromKod( @JsonProperty( "kod" ) String kod )
+    public static StallningstagnaKostnadstyper fromKod( @JsonProperty( "kod" ) String kod )
     {
         return Arrays.stream( values() )
                 .filter( a -> a.kod.equals( kod ) )

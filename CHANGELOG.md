@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.6.0
+
+- Datum: 2026-09-08
+- Branch: `feature/DST-442-uppdatera-referensdata-stallningstagnainkomsttyper`
+
+**Ändringar**:
+
+- Uppdaterat referensdata ENUMs för `StallningstagenInkomsttyper` och `StallningstagenKostnadstyper` till att följa rätt format (med id, version, namn och kod).
+- Påverkar enbart de som jobbar med _Ställningstaganden_
+
+**Bugfix**
+- tjanstgjoring -> tjanstgoring
+
 ## 0.5.9
 
 - Datum: 2026-08-28

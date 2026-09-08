@@ -6,6 +6,7 @@ import lombok.experimental.SuperBuilder;
 import lombok.extern.jackson.Jacksonized;
 import se.fk.mimer.datamodel.Periodisering;
 import se.fk.mimer.datamodel.inkomst.Inkomst;
+import se.fk.mimer.datamodel.referensdata.sakfraga.stallningstagande.StallningstagnaInkomsttyper;
 
 import java.time.ZonedDateTime;
 import java.util.Collection;

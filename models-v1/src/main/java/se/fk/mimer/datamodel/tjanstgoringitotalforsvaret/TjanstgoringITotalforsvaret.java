@@ -6,10 +6,10 @@ import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
 import se.fk.mimer.datamodel.organisation.Organisationsenhet;
 import se.fk.mimer.datamodel.person.Persontyp;
-import se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret.TjanstgjoringITotalforsvaretLivscykelstatus;
-import se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret.TjanstgjoringITotalforsvaretOrdertyp;
-import se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret.TjanstgjoringITotalforsvaretPlikttyp;
-import se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret.TjanstgjoringITotalforsvaretTjanstgoringstyp;
+import se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret.TjanstgoringITotalforsvaretLivscykelstatus;
+import se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret.TjanstgoringITotalforsvaretOrdertyp;
+import se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret.TjanstgoringITotalforsvaretPlikttyp;
+import se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret.TjanstgoringITotalforsvaretTjanstgoringstyp;
 
 import java.time.ZonedDateTime;
 import java.util.Objects;
@@ -26,10 +26,10 @@ public class TjanstgoringITotalforsvaret
     private int version;
     private Persontyp avserPerson;
     private TjanstgoringITotalforsvaret ersatterTjanstgoringITotalforsvaret;
-    private TjanstgjoringITotalforsvaretTjanstgoringstyp tjanstgoringstyp;
-    private TjanstgjoringITotalforsvaretPlikttyp plikttyp;
-    private TjanstgjoringITotalforsvaretOrdertyp ordertyp;
-    private TjanstgjoringITotalforsvaretLivscykelstatus livscykelstatus;
+    private TjanstgoringITotalforsvaretTjanstgoringstyp tjanstgoringstyp;
+    private TjanstgoringITotalforsvaretPlikttyp plikttyp;
+    private TjanstgoringITotalforsvaretOrdertyp ordertyp;
+    private TjanstgoringITotalforsvaretLivscykelstatus livscykelstatus;
     private ZonedDateTime tjanstgoringFrom;
     private ZonedDateTime tjanstgoringTom;
     private Organisationsenhet avserOrganisationsenhet;
@@ -39,10 +39,10 @@ public class TjanstgoringITotalforsvaret
             int version,
             Persontyp avserPerson,
             TjanstgoringITotalforsvaret ersatterTjanstgoringITotalforsvaret,
-            TjanstgjoringITotalforsvaretTjanstgoringstyp tjanstgoringstyp,
-            TjanstgjoringITotalforsvaretPlikttyp plikttyp,
-            TjanstgjoringITotalforsvaretOrdertyp ordertyp,
-            TjanstgjoringITotalforsvaretLivscykelstatus livscykelstatus,
+            TjanstgoringITotalforsvaretTjanstgoringstyp tjanstgoringstyp,
+            TjanstgoringITotalforsvaretPlikttyp plikttyp,
+            TjanstgoringITotalforsvaretOrdertyp ordertyp,
+            TjanstgoringITotalforsvaretLivscykelstatus livscykelstatus,
             ZonedDateTime tjanstgoringFrom,
             ZonedDateTime tjanstgoringTom,
             Organisationsenhet avserOrganisationsenhet

@@ -73,10 +73,10 @@ import se.fk.mimer.datamodel.referensdata.organisation.Organisationsenheter;
 import se.fk.mimer.datamodel.referensdata.person.Foretradartyp;
 import se.fk.mimer.datamodel.referensdata.person.Funktionarstyp;
 import se.fk.mimer.datamodel.referensdata.sakfraga.stallningstagande.Stallningstagandetyper;
-import se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret.TjanstgjoringITotalforsvaretLivscykelstatus;
-import se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret.TjanstgjoringITotalforsvaretOrdertyp;
-import se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret.TjanstgjoringITotalforsvaretPlikttyp;
-import se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret.TjanstgjoringITotalforsvaretTjanstgoringstyp;
+import se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret.TjanstgoringITotalforsvaretLivscykelstatus;
+import se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret.TjanstgoringITotalforsvaretOrdertyp;
+import se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret.TjanstgoringITotalforsvaretPlikttyp;
+import se.fk.mimer.datamodel.referensdata.tjanstgoringitotalforsvaret.TjanstgoringITotalforsvaretTjanstgoringstyp;
 import se.fk.mimer.datamodel.regel.Lagrum;
 import se.fk.mimer.datamodel.regel.ParagrafArtikel;
 import se.fk.mimer.datamodel.regel.Punkt;
@@ -100,8 +100,8 @@ import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.Stalln
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenInkomst;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenKostnad;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner;
-import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagnaInkomsttyper;
-import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagnaKostnadstyper;
+import se.fk.mimer.datamodel.referensdata.sakfraga.stallningstagande.StallningstagnaInkomsttyper;
+import se.fk.mimer.datamodel.referensdata.sakfraga.stallningstagande.StallningstagnaKostnadstyper;
 import se.fk.mimer.datamodel.tjanstgoringitotalforsvaret.TjanstgoringITotalforsvaret;
 import se.fk.mimer.datamodel.yrkande.Avsiktstyp;
 import se.fk.mimer.datamodel.yrkande.Yrkande;
@@ -241,10 +241,10 @@ public final class CodecRegistries
                 StallningstagnaKostnadstyper.class,
                 SakfragaStallningstagande.class,
                 TjanstgoringITotalforsvaret.class,
-                TjanstgjoringITotalforsvaretLivscykelstatus.class,
-                TjanstgjoringITotalforsvaretOrdertyp.class,
-                TjanstgjoringITotalforsvaretPlikttyp.class,
-                TjanstgjoringITotalforsvaretTjanstgoringstyp.class,
+                TjanstgoringITotalforsvaretLivscykelstatus.class,
+                TjanstgoringITotalforsvaretOrdertyp.class,
+                TjanstgoringITotalforsvaretPlikttyp.class,
+                TjanstgoringITotalforsvaretTjanstgoringstyp.class,
                 Yrkande.class,
                 Avslutstyp.class,
                 Beslut.class,

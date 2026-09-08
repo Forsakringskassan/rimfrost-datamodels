@@ -1,8 +1,7 @@
 package se.fk.mimer.fixtures.stallningstagandeihandlaggningen;
 
-import se.fk.mimer.datamodel.referensdata.sakfraga.stallningstagande.BedomdInkomst;
+import se.fk.mimer.datamodel.referensdata.sakfraga.stallningstagande.StallningstagnaInkomsttyper;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenInkomst;
-import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagnaInkomsttyper;
 import se.fk.mimer.fixtures.PersonFixtures;
 import se.fk.mimer.fixtures.StallningstagandeFixtures;
 import se.fk.mimer.fixtures.inkomst.InkomstFixtures;
@@ -20,28 +19,16 @@ public class StallningstagenInkomstFixtures
     {
     }
 
-    public static StallningstagnaInkomsttyper STALLNINGSTAGNA_INKOMSTTYPER;
+    public static StallningstagnaInkomsttyper STALLNINGSTAGNA_INKOMSTTYPER =
+            StallningstagnaInkomsttyper.INKOMSTFORMAGA_FORE_SKATT;
     public static StallningstagenInkomst STALLNINGSTAGEN_INKOMST;
-
-    public static StallningstagnaInkomsttyper createInkomsttyp()
-    {
-        if( STALLNINGSTAGNA_INKOMSTTYPER == null )
-        {
-            STALLNINGSTAGNA_INKOMSTTYPER = StallningstagnaInkomsttyper.builder()
-                    .id( CompleteFixtureIDValues.STALLNINGSTAGNAINKOMSTTYPER_ID )
-                    .version( 1 )
-                    .bedomdInkomst( BedomdInkomst.HUSHALLSINKOMST )
-                    .build();
-        }
-        return STALLNINGSTAGNA_INKOMSTTYPER;
-    }
 
     public static StallningstagenInkomst createInkomst()
     {
         if( STALLNINGSTAGEN_INKOMST == null )
         {
             STALLNINGSTAGEN_INKOMST = StallningstagenInkomst.builder()
-                    .bedomdInkomstTyp( createInkomsttyp() )
+                    .bedomdInkomstTyp( STALLNINGSTAGNA_INKOMSTTYPER )
                     .bedomdInkomstBelopp( 1600.0 )
                     .bedomdInkomstDatum( TestValues.now().minusDays( 6 ) )
                     .bedomdInkomstFrom( TestValues.now().minusDays( 1 ) )

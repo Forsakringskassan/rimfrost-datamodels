@@ -10,12 +10,12 @@ import java.util.Arrays;
 
 @Getter
 @JsonFormat( shape = JsonFormat.Shape.OBJECT )
-public enum TjanstgjoringITotalforsvaretPlikttyp
+public enum TjanstgoringITotalforsvaretPlikttyp
 {
     MILITAR("https://data.sfa.se/fk/fk-arende/tjanstgoring-i-totalforsvaret/plikttyper/militar", 1, "Militär", "militar"),
     CIVIL(  "https://data.sfa.se/fk/fk-arende/tjanstgoring-i-totalforsvaret/plikttyper/civil", 1, "Civil", "civil");
 
-    TjanstgjoringITotalforsvaretPlikttyp( String id, int version, String namn, String kod )
+    TjanstgoringITotalforsvaretPlikttyp( String id, int version, String namn, String kod )
     {
         this.id = id;
         this.version = version;
@@ -29,7 +29,7 @@ public enum TjanstgjoringITotalforsvaretPlikttyp
     private final String kod;
 
     @JsonCreator
-    public static TjanstgjoringITotalforsvaretPlikttyp fromKod( @JsonProperty( "kod" ) String kod )
+    public static TjanstgoringITotalforsvaretPlikttyp fromKod( @JsonProperty( "kod" ) String kod )
     {
         return Arrays.stream( values() )
                 .filter( a -> a.kod.equals( kod ) )
