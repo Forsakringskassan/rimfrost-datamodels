@@ -4,10 +4,11 @@ import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
+import se.fk.mimer.datamodel.referensdata.anvandare.ErbjudnaDatamangder;
 
+import java.util.Objects;
 import java.util.Optional;
 import java.util.UUID;
-import java.util.Objects;
 
 @Jacksonized
 @Getter
@@ -19,31 +20,32 @@ public class ErbjudnaDatamangderClass
     private int version;
     private String namn;
     private String beskrivning;
-    private se.fk.mimer.datamodel.referensdata.anvandare.ErbjudnaDatamangder erbjudnaDatamangder;
+    private ErbjudnaDatamangder erbjudnaDatamangder;
     private ErbjudnaDatamangdsgrupperClass tillhorErbjudanDatamangdsgrupp;
 
     public Optional<ErbjudnaDatamangdsgrupperClass> getTillhorErbjudanDatamangdsgrupp()
     {
         return Optional.ofNullable( tillhorErbjudanDatamangdsgrupp );
     }
+
     public ErbjudnaDatamangderClass
-            (UUID id, int version, String namn, String beskrivning,
-             se.fk.mimer.datamodel.referensdata.anvandare.ErbjudnaDatamangder erbjudnaDatamangder,
-             ErbjudnaDatamangdsgrupperClass tillhorErbjudanDatamangdsgrupp)
+            ( UUID id, int version, String namn, String beskrivning,
+              ErbjudnaDatamangder erbjudnaDatamangder,
+              ErbjudnaDatamangdsgrupperClass tillhorErbjudanDatamangdsgrupp )
     {
-        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.id = Objects.requireNonNull( id, "id can't be null" );
         this.version = version;
-        this.namn = Objects.requireNonNull(namn, "namn can't be null");
-        if(namn.isBlank())
+        this.namn = Objects.requireNonNull( namn, "namn can't be null" );
+        if( namn.isBlank() )
         {
-            throw new IllegalArgumentException("namn can't be blank");
+            throw new IllegalArgumentException( "namn can't be blank" );
         }
-        this.beskrivning = Objects.requireNonNull(beskrivning, "beskrivning can't be null");
-        if(beskrivning.isBlank())
+        this.beskrivning = Objects.requireNonNull( beskrivning, "beskrivning can't be null" );
+        if( beskrivning.isBlank() )
         {
-            throw new IllegalArgumentException("beskrivning can't be blank");
+            throw new IllegalArgumentException( "beskrivning can't be blank" );
         }
-        this.erbjudnaDatamangder = Objects.requireNonNull(erbjudnaDatamangder, "erbjudnaDatamangder can't be null");
+        this.erbjudnaDatamangder = Objects.requireNonNull( erbjudnaDatamangder, "erbjudnaDatamangder can't be null" );
         this.tillhorErbjudanDatamangdsgrupp = tillhorErbjudanDatamangdsgrupp;
     }
 }

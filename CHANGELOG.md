@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.6.1
+
+- Datum: 2026-09-09
+- Branch: `feature/fix-codec-registration`
+
+**Bugfix**:
+- Lagt till `ErbjudnaDatamangder.class` och `ErbjudnaDatamangdsgrupper.class` i [CodecRegistries.java](codec-v1/src/main/java/se/fk/mimer/codec/registry/CodecRegistries.java)
+
 ## 0.6.0
 
 - Datum: 2026-09-08

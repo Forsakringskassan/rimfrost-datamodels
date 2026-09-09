@@ -54,6 +54,8 @@ import se.fk.mimer.datamodel.person.adress.Folkbokforingsadress;
 import se.fk.mimer.datamodel.produkt.Produkt;
 import se.fk.mimer.datamodel.produkt.ingang.Ingang;
 import se.fk.mimer.datamodel.produkt.sakfraga.Sakfragetyp;
+import se.fk.mimer.datamodel.referensdata.anvandare.ErbjudnaDatamangder;
+import se.fk.mimer.datamodel.referensdata.anvandare.ErbjudnaDatamangdsgrupper;
 import se.fk.mimer.datamodel.referensdata.forman.Ingangstyper;
 import se.fk.mimer.datamodel.referensdata.forman.Produkttyper;
 import se.fk.mimer.datamodel.referensdata.forman.Sakfragetyper;
@@ -170,6 +172,8 @@ public final class CodecRegistries
                 Anvandare.class,
                 ErbjudnaDatamangdsgrupperClass.class,
                 ErbjudnaDatamangderClass.class,
+                ErbjudnaDatamangder.class,
+                ErbjudnaDatamangdsgrupper.class,
                 Team.class,
                 Teamtyp.class,
                 Behorighetsgrupper.class,

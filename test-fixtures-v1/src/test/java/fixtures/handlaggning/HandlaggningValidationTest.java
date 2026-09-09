@@ -8,7 +8,12 @@ import jakarta.validation.ValidatorFactory;
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
+import se.fk.mimer.codec.api.Codec;
+import se.fk.mimer.codec.api.EncodeRequest;
+import se.fk.mimer.codec.api.MimerCodecFactory;
+import se.fk.mimer.datamodel.dto.Dataleverans;
 import se.fk.mimer.datamodel.handlaggning.Handlaggning;
+import se.fk.mimer.fixtures.MetadataFixtures;
 import se.fk.mimer.fixtures.handlaggning.HandlaggningFixtures;
 import testUtils.ObjectMapperProducer;
 
@@ -55,6 +60,28 @@ public class HandlaggningValidationTest
         assertDoesNotThrow( () -> mapper.readValue( handlaggningJson, Handlaggning.class ) );
         Handlaggning deserializedHandlaggning = mapper.readValue( handlaggningJson, Handlaggning.class );
         assertEquals( handlaggning.getId(), deserializedHandlaggning.getId() );
+    }
+
+    @Test
+    void complete_handlaggning_can_be_decoded()
+    {
+        //If this test fails - it might mean that the class it failed on is not registered on CodecRegistries.java
+        Codec codec = MimerCodecFactory.create().getCodec();
+
+        Handlaggning handlaggning = HandlaggningFixtures.createHandlaggning();
+
+        Dataleverans encoded = assertDoesNotThrow(
+                () ->
+                        codec.encode(
+                                EncodeRequest.builder()
+                                        .data( handlaggning )
+                                        .rawData( handlaggning )
+                                        .metadata( MetadataFixtures.METADATA )
+                                        .build()
+                        )
+        );
+
+        assertDoesNotThrow( ()-> codec.decodeHandlaggning( encoded ) );
     }
 
 }
