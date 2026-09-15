@@ -2151,7 +2151,7 @@
           }
         }
       },
-      "harErbjudnaDatamangderClass" : [ {
+      "harErbjudnaDatamangder" : [ {
         "id" : "01a08671-4b69-7090-854b-fb376e7a2c32",
         "version" : 1,
         "namn" : "TestErbjudnaDatamängder",
@@ -2165,7 +2165,7 @@
           "erbjudnaDatamangdsgrupper" : "FASTSTALLDA_DAGPENNINGAR_SFB"
         }
       } ],
-      "tillhorErbjudnaDatamangdsgrupperClass" : [ {
+      "tillhorErbjudnaDatamangdsgrupper" : [ {
         "id" : "01a08671-4b69-756d-95d8-2c9c7f0ab4be",
         "version" : 1,
         "namn" : "TestErbjudnaDatamängdsgrupper",

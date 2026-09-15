@@ -3101,7 +3101,7 @@
           }
         }
       },
-      "fk:harErbjudnaDatamangderClass" : [ {
+      "fk:harErbjudnaDatamangder" : [ {
         "@id" : "meta:01a08671-4b69-7090-854b-fb376e7a2c32",
         "@type" : "fk:ErbjudnaDatamangderClass",
         "meta:typeId" : "urn:fk:typ:ErbjudnaDatamangderClass:draft",
@@ -3121,7 +3121,7 @@
           "fk:erbjudnaDatamangdsgrupper" : "FASTSTALLDA_DAGPENNINGAR_SFB"
         }
       } ],
-      "fk:tillhorErbjudnaDatamangdsgrupperClass" : [ {
+      "fk:tillhorErbjudnaDatamangdsgrupper" : [ {
         "@id" : "meta:01a08671-4b69-756d-95d8-2c9c7f0ab4be",
         "@type" : "fk:ErbjudnaDatamangdsgrupperClass",
         "meta:typeId" : "urn:fk:typ:ErbjudnaDatamangdsgrupperClass:draft",
