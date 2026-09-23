@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.6.3
+
+- Datum: 2026-09-23
+- Branch: `feature/DST-538-nsp-ingangstyp`
+
+**Ändringar**
+- Se `0.5.10`
+
+## 0.6.2
+
+- Datum: ?
+- Branch: ?
+
+**Ändringar**
+?
+
 ## 0.6.1
 
 - Datum: 2026-09-09
@@ -20,6 +36,22 @@
 
 **Bugfix**
 - tjanstgjoring -> tjanstgoring
+
+## 0.5.11
+
+- Datum: 2026-09-23
+- Branch: `feature/DST-538-nsp-ingangstyp-fix-produkttyp`
+
+**Ändringar**:
+- Sakfrågetypen `NARSTAENDEPENNING` pekar nu på produkttypen `NARSTAENDEPENNING`
+
+## 0.5.10
+
+- Datum: 2026-09-23
+- Branch: `feature/DST-538-nsp-ingangstyp`
+
+**Ändringar**:
+- Lagt till ingångstyp och produkttyp för närståendepenning samt pekat om sakfrågetypen för närståendepenning från ansökan-om-sjukpenning till ansökan-om-närståendepenning
 
 ## 0.5.9
 

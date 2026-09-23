@@ -29,6 +29,8 @@ public enum Produkttyper
             "foraldrapenning", Organisationsenheter.FORSAKRINGSKASSAN ),
     UNDERHALLSSTOD( "https://data.sfa.se/fk/fk-arende/produkttyper/underhallsstod", 1, "Underhållsstöd",
             "underhallsstod", Organisationsenheter.FORSAKRINGSKASSAN ),
+    NARSTAENDEPENNING( "https://data.sfa.se/fk/fk-arende/produkttyper/narstaendepenning", 1, "Närståendepenning",
+            "narstaendepenning", Organisationsenheter.FORSAKRINGSKASSAN ),
     GEMENSAM( "https://data.sfa.se/fk/fk-arende/produkttyper/gemensam", 1, "Gemensam produkt", "gemensam",
             Organisationsenheter.FORSAKRINGSKASSAN );
 

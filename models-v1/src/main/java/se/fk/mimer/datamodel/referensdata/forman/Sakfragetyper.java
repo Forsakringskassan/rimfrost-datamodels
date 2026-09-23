@@ -64,7 +64,7 @@ public enum Sakfragetyper
             "/merkostnadsersattning-med-garantiniva", 1, "Merkostnadsersättning med garantinivå",
             "merkostnadsersattning-med-garantiniva", Produkttyper.GEMENSAM, Ingangstyper.ANSOKA_OM_KOSTNADSERSATTNING ),
     NARSTAENDEPENNING( "https://data.sfa.se/fk/fk-arende/sakfragetyper/narstaendepenning", 1, "Närst" +
-            "åendepenning", "narstaendepenning", Produkttyper.GEMENSAM, Ingangstyper.ANSOKA_OM_SJUKPENNING ),
+            "åendepenning", "narstaendepenning", Produkttyper.NARSTAENDEPENNING, Ingangstyper.ANSOKA_OM_NARSTAENDEPENNING ),
     OMVARDNADSBIDRAG( "https://data.sfa.se/fk/fk-arende/sakfragetyper/omvardnadsbidrag", 1, "Omv" +
             "årdnadsbidrag", "omvardnadsbidrag", Produkttyper.GEMENSAM, Ingangstyper.ANSOKA_OM_SJUKPENNING ),
     FERIEOMVARDNADSBIDRAG( "https://data.sfa.se/fk/fk-arende/sakfragetyper/ferieomvardnadsbidrag", 1,
