@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.6.4
+
+- Datum: 2026-09-25
+- Branch: `feature/bugfix-nsp-ingangstyp-throws-errors`
+
+**Ändringar**
+- Changelog uppdateringar för fixar
+
 ## 0.6.3
 
 - Datum: 2026-09-23
@@ -36,6 +44,14 @@
 
 **Bugfix**
 - tjanstgjoring -> tjanstgoring
+
+## 0.5.12
+
+- Datum: 2026-09-25
+- Branch: `feature/bugfix-nsp-ingangstyp-throws-errors`
+
+**Ändringar**
+- Revertat ändringar mellan `0.5.4` och `0.5.10` för att det ska fungera i QA och prod
 
 ## 0.5.11
 
@@ -80,6 +96,7 @@
 
 **Ändringar**
 - Legacy flödets Utforare-klass har fått ett nytt fält som UFR behövde.
+
 
 ## 0.5.4
 

@@ -21,15 +21,15 @@ public enum Ingangstyper
             "-sjukpenning", 1, "Ansöka om förebyggande sjukpenning", "ansoka-om-forebyggande-sjukpenning",
             Produkttyper.SJUKPENNING ),
 
-    //NSP
-    ANSOKA_OM_NARSTAENDEPENNING( "https://data.sfa.se/fk/fk-arende/ingangstyper/ansoka-om-narstaendepenning", 1, "Ansöka om " +
-            "närståendepenning", "ansoka-om-narstaendepenning", Produkttyper.NARSTAENDEPENNING ),
-
     // FP
     ANSOKA_OM_FORALDRAPENNING( "https://data.sfa.se/fk/fk-arende/ingangstyper/ansoka-om-foraldrapenning", 1, "Ansöka " +
             "om föräldrapenning", "ansoka-om-foraldrapenning", Produkttyper.FORALDRAPENNING ),
     GE_BORT_DAGAR( "https://data.sfa.se/fk/fk-arende/ingangstyper/ge-bort-dagar", 1, "Ge bort dagar", "ge-bort-dagar"
             , Produkttyper.FORALDRAPENNING ),
+
+    //NSP
+    ANSOKA_OM_NARSTAENDEPENNING( "https://data.sfa.se/fk/fk-arende/ingangstyper/ansoka-om-narstaendepenning", 1, "Ansöka om " +
+            "närståendepenning", "ansoka-om-narstaendepenning", Produkttyper.NARSTAENDEPENNING ),
 
     // BSP
     BIDRAGSSPARR( "https://data.sfa.se/fk/fk-arende/ingangstyper/bsp", 1, "Bidragsspärr", "bsp",
