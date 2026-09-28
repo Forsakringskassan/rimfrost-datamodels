@@ -4,7 +4,7 @@ import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
-import se.fk.mimer.datamodel.referensdata.anvandare.ErbjudnaDatamangder;
+import se.fk.mimer.datamodel.referensdata.anvandare.ErbjudnaDatamangderEnum;
 
 import java.util.Objects;
 import java.util.Optional;
@@ -20,7 +20,7 @@ public class ErbjudnaDatamangderClass
     private int version;
     private String namn;
     private String beskrivning;
-    private ErbjudnaDatamangder erbjudnaDatamangder;
+    private ErbjudnaDatamangderEnum erbjudnaDatamangderEnum;
     private ErbjudnaDatamangdsgrupperClass tillhorErbjudanDatamangdsgrupp;
 
     public Optional<ErbjudnaDatamangdsgrupperClass> getTillhorErbjudanDatamangdsgrupp()
@@ -30,7 +30,7 @@ public class ErbjudnaDatamangderClass
 
     public ErbjudnaDatamangderClass
             ( UUID id, int version, String namn, String beskrivning,
-              ErbjudnaDatamangder erbjudnaDatamangder,
+              ErbjudnaDatamangderEnum erbjudnaDatamangderEnum,
               ErbjudnaDatamangdsgrupperClass tillhorErbjudanDatamangdsgrupp )
     {
         this.id = Objects.requireNonNull( id, "id can't be null" );
@@ -45,7 +45,7 @@ public class ErbjudnaDatamangderClass
         {
             throw new IllegalArgumentException( "beskrivning can't be blank" );
         }
-        this.erbjudnaDatamangder = Objects.requireNonNull( erbjudnaDatamangder, "erbjudnaDatamangder can't be null" );
+        this.erbjudnaDatamangderEnum = Objects.requireNonNull( erbjudnaDatamangderEnum, "erbjudnaDatamangder can't be null" );
         this.tillhorErbjudanDatamangdsgrupp = tillhorErbjudanDatamangdsgrupp;
     }
 }

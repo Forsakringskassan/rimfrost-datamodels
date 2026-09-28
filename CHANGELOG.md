@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.6.5
+
+- Datum: 2026-09-28
+- Branch: `feature/DST-582-fixa-mappning-via-objectmapper-i-models`
+
+**Ändringar**
+- Ändrat namn på ErbjudnaDatamangder och ErbjudnaDatamangdsgrupper till ErbjudnaDatamangderEnum och ErbjudnaDatamnangdsgrupperEnum.
+
 ## 0.6.4
 
 - Datum: 2026-09-25

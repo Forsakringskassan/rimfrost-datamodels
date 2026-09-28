@@ -1,6 +1,6 @@
 package se.fk.mimer.datamodel.referensdata.anvandare;
 
-public enum ErbjudnaDatamangder
+public enum ErbjudnaDatamangderEnum
 {
     FASTSTALLD_SJUKPENNING,
     YRKAD_SJUKPENNING,

@@ -5,6 +5,8 @@ import se.fk.mimer.datamodel.anvandare.ErbjudnaDatamangderClass;
 import se.fk.mimer.datamodel.anvandare.ErbjudnaDatamangdsgrupperClass;
 import se.fk.mimer.datamodel.anvandare.Team;
 import se.fk.mimer.datamodel.anvandare.Teamtyp;
+import se.fk.mimer.datamodel.referensdata.anvandare.ErbjudnaDatamangderEnum;
+import se.fk.mimer.datamodel.referensdata.anvandare.ErbjudnaDatamangdsgrupperEnum;
 import se.fk.mimer.fixtures.utils.CompleteFixtureIDValues;
 import se.fk.mimer.datamodel.referensdata.anvandare.Teamtyper;
 
@@ -60,7 +62,7 @@ public class AnvandareFixtures
                     .version( 1 )
                     .namn( "TestErbjudnaDatamängdsgrupper" )
                     .beskrivning( "Testbeskrivning för testande under tester" )
-                    .erbjudnaDatamangdsgrupper( se.fk.mimer.datamodel.referensdata.anvandare.ErbjudnaDatamangdsgrupper.FASTSTALLDA_DAGPENNINGAR_SFB )
+                    .erbjudnaDatamangdsgrupperEnum( ErbjudnaDatamangdsgrupperEnum.FASTSTALLDA_DAGPENNINGAR_SFB )
                     .build();
         }
         return ERBJUDNA_DATAMANGDSGRUPPER;
@@ -75,7 +77,7 @@ public class AnvandareFixtures
                     .version( 1 )
                     .namn( "TestErbjudnaDatamängder" )
                     .beskrivning( "Testbeskrivning för testande under tester" )
-                    .erbjudnaDatamangder( se.fk.mimer.datamodel.referensdata.anvandare.ErbjudnaDatamangder.FASTSTALLD_SJUKPENNING )
+                    .erbjudnaDatamangderEnum( ErbjudnaDatamangderEnum.FASTSTALLD_SJUKPENNING )
                     .tillhorErbjudanDatamangdsgrupp( createErbjudnaDatamangdsgrupper() )
                     .build();
         }
