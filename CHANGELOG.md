@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.0.1
+
+- Datum: 2026-10-01
+- Branch: `feature/DST-516-skapa-v2-modul-av-models-codec-och-fixtures`
+
+**Ändringar**
+- Bumpar upp version för att få pipeline complain steget att sluta complaina på en version som inte existerar?
+
+## 1.0.0
+
+- Datum: 2026-10-01
+- Branch: `feature/DST-516-skapa-v2-modul-av-models-codec-och-fixtures`
+
+**Nytt**
+- V2 moduler av Models, Codec och Fixtures.
+
+**Ändringar**
+- Major version 1.0.0
+
 ## 0.6.5
 
 - Datum: 2026-09-28

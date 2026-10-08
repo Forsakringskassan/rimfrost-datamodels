@@ -1,11 +1,10 @@
-
 subprojects {
     apply plugin: 'java-library'
     apply plugin: 'jacoco'
+
     dependencies {
         testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
     }
-
 
     java {
         withJavadocJar()
@@ -70,5 +69,11 @@ subprojects {
             html.required.set(false)
         }
     }
-
 }
+
+tasks.register( "printSubprojectPaths" )
+        {
+            doLast{
+                subprojects.forEach { println(it.path + " is on version: " + it.version) }
+            }
+        }

@@ -10,6 +10,7 @@ import se.fk.mimer.datamodel.person.Persontyp;
 import se.fk.mimer.datamodel.referensdata.forman.Ingangstyper;
 import se.fk.mimer.datamodel.referensdata.yrkande.YrkanderollTyper;
 import se.fk.mimer.datamodel.sakfragastallningstagande.SakfragaStallningstagande;
+import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.medanknytningtillformaner.bidragssparr.Bidragssparr;
 import se.fk.mimer.datamodel.yrkande.beslut.Beslut;
 import se.fk.mimer.datamodel.yrkande.roller.RollIYrkande;
 

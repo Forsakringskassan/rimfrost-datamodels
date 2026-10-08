@@ -1,0 +1,47 @@
+plugins {
+    id 'maven-publish'
+}
+
+jar {
+    manifest {
+        attributes 'Implementation-Version': project.version.toString()
+    }
+}
+
+dependencies {
+    implementation(project(":models-v2"))
+    testImplementation(project(":test-fixtures-v2"))
+
+    implementation libs.jackson.jdk8
+    implementation libs.hibernate.validator
+    runtimeOnly libs.glassfish.expressly
+    compileOnly libs.lombok
+    annotationProcessor( libs.lombok )
+    testImplementation libs.junit.jupiter
+}
+
+tasks.test {
+    systemProperty("codec.debugJson", System.getProperty( "codec.debugJson", "false" ))
+    testLogging { showStandardStreams = true }
+}
+
+publishing {
+    publications {
+        codec(MavenPublication) {
+            groupId = group+".codecs"
+            artifactId = 'codec-v2'
+            version = version
+            from components.java
+        }
+    }
+
+    repositories {
+        maven {
+            url = uploadURLReleases
+            credentials {
+                username = uploadUser
+                password = uploadPassword
+            }
+        }
+    }
+}

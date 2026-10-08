@@ -2,7 +2,7 @@ plugins {
     alias libs.plugins.jandex
 
     // Adds the 'publish' task which is used to push to java.repo
-//    id 'maven-publish'
+    id 'maven-publish'
 }
 
 jar {
@@ -35,6 +35,27 @@ dependencies {
 }
 
 // Utkommenterad då vi mest troligen inte kommer behöva denna något mer, men den är kvar ifall det blir en akut-rättning
+publishing {
+    publications {
+        model(MavenPublication) {
+            groupId = group+".models"
+            artifactId = 'models-legacy'
+            version = version
+            from components.java
+        }
+    }
+
+    repositories {
+        maven {
+            url = uploadURLReleases
+            credentials {
+                username = uploadUser
+                password = uploadPassword
+            }
+        }
+    }
+}
+
 //version = providers.gradleProperty( 'artifact.legacy.version' ).get()
 //publishing {
 //    publications {
