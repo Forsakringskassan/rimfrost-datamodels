@@ -1,7 +1,6 @@
 package se.fk.mimer.producermodels;
 
 import com.fasterxml.jackson.databind.annotation.JsonDeserialize;
-import jakarta.validation.constraints.NotNull;
 import lombok.Builder;
 import lombok.EqualsAndHashCode;
 import lombok.Getter;
@@ -29,19 +28,29 @@ public class Utforare extends ProduceratResultat {
     @JsonDeserialize(using = KontouppgiftDeserializer.class )
     private List<Kontouppgift> betaltjanstkonto;
 
-    @NotNull( message = "The value for punkt has to be 1, 2, 3 or 4.")
-    private int punkt;
+    private int kategori;
 
     @Builder
-    public Utforare( UUID id, UUID faststallsForKundbehov, int version, String avserPerson, Period period, String typ, String status, List<Kontouppgift> utforarkonto, List<Kontouppgift> betaltjanstkonto, int punkt )
+    public Utforare(
+            UUID id,
+            UUID faststallsForKundbehov,
+            int version,
+            String avserPerson,
+            Period period,
+            String typ,
+            String status,
+            List<Kontouppgift> utforarkonto,
+            List<Kontouppgift> betaltjanstkonto,
+            int kategori )
     {
         super( id, faststallsForKundbehov, version, avserPerson, period, typ, status );
         this.utforarkonto = Optional.ofNullable( utforarkonto ).orElse( Collections.emptyList() );
         this.betaltjanstkonto = Optional.ofNullable( betaltjanstkonto ).orElse( Collections.emptyList() );
-        if( punkt < 1 || punkt > 4)
+        if( kategori < 1 || kategori > 4 )
         {
-            throw new MimerException( "Punkt in Utforare cannot be any other value than 1, 2, 3 or 4." );
+            throw new MimerException( "Kategori in Utforare cannot be any other value than 1, 2, 3 or 4." );
         }
-        this.punkt = punkt;
+
+        this.kategori = kategori;
     }
 }

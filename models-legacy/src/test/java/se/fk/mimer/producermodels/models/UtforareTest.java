@@ -10,12 +10,16 @@ import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.Arguments;
 import org.junit.jupiter.params.provider.MethodSource;
+import org.junit.jupiter.params.provider.ValueSource;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 import se.fk.mimer.producermodels.DataObject;
 import se.fk.mimer.producermodels.Kontouppgift;
 import se.fk.mimer.producermodels.Period;
 import se.fk.mimer.producermodels.Utforare;
 import se.fk.mimer.producermodels.utils.ObjectMapperProducer;
 import se.fk.mimer.producermodels.utils.TestdataUtil;
+import se.fk.rdl.utils.errorhandling.exceptions.MimerException;
 
 import java.time.ZoneId;
 import java.time.ZonedDateTime;
@@ -28,6 +32,8 @@ import java.util.stream.Stream;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertInstanceOf;
 import static se.fk.mimer.producermodels.utils.TestCDIUtility.inject;
+import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 
 class UtforareTest
 {
@@ -51,6 +57,109 @@ class UtforareTest
         String data = TestdataUtil.readResourceFile( "dataobjects/utforare.json" );
         DataObject dataObject = mapper.readValue( data, Utforare.class );
         assertInstanceOf( Utforare.class, dataObject );
+        Utforare utforare = (Utforare) dataObject;
+        assertEquals( 1, utforare.getKategori() );
+    }
+
+
+    @Test
+    void historicalUtforareWithoutKategoriGetsZero() throws JsonProcessingException
+    {
+        String data = """
+            {
+              "@type": "Utforare",
+              "avserPerson": "194201014242",
+              "faststallsForKundbehov": "0197f8b5-12c4-7e9f-a3d0-4f5628b7d2c3",
+              "id": "01a2c395-ff3e-7d12-8ab9-7e5dc1f47e90",
+              "version": 1
+            }
+            """;
+
+        Utforare utforare = mapper.readValue( data, Utforare.class );
+
+        assertEquals( 0, utforare.getKategori() );
+    }
+
+    @Test
+    void utforareWithKategoriIsDeserialized() throws JsonProcessingException
+    {
+        String data = """
+            {
+              "@type": "Utforare",
+              "avserPerson": "194201014242",
+              "faststallsForKundbehov": "0197f8b5-12c4-7e9f-a3d0-4f5628b7d2c3",
+              "id": "01a2c395-ff3e-7d12-8ab9-7e5dc1f47e90",
+              "version": 1,
+              "kategori": 3
+            }
+            """;
+
+        Utforare utforare = mapper.readValue( data, Utforare.class );
+
+        assertEquals( 3, utforare.getKategori() );
+    }
+
+    @Test
+    void utforareIsSerializedWithKategori() throws JsonProcessingException
+    {
+        Utforare utforare = new Utforare(
+                UUID.randomUUID(),
+                UUID.randomUUID(),
+                1,
+                "avserPerson",
+                null,
+                null,
+                null,
+                null,
+                null,
+                3
+        );
+
+        String json = mapper.writeValueAsString( utforare );
+
+        assertTrue( json.contains( "\"kategori\":3" ) );
+        assertFalse( json.contains( "\"punkt\"" ) );
+    }
+
+    @ParameterizedTest
+    @ValueSource(ints = { 1, 2, 3, 4 })
+    void validKategoriIsAccepted(int kategori)
+    {
+        assertDoesNotThrow(() ->
+                new Utforare(
+                        UUID.randomUUID(),
+                        UUID.randomUUID(),
+                        1,
+                        "avserPerson",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        kategori
+                )
+        );
+    }
+
+    @ParameterizedTest
+    @ValueSource(ints = { 0, 5 })
+    void invalidKategoriThrowsException(int kategori)
+    {
+        assertThrows(
+                MimerException.class,
+                () -> new Utforare(
+                        UUID.randomUUID(),
+                        UUID.randomUUID(),
+                        1,
+                        "avserPerson",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        kategori
+                )
+        );
     }
 
     private static Stream<Arguments> provideUtforareTestData() {

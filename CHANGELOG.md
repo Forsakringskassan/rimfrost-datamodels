@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.3
+
+- Datum: 2026-10-13
+- Branch: `feature/DST-556-byt-punkt-till-kategori`
+
+**Ändringar**
+- Bytt namn på fältet `punkt` till `kategori` i legacy-modellen `Utforare`.
+- Lagt till hantering av historiska `Utforare` där fältet `kategori` saknas.
+
 ## 1.0.2
 
 - Datum: 2026-10-09
@@ -9,6 +18,7 @@
 - Lagt till Försäkringsförmåners Produkttyper, Ingångstyper och Sakfrågetyper.
 - Lagt till NA som organisationsenhet för FK.
 - Rensat ut v2 modulernas readme's från gammal info.
+
 
 ## 1.0.1
 
