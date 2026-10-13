@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.2
+
+- Datum: 2026-10-09
+- Branch: `feature/DST-532-skapa-varden-for-produkttyp-ingangstyp-och-sakfragatyp-for-forsvarsformaner`
+
+**Ändringar**
+- Lagt till Försäkringsförmåners Produkttyper, Ingångstyper och Sakfrågetyper.
+- Lagt till NA som organisationsenhet för FK.
+- Rensat ut v2 modulernas readme's från gammal info.
+
 ## 1.0.1
 
 - Datum: 2026-10-01

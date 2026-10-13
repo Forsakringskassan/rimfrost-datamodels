@@ -13,7 +13,9 @@ import java.util.Arrays;
 public enum Organisationsenheter
 {
     // Försäkringskassan
-    FORSAKRINGSKASSAN ( "https://data.sfa.se/fk/fk-arende/organisationsenheter/forsakringskassan", 1, "Forsäkringskassan", "forsakringskassan", Organisationer.FORSAKRINGSKASSAN );
+    FORSAKRINGSKASSAN ( "https://data.sfa.se/fk/fk-arende/organisationsenheter/forsakringskassan", 1, "Forsäkringskassan", "forsakringskassan", Organisationer.FORSAKRINGSKASSAN ),
+    NATIONELL_TANDVARD_INTERNATIONELL_VARD_OCH_ARBETSMARKNADSSTOD("https://data.sfa.se/fk/fk-arende/organisationsenheter/na",
+            1, "Nationell tandvård, internationell vård och arbetsmarknadsstöd", "na", Organisationer.FORSAKRINGSKASSAN );
 
     Organisationsenheter( String id, int version, String namn, String kod, Organisationer tillhorOrganisation)
     {

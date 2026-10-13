@@ -31,6 +31,10 @@ public enum Produkttyper
             "underhallsstod", Organisationsenheter.FORSAKRINGSKASSAN ),
     NARSTAENDEPENNING( "https://data.sfa.se/fk/fk-arende/produkttyper/narstaendepenning", 1, "Närståendepenning",
             "narstaendepenning", Organisationsenheter.FORSAKRINGSKASSAN ),
+    DAGPENNING_TILL_TOTALFORSVARSPLIKTIGA( "https://data.sfa.se/fk/fk-arende/produkttyper/dagpenning-till-totalforsvarspliktiga",
+            1, "Dagpenning till totalförsvarspliktiga", "dagpenning-till-totalforsvarspliktiga", Organisationsenheter.NATIONELL_TANDVARD_INTERNATIONELL_VARD_OCH_ARBETSMARKNADSSTOD ),
+    FAMILJEBIDRAG_TILL_TOTALFORSVARSPLIKTIGA( "https://data.sfa.se/fk/fk-arende/produkttyper/familjebidrag-till-totalforsvarspliktiga",
+            1, "Familjebidrag till Totalförsvarspliktiga", "familjebidrag-till-totalforsvarspliktiga", Organisationsenheter.NATIONELL_TANDVARD_INTERNATIONELL_VARD_OCH_ARBETSMARKNADSSTOD ),
     GEMENSAM( "https://data.sfa.se/fk/fk-arende/produkttyper/gemensam", 1, "Gemensam produkt", "gemensam",
             Organisationsenheter.FORSAKRINGSKASSAN );
 
