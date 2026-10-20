@@ -122,7 +122,7 @@ class UtforareTest
     }
 
     @ParameterizedTest
-    @ValueSource(ints = { 1, 2, 3, 4 })
+    @ValueSource(ints = { 0, 1, 2, 3, 4 })
     void validKategoriIsAccepted(int kategori)
     {
         assertDoesNotThrow(() ->
@@ -142,7 +142,7 @@ class UtforareTest
     }
 
     @ParameterizedTest
-    @ValueSource(ints = { 0, 5 })
+    @ValueSource(ints = { -1, 5 })
     void invalidKategoriThrowsException(int kategori)
     {
         assertThrows(

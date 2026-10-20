@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.4
+
+- Datum: 2026-10-19
+- Branch: `feature/DST-556-tillat-kategori-0`
+
+**Ändringar**
+- Tillåt `kategori = 0` för Utförare för att stödja äldre data där kategori saknas.
+- Uppdaterade tester så att `0–4` är giltiga värden och värden utanför intervallet ger fel.
+
 ## 1.0.3
 
 - Datum: 2026-10-13

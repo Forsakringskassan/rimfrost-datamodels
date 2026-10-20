@@ -46,9 +46,9 @@ public class Utforare extends ProduceratResultat {
         super( id, faststallsForKundbehov, version, avserPerson, period, typ, status );
         this.utforarkonto = Optional.ofNullable( utforarkonto ).orElse( Collections.emptyList() );
         this.betaltjanstkonto = Optional.ofNullable( betaltjanstkonto ).orElse( Collections.emptyList() );
-        if( kategori < 1 || kategori > 4 )
+        if( kategori < 0 || kategori > 4 )
         {
-            throw new MimerException( "Kategori in Utforare cannot be any other value than 1, 2, 3 or 4." );
+            throw new MimerException( "Kategori in Utforare cannot be any other value than 0, 1, 2, 3 or 4." );
         }
 
         this.kategori = kategori;
