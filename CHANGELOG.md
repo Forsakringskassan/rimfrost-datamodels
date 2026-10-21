@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.5
+
+- Datum: 2026-10-20
+- Branch: `feature/DST-634-nytt-objekt-för-kvalificering-för-SFB`
+- Branch: `feature/DST-635-uppdatera-objekt-för-kvalificering-för-SFB`
+
+**Ändringar**
+- Lagt till ett nytt ställningstagande, bytt namn på objekt och fält
+
 ## 1.0.4
 
 - Datum: 2026-10-19

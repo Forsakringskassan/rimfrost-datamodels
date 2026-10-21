@@ -15,7 +15,7 @@ import se.fk.mimer.fixtures.sakfragaihandlaggningen.SjukpenninggrundandeInkomstF
 import se.fk.mimer.fixtures.stallningstagandeihandlaggningen.StallningstagenBosattningOchEllerArbeteISverigeFixtures;
 import se.fk.mimer.fixtures.stallningstagandeihandlaggningen.StallningstagenInkomstFixtures;
 import se.fk.mimer.fixtures.stallningstagandeihandlaggningen.StallningstagenKostnadFixtures;
-import se.fk.mimer.fixtures.stallningstagandeihandlaggningen.StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormanerFixtures;
+import se.fk.mimer.fixtures.stallningstagandeihandlaggningen.StallningstagenKvalificeringForVissaBosattningsbaseradeFormanerFixtures;
 import se.fk.mimer.fixtures.utils.CompleteFixtureIDValues;
 import se.fk.mimer.fixtures.utils.TestValues;
 
@@ -96,7 +96,7 @@ public class YrkandeFixtures
                     StallningstagenKostnadFixtures.createStallningstagenKostnad(),
                     StallningstagenInkomstFixtures.createInkomst(),
                     StallningstagenBosattningOchEllerArbeteISverigeFixtures.createBosattningOchEllerArbeteISverige(),
-                    StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormanerFixtures
+                    StallningstagenKvalificeringForVissaBosattningsbaseradeFormanerFixtures
                             .createStallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner()
                     )
             );

@@ -15,7 +15,8 @@ import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.s
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenBosattningOchEllerArbeteISverige;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenInkomst;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenKostnad;
-import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner;
+import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagandeSynnerligaSkalForVissaBosattningsbaseradeFormaner;
+import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenKvalificeringForVissaBosattningsbaseradeFormaner;
 import se.fk.mimer.datamodel.yrkande.Yrkandestatus;
 
 import java.time.ZonedDateTime;
@@ -41,8 +42,11 @@ import java.util.UUID;
         @JsonSubTypes.Type( value = StallningstagenBosattningOchEllerArbeteISverige.class, name =
                 "stallningstagenBosattningOchEllerArbeteISverige" ),
         @JsonSubTypes.Type( value =
-                StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner.class,
-                name = "stallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner" )
+                StallningstagenKvalificeringForVissaBosattningsbaseradeFormaner.class,
+                name = "stallningstagenKvalificeringForVissaBosattningsbaseradeFormaner" ),
+        @JsonSubTypes.Type( value =
+                StallningstagandeSynnerligaSkalForVissaBosattningsbaseradeFormaner.class,
+                name = "stallningstagandeSynnerligaSkalForVissaBosattningsbaseradeFormaner" )
 } )
 public abstract class SakfragaStallningstagande
 {

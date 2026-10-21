@@ -1,6 +1,6 @@
 package se.fk.mimer.fixtures.stallningstagandeihandlaggningen;
 
-import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner;
+import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenKvalificeringForVissaBosattningsbaseradeFormaner;
 import se.fk.mimer.fixtures.PersonFixtures;
 import se.fk.mimer.fixtures.StallningstagandeFixtures;
 import se.fk.mimer.fixtures.regel.RegelFixtures;
@@ -10,23 +10,23 @@ import se.fk.mimer.fixtures.yrkande.YrkandeFixtures;
 
 import java.util.List;
 
-public class StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormanerFixtures
+public class StallningstagenKvalificeringForVissaBosattningsbaseradeFormanerFixtures
 {
-    public StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormanerFixtures()
+    public StallningstagenKvalificeringForVissaBosattningsbaseradeFormanerFixtures()
     {
     }
 
-    public static StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner
+    public static StallningstagenKvalificeringForVissaBosattningsbaseradeFormaner
             STALLNINGSTAGEN_KVALIFICERING_ELLER_UNDANTAGEN_KVALIFICERING_FOR_VISSA_BOSATTNINGSBASERADE_FORMANER;
 
-    public static StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner createStallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner()
+    public static StallningstagenKvalificeringForVissaBosattningsbaseradeFormaner createStallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner()
     {
         if( STALLNINGSTAGEN_KVALIFICERING_ELLER_UNDANTAGEN_KVALIFICERING_FOR_VISSA_BOSATTNINGSBASERADE_FORMANER == null )
         {
             STALLNINGSTAGEN_KVALIFICERING_ELLER_UNDANTAGEN_KVALIFICERING_FOR_VISSA_BOSATTNINGSBASERADE_FORMANER =
-                    StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner.builder()
-                            .uppfylltKravPaKvalificering( true )
-                            .undantagenKravPaKvalificering( false )
+                    StallningstagenKvalificeringForVissaBosattningsbaseradeFormaner.builder()
+                            .kvalificerad( true )
+                            .overgangsbestammelsenGaller( false )
                             .stallningstagande( StallningstagandeFixtures.createStallningstagande() )
                             .id( CompleteFixtureIDValues.KVALIFICERINGELLERUNDANTAGENKVALIFICERINGFORVISSABOTSATTNINGBASERADEFORMANER_ID )
                             .version( 1 )

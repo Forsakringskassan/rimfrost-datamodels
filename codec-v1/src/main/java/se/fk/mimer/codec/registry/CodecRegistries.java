@@ -101,7 +101,8 @@ import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.Stalln
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenBosattningOchEllerArbeteISverige;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenInkomst;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenKostnad;
-import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner;
+import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagenKvalificeringForVissaBosattningsbaseradeFormaner;
+import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagandeSynnerligaSkalForVissaBosattningsbaseradeFormaner;
 import se.fk.mimer.datamodel.referensdata.sakfraga.stallningstagande.StallningstagnaInkomsttyper;
 import se.fk.mimer.datamodel.referensdata.sakfraga.stallningstagande.StallningstagnaKostnadstyper;
 import se.fk.mimer.datamodel.tjanstgoringitotalforsvaret.TjanstgoringITotalforsvaret;
@@ -153,7 +154,8 @@ public final class CodecRegistries
                 StallningstagenKostnad.class,
                 StallningstagenInkomst.class,
                 StallningstagenBosattningOchEllerArbeteISverige.class,
-                StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner.class
+                StallningstagenKvalificeringForVissaBosattningsbaseradeFormaner.class,
+                StallningstagandeSynnerligaSkalForVissaBosattningsbaseradeFormaner.class
         );
 
         Map<Class<?>, String> classToVariant = classListToMap( classList );
@@ -240,7 +242,8 @@ public final class CodecRegistries
                 StallningstagenBosattningOchEllerArbeteISverige.class,
                 StallningstagenInkomst.class,
                 StallningstagenKostnad.class,
-                StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner.class,
+                StallningstagenKvalificeringForVissaBosattningsbaseradeFormaner.class,
+                StallningstagandeSynnerligaSkalForVissaBosattningsbaseradeFormaner.class,
                 StallningstagnaInkomsttyper.class,
                 StallningstagnaKostnadstyper.class,
                 SakfragaStallningstagande.class,

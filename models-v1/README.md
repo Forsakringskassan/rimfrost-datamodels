@@ -64,7 +64,8 @@ Modellerna är organiserade efter domänområden:
   - `StallningstagenInkomst` - Inkomstställningstagande
   - `StallningstagenKostnad` - Kostnadsställningstagande
   - `StallningstagenBosattningOchEllerArbeteISverige` - Bosättnings-/arbetsställningstagande
-  - `StallningstagenKvalificeringEllerUndantagenKvalificeringForVissaBosattningsbaseradeFormaner` - Kvalificeringsställningstagande
+  - `StallningstagenKvalificeringForVissaBosattningsbaseradeFormaner` - Kvalificeringsställningstagande
+  - `StallningstagandeSynnerligaSkalForVissaBosattningsbaseradeFormaner` - Synnerliga skäl-ställningstagande
 
 #### 7. **TjanstgoringITotalforsvaret (Tjänstgöring i totalförsvaret)**
 
