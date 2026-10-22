@@ -30,24 +30,12 @@ public class Beslutsrad
         this.version = version;
         this.avserSakfragaStallningstaganden = Objects.requireNonNull(avserSakfragaStallningstaganden, "avserSakfragaStallningstaganden can't be null");
         this.beslutstyp = beslutstyp;
-        this.beslutsutfallstyp = beslutsutfallstyp;
-        this.avslutstyp = avslutstyp;
+        this.beslutsutfallstyp = Objects.requireNonNull(beslutsutfallstyp, "beslutsutfallstyp can't be null");
+        this.avslutstyp = Objects.requireNonNull(avslutstyp, "avslutstyp can't be null");
     }
 
     public Optional<Beslutstyp> getBeslutstyp()
     {
         return Optional.ofNullable( beslutstyp );
-    }
-    public Optional<Beslutsutfallstyp> getBeslutsutfallstyp()
-    {
-        return Optional.ofNullable( beslutsutfallstyp );
-    }
-    public Optional<Avslutstyp> getAvslutstyp()
-    {
-        return Optional.ofNullable( avslutstyp );
-    }
-    public Collection<UUID> getAvserSakfragaStallningstaganden()
-    {
-        return List.copyOf( avserSakfragaStallningstaganden );
     }
 }

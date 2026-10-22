@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.6
+
+- Datum: 2026-10-22
+- Branch: `feature/DST-314-andra-obligatoriska-falt-i-beslutsrader`
+
+**Ändringar**
+- Tagit bort avserSakfragaStallningstaganden och gjort beslutsutfallstyp och avslutstyp till icke-optional
+
 ## 1.0.5
 
 - Datum: 2026-10-20
