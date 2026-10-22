@@ -16,8 +16,8 @@ dependencyResolutionManagement {
     }
     versionCatalogs {
         create( "libs" ) {
-            from( "se.fk.rdl:rdl-version-catalog:2.0.1" )
-            library( "mimer.utils", 'se.fk.rdl:rdl-utils:3.0.2' )
+            from( "se.fk.rdl:rdl-version-catalog:2.0.3" )
+            library( "mimer.utils", 'se.fk.rdl:rdl-utils:3.2.5' )
         }
     }
 }

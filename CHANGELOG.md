@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.7
+
+- Datum: 2026-10-22
+- Branch: `feature/update-models-to-new-utils-that-do-not-use-resteasy`
+
+**Ändringar**
+- Stegat dependency på rdl-utils för att byta ut http-problem från resteasy till quarkiverse
+
 ## 1.0.6
 
 - Datum: 2026-10-22
