@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.handlaggning;
+import se.fk.mimer.datamodel.DataModel;
 
 import lombok.Getter;
 import lombok.Setter;
@@ -15,7 +16,7 @@ import java.util.UUID;
 @Getter
 @Setter
 @SuperBuilder
-public class Handlaggning
+public class Handlaggning implements DataModel
 {
     private UUID id;
     private int version;

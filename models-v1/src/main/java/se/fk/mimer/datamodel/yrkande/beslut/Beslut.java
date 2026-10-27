@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.yrkande.beslut;
+import se.fk.mimer.datamodel.DataModel;
 
 import lombok.Builder;
 import lombok.Getter;
@@ -18,7 +19,7 @@ import java.util.UUID;
 @Getter
 @Setter
 @Builder
-public class Beslut
+public class Beslut implements DataModel
 {
     private UUID id;
     private int version;

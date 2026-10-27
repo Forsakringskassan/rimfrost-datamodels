@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.inkomst.ersattning;
+import se.fk.mimer.datamodel.DataModel;
 
 import lombok.Builder;
 import lombok.Getter;
@@ -14,7 +15,7 @@ import java.util.UUID;
 @Getter
 @Setter
 @Builder
-public class Ersattningsrad
+public class Ersattningsrad implements DataModel
 {
     private UUID id;
     private int version;

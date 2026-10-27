@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.tjanstgoringitotalforsvaret;
+import se.fk.mimer.datamodel.DataModel;
 
 import lombok.Builder;
 import lombok.Getter;
@@ -20,7 +21,7 @@ import java.util.UUID;
 @Getter
 @Setter
 @Builder
-public class TjanstgoringITotalforsvaret
+public class TjanstgoringITotalforsvaret implements DataModel
 {
     private UUID id;
     private int version;

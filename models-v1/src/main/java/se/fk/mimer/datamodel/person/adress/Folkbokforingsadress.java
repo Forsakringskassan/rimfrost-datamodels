@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.person.adress;
+import se.fk.mimer.datamodel.DataModel;
 
 import lombok.Getter;
 import lombok.Setter;

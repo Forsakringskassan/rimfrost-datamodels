@@ -1,10 +1,10 @@
 package se.fk.mimer.datamodel.sakfragastallningstagande;
 
 import com.fasterxml.jackson.annotation.JsonSubTypes;
-import com.fasterxml.jackson.annotation.JsonTypeInfo;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
+import se.fk.mimer.datamodel.DataModel;
 import se.fk.mimer.datamodel.person.Persontyp;
 import se.fk.mimer.datamodel.regel.Regel;
 import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.medanknytningtillformaner.Betalningsbelopp;
@@ -28,19 +28,16 @@ import java.util.UUID;
 @Setter
 @Getter
 @SuperBuilder
-@JsonTypeInfo(
-        use = JsonTypeInfo.Id.DEDUCTION
-)
 @JsonSubTypes( {
-        @JsonSubTypes.Type( value = Ersattning.class, name = "ersattning" ),
-        @JsonSubTypes.Type( value = RattenTillPeriod.class, name = "rattenTillPeriod" ),
-        @JsonSubTypes.Type( value = Bidragssparr.class, name = "bidragssparr" ),
-        @JsonSubTypes.Type( value = Betalningsbelopp.class, name = "betalningsbelopp" ),
-        @JsonSubTypes.Type( value = SjukpenninggrundandeInkomst.class, name = "sjukpenninggrundandeInkomst" ),
-        @JsonSubTypes.Type( value = StallningstagenKostnad.class, name = "stallningstagandenKostnad" ),
-        @JsonSubTypes.Type( value = StallningstagenInkomst.class, name = "stallningstagenInkomst" ),
+        @JsonSubTypes.Type( value = Ersattning.class, name = "Ersattning" ),
+        @JsonSubTypes.Type( value = RattenTillPeriod.class, name = "RattenTillPeriod" ),
+        @JsonSubTypes.Type( value = Bidragssparr.class, name = "Bidragssparr" ),
+        @JsonSubTypes.Type( value = Betalningsbelopp.class, name = "Betalningsbelopp" ),
+        @JsonSubTypes.Type( value = SjukpenninggrundandeInkomst.class, name = "SjukpenninggrundandeInkomst" ),
+        @JsonSubTypes.Type( value = StallningstagenKostnad.class, name = "StallningstagenKostnad" ),
+        @JsonSubTypes.Type( value = StallningstagenInkomst.class, name = "StallningstagenInkomst" ),
         @JsonSubTypes.Type( value = StallningstagenBosattningOchEllerArbeteISverige.class, name =
-                "stallningstagenBosattningOchEllerArbeteISverige" ),
+                "StallningstagenBosattningOchEllerArbeteISverige" ),
         @JsonSubTypes.Type( value =
                 StallningstagenKvalificeringForVissaBosattningsbaseradeFormaner.class,
                 name = "stallningstagenKvalificeringForVissaBosattningsbaseradeFormaner" ),
@@ -48,7 +45,7 @@ import java.util.UUID;
                 StallningstagandeSynnerligaSkalForVissaBosattningsbaseradeFormaner.class,
                 name = "stallningstagandeSynnerligaSkalForVissaBosattningsbaseradeFormaner" )
 } )
-public abstract class SakfragaStallningstagande
+public abstract class SakfragaStallningstagande implements DataModel
 {
     private UUID id;
     private int version;

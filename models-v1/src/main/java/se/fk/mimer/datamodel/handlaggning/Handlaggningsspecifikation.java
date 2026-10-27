@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.handlaggning;
+import se.fk.mimer.datamodel.DataModel;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;
@@ -15,7 +16,7 @@ import java.util.Optional;
 @Getter
 @Setter
 @Builder
-public class Handlaggningsspecifikation
+public class Handlaggningsspecifikation implements DataModel
 {
     private String id;
     private String bpmnUrl;

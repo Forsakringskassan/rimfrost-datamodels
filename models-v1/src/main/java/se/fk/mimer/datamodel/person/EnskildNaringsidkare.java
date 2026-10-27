@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.person;
+import se.fk.mimer.datamodel.DataModel;
 
 import lombok.Builder;
 import lombok.Getter;
@@ -11,7 +12,7 @@ import java.util.UUID;
 @Getter
 @Setter
 @Builder
-public class EnskildNaringsidkare
+public class EnskildNaringsidkare implements DataModel
 {
     private UUID id;
     @Builder.Default

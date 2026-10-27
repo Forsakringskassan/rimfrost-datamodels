@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.somgerrattentill.ersattning;
+import se.fk.mimer.datamodel.DataModel;
 
 import lombok.Builder;
 import lombok.Getter;
@@ -14,7 +15,7 @@ import java.util.Objects;
 @Getter
 @Setter
 @Builder
-public class Berakningsgrund
+public class Berakningsgrund implements DataModel
 {
     private UUID id;
     private int version;

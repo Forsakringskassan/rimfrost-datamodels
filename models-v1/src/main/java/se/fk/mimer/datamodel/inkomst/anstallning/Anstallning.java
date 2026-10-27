@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.inkomst.anstallning;
+import se.fk.mimer.datamodel.DataModel;
 
 import lombok.Getter;
 import lombok.Setter;
@@ -17,7 +18,7 @@ import java.util.UUID;
 @Getter
 @Setter
 @SuperBuilder
-public class Anstallning
+public class Anstallning implements DataModel
 {
     private UUID id;
     private int version;

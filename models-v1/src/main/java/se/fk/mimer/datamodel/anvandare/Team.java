@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.anvandare;
+import se.fk.mimer.datamodel.DataModel;
 
 import lombok.Builder;
 import lombok.Getter;
@@ -14,7 +15,7 @@ import java.util.UUID;
 @Getter
 @Setter
 @Builder
-public class Team
+public class Team implements DataModel
 {
     private UUID id;
     private int version;

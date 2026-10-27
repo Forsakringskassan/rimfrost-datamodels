@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.handlaggning.uppgift.processbeskrivning;
+import se.fk.mimer.datamodel.DataModel;
 
 import lombok.Builder;
 import lombok.Getter;
@@ -11,7 +12,7 @@ import java.util.Objects;
 @Getter
 @Setter
 @Builder
-public class Aktivitet
+public class Aktivitet implements DataModel
 {
     private String aktivitetID;
     private String namn;

@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.handlaggning.uppgift;
+import se.fk.mimer.datamodel.DataModel;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -15,7 +16,7 @@ import java.util.Objects;
 @Getter
 @Setter
 @SuperBuilder
-public abstract class Basuppgift
+public abstract class Basuppgift implements DataModel
 {
     private UUID id;
     private int version;

@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.produkt.ingang;
+import se.fk.mimer.datamodel.DataModel;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;
@@ -16,7 +17,7 @@ import java.util.UUID;
 @Getter
 @Setter
 @Builder
-public class Ingang
+public class Ingang implements DataModel
 {
     private UUID id;
     private int version;

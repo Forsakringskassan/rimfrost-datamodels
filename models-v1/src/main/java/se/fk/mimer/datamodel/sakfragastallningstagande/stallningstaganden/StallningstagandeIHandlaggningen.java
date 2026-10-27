@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden;
+import se.fk.mimer.datamodel.DataModel;
 
 import lombok.Getter;
 import lombok.Setter;

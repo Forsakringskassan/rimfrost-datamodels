@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.handlaggning.uppgift;
+import se.fk.mimer.datamodel.DataModel;
 
 import lombok.Builder;
 import lombok.Getter;
@@ -12,7 +13,7 @@ import java.util.Objects;
 @Getter
 @Setter
 @Builder
-public class Regelutfall
+public class Regelutfall implements DataModel
 {
     private Regelutfallstyp typ;
     private String varde;

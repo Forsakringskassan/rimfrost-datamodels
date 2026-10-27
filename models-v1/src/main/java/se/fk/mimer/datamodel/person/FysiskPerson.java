@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.person;
+import se.fk.mimer.datamodel.DataModel;
 
 import lombok.Builder;
 import lombok.Getter;
@@ -13,7 +14,7 @@ import java.util.Optional;
 @Getter
 @Setter
 @Builder
-public class FysiskPerson
+public class FysiskPerson implements DataModel
 {
     private String id;
     private String efternamn;

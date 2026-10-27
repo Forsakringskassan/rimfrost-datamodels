@@ -1,10 +1,10 @@
 package se.fk.mimer.datamodel.inkomst;
 
 import com.fasterxml.jackson.annotation.JsonSubTypes;
-import com.fasterxml.jackson.annotation.JsonTypeInfo;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
+import se.fk.mimer.datamodel.DataModel;
 import se.fk.mimer.datamodel.person.FysiskPerson;
 
 import java.util.Objects;
@@ -13,15 +13,12 @@ import java.util.UUID;
 @Getter
 @Setter
 @SuperBuilder
-@JsonTypeInfo(
-        use = JsonTypeInfo.Id.DEDUCTION
-)
 @JsonSubTypes( {
         @JsonSubTypes.Type( value = InkomstAvTjanst.class, name = "InkomstAvTjanst" ),
         @JsonSubTypes.Type( value = InkomstAvNaringsverksamhet.class, name = "InkomstAvNaringsverksamhet" ),
         @JsonSubTypes.Type( value = InkomstAvKapital.class, name = "InkomstAvKapital" )
 } )
-public abstract class Inkomst
+public abstract class Inkomst implements DataModel
 {
     private UUID id;
     private int version;

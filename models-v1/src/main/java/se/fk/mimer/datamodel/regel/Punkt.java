@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.regel;
+import se.fk.mimer.datamodel.DataModel;
 
 import lombok.Getter;
 import lombok.Setter;

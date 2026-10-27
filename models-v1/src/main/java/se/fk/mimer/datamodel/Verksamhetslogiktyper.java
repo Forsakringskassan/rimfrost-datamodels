@@ -13,7 +13,7 @@ import java.util.UUID;
 @Getter
 @Setter
 @Builder
-public class Verksamhetslogiktyper
+public class Verksamhetslogiktyper implements DataModel
 {
     private UUID id;
     private int version;

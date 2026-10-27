@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.yrkande.roller;
+import se.fk.mimer.datamodel.DataModel;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;
@@ -14,7 +15,7 @@ import java.util.UUID;
 @Getter
 @Setter
 @Builder
-public class Yrkanderoll
+public class Yrkanderoll implements DataModel
 {
     private UUID id;
     private int version;

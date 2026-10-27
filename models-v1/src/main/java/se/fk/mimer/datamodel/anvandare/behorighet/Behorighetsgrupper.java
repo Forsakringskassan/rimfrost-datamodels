@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.anvandare.behorighet;
+import se.fk.mimer.datamodel.DataModel;
 
 import lombok.Builder;
 import lombok.Getter;
@@ -12,7 +13,7 @@ import java.util.UUID;
 @Getter
 @Setter
 @Builder
-public class Behorighetsgrupper
+public class Behorighetsgrupper implements DataModel
 {
     private UUID id;
     private int version;

@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.handlaggning.uppgift;
+import se.fk.mimer.datamodel.DataModel;
 
 import lombok.Builder;
 import lombok.Getter;
@@ -11,7 +12,7 @@ import java.util.Objects;
 @Getter
 @Setter
 @Builder
-public class Uppgiftsdata
+public class Uppgiftsdata implements DataModel
 {
     private String informationsobjektsId;
     private int informationsobjektsVersion;

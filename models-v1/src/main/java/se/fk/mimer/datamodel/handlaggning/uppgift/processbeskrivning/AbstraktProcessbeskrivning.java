@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.handlaggning.uppgift.processbeskrivning;
+import se.fk.mimer.datamodel.DataModel;
 
 import lombok.Builder;
 import lombok.Getter;
@@ -15,7 +16,7 @@ import java.util.List;
 @Getter
 @Setter
 @Builder
-public class AbstraktProcessbeskrivning
+public class AbstraktProcessbeskrivning implements DataModel
 {
     private String id;
     private String bpmnUrl;

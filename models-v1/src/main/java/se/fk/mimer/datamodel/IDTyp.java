@@ -15,7 +15,7 @@ import java.util.Objects;
 @Getter
 @Setter
 @Builder
-public class IDTyp
+public class IDTyp implements DataModel
 {
     private UUID id;
     private int version;

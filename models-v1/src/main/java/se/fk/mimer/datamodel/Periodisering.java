@@ -12,7 +12,7 @@ import java.util.UUID;
 @Getter
 @Setter
 @Builder
-public class Periodisering
+public class Periodisering implements DataModel
 {
     private UUID id;
     private int version;
