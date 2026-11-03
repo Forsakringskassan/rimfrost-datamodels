@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.8
+
+- Datum: 2026-11-03
+- Branch: `feature/DST-649-fylla-i-organisationsenhet-for-produkttyper`
+
+**Ändringar**
+- Lagt till organisationsenheter
+
 ## 1.0.7
 
 - Datum: 2026-10-22
