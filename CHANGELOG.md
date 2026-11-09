@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.10
+
+- Datum: 2026-11-09
+- Branch: `feature/DST-767-uppdatera-referensdatat`
+
+**Ändringar**
+- Ta in ändringar från version 0.5.13 in till develop.
+
 ## 1.0.9
 
 - Datum: 2026-11-04
@@ -141,6 +149,14 @@
 
 **Bugfix**
 - tjanstgjoring -> tjanstgoring
+
+## 0.5.13
+
+- Datum: 2026-11-02
+- Branch: `feature/DST-767-uppdatera-referensdatat`
+
+**Ändringar**
+- Rättat till felskrivningar i referensdata för Bidragsspärrstyper. Endast ändrat i "namn"-fältet.
 
 ## 0.5.12
 
