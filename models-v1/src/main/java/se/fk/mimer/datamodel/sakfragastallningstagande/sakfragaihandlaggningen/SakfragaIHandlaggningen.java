@@ -1,10 +1,8 @@
 package se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen;
-import se.fk.mimer.datamodel.DataModel;
 
 import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
-import se.fk.mimer.datamodel.produkt.sakfraga.Sakfragetyp;
 import se.fk.mimer.datamodel.referensdata.forman.Sakfragetyper;
 import se.fk.mimer.datamodel.sakfragastallningstagande.SakfragaStallningstagande;
 

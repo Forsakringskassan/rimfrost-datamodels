@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.9
+
+- Datum: 2026-11-04
+- Branch: `feature/DST-718-objekten-ingang-och-sakfragetyp-ska-tas-bort-fran-modellerna`
+
+**Borttaget**
+- Spökklasser som legat kvar sedan vi gjorde om referensdatahanteringen borttagna med sina tester. Ingang, Sakfragetyp och Produkt är klasserna i fråga.
+
 ## 1.0.8
 
 - Datum: 2026-11-03

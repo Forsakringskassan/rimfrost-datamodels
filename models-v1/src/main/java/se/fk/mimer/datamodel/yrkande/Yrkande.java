@@ -5,13 +5,11 @@ import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
 import lombok.extern.jackson.Jacksonized;
-import se.fk.mimer.datamodel.produkt.ingang.Ingang;
 import se.fk.mimer.datamodel.handlaggning.Handlaggning;
 import se.fk.mimer.datamodel.person.Persontyp;
 import se.fk.mimer.datamodel.referensdata.forman.Ingangstyper;
 import se.fk.mimer.datamodel.referensdata.yrkande.YrkanderollTyper;
 import se.fk.mimer.datamodel.sakfragastallningstagande.SakfragaStallningstagande;
-import se.fk.mimer.datamodel.sakfragastallningstagande.sakfragaihandlaggningen.medanknytningtillformaner.bidragssparr.Bidragssparr;
 import se.fk.mimer.datamodel.yrkande.beslut.Beslut;
 import se.fk.mimer.datamodel.yrkande.roller.RollIYrkande;
 

@@ -51,9 +51,6 @@ import se.fk.mimer.datamodel.person.Individ;
 import se.fk.mimer.datamodel.person.Persontyp;
 import se.fk.mimer.datamodel.person.adress.Adress;
 import se.fk.mimer.datamodel.person.adress.Folkbokforingsadress;
-import se.fk.mimer.datamodel.produkt.Produkt;
-import se.fk.mimer.datamodel.produkt.ingang.Ingang;
-import se.fk.mimer.datamodel.produkt.sakfraga.Sakfragetyp;
 import se.fk.mimer.datamodel.referensdata.anvandare.ErbjudnaDatamangderEnum;
 import se.fk.mimer.datamodel.referensdata.anvandare.ErbjudnaDatamangdsgrupperEnum;
 import se.fk.mimer.datamodel.referensdata.forman.Ingangstyper;
@@ -182,10 +179,7 @@ public final class CodecRegistries
                 Behorighetsroll.class,
                 Behorighetsroller.class,
                 Yrkesroll.class,
-                Produkt.class,
                 Produkttyper.class,
-                Ingang.class,
-                Sakfragetyp.class,
                 Handlaggning.class,
                 HandlaggningsIDTyp.class,
                 Handlaggningsspecifikation.class,
