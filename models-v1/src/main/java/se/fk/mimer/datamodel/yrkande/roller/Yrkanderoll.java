@@ -23,8 +23,8 @@ public class Yrkanderoll implements DataModel
 
     public Yrkanderoll(UUID id, int version, YrkanderollTyper yrkanderollTyp)
     {
-        this.id = Objects.requireNonNull(id, "id cam't be null");
+        this.id = Objects.requireNonNull(id, "id can't be null");
         this.version = version;
-        this.yrkanderollTyp = Objects.requireNonNull(yrkanderollTyp, "yrkanderollTyp cam't be null");
+        this.yrkanderollTyp = Objects.requireNonNull(yrkanderollTyp, "yrkanderollTyp can't be null");
     }
 }

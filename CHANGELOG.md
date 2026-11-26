@@ -1,5 +1,14 @@
 # Changelog
 
+
+## 1.0.11
+
+- Datum: 2026-11-09
+- Branch: `feature/DST-844-stavfel-i-nullcheck`
+
+**Ändringar**
+- Stavfelsfix
+
 ## 1.0.10
 
 - Datum: 2026-11-09
