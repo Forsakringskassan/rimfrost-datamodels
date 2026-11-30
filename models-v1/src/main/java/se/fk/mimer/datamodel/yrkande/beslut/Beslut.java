@@ -1,6 +1,7 @@
 package se.fk.mimer.datamodel.yrkande.beslut;
-import se.fk.mimer.datamodel.DataModel;
 
+import lombok.NonNull;
+import se.fk.mimer.datamodel.DataModel;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
@@ -21,19 +22,26 @@ import java.util.UUID;
 @Builder
 public class Beslut implements DataModel
 {
+    @NonNull
     private UUID id;
     private int version;
     private ZonedDateTime beslutsDatum;
     private IDTyp beslutsfattare;
+    @NonNull
     private List<Beslutsrad> beslutsrader;
 
-    public Beslut(UUID id, int version, ZonedDateTime beslutsDatum, IDTyp beslutsfattare, List<Beslutsrad> beslutsrader)
+    public Beslut( @NonNull UUID id, int version, ZonedDateTime beslutsDatum, IDTyp beslutsfattare,
+                   @NonNull List<Beslutsrad> beslutsrader )
     {
-        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.id = Objects.requireNonNull( id, "id can't be null" );
+        if( version < 1 )
+        {
+            throw new IllegalArgumentException( "version can't be less than 1" );
+        }
         this.version = version;
-        this.beslutsDatum = Objects.requireNonNull(beslutsDatum, "beslutsDatum can't be null");
-        this.beslutsfattare = Objects.requireNonNull(beslutsfattare, "beslutsfattare can't be null");
-        this.beslutsrader = Objects.requireNonNull(beslutsrader, "beslutsrader can't be null");
+        this.beslutsDatum = beslutsDatum;
+        this.beslutsfattare = beslutsfattare;
+        this.beslutsrader = Objects.requireNonNull( beslutsrader, "beslutsrader can't be null" );
     }
 
     public Beslutsrad addBeslutsrad( UUID id, int version, Collection<UUID> avserSakfragastallningstaganden )
@@ -67,5 +75,15 @@ public class Beslut implements DataModel
     public Collection<Beslutsrad> getBeslutsrader()
     {
         return List.copyOf( beslutsrader );
+    }
+
+    public Optional<ZonedDateTime> getBeslutsDatum()
+    {
+        return Optional.ofNullable( beslutsDatum );
+    }
+
+    public Optional<IDTyp> getBeslutsfattare()
+    {
+        return Optional.ofNullable( beslutsfattare );
     }
 }

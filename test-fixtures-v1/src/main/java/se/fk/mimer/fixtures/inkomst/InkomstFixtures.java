@@ -134,7 +134,7 @@ public class InkomstFixtures
         if( INKOMST_AV_TJANST == null )
         {
             INKOMST_AV_TJANST = InkomstAvTjanst.builder()
-                    .avserAnstallningar( List.of( AnstallningFixtures.createAnstallning() ) )
+                    .avserAnstallningar( AnstallningFixtures.createAnstallning() )
                     .avserSpecificeradeErsattningsperioder( List.of( createSpecificeradErsattningsperiod() ) )
                     .id( CompleteFixtureIDValues.INKOMSTAVTJANST_ID )
                     .version( 1 )

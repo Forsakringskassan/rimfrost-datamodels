@@ -1,6 +1,7 @@
 package se.fk.mimer.datamodel.inkomst;
 
 import lombok.Getter;
+import lombok.NonNull;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
 import lombok.extern.jackson.Jacksonized;
@@ -14,14 +15,18 @@ import java.util.Objects;
 @Getter
 @Setter
 @SuperBuilder
-public class InkomstAvTjanst extends Inkomst
+public non-sealed class InkomstAvTjanst extends Inkomst
 {
-    private Collection<Anstallning> avserAnstallningar;
+    @NonNull
+    private Anstallning avserAnstallningar;
+    @NonNull
     private Collection<SpecificeradErsattningsperiod> avserSpecificeradeErsattningsperioder;
 
-    public InkomstAvTjanst(Collection<Anstallning> avserAnstallningar, Collection<SpecificeradErsattningsperiod> avserSpecificeradeErsattningsperioder)
+    public InkomstAvTjanst( @NonNull Anstallning avserAnstallningar,
+                            @NonNull Collection<SpecificeradErsattningsperiod> avserSpecificeradeErsattningsperioder )
     {
-        this.avserAnstallningar = Objects.requireNonNull(avserAnstallningar, "avserAnstallningar can't be null");
-        this.avserSpecificeradeErsattningsperioder = Objects.requireNonNull(avserSpecificeradeErsattningsperioder, "avserSpecificeradeErsattningsperioder can't be null");
+        this.avserAnstallningar = Objects.requireNonNull( avserAnstallningar, "avserAnstallningar can't be null" );
+        this.avserSpecificeradeErsattningsperioder = Objects.requireNonNull( avserSpecificeradeErsattningsperioder,
+                "avserSpecificeradeErsattningsperioder can't be null" );
     }
 }

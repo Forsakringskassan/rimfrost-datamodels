@@ -1,6 +1,7 @@
 package se.fk.mimer.datamodel.yrkande;
-import se.fk.mimer.datamodel.DataModel;
 
+import lombok.NonNull;
+import se.fk.mimer.datamodel.DataModel;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
@@ -26,25 +27,36 @@ import java.util.UUID;
 @SuperBuilder
 public class Yrkande implements DataModel
 {
+    @NonNull
     private UUID id;
     private int version;
+    @NonNull
     private Collection<Beslut> avserBeslut;
+    @NonNull
     private Collection<SakfragaStallningstagande> avserSakfragaStallningstagande;
+    @NonNull
     private List<RollIYrkande> rollerIYrkandet;
+    @NonNull
     private List<Handlaggning> hanterasIHandlaggningar;
     private Beslut avserBesvarAvBeslut;
+    @NonNull
     private Yrkandestatus yrkandeStatus;
+    @NonNull
     private Avsiktstyp avsikt;
+    @NonNull
     private ZonedDateTime yrkandeDatum;
+    @NonNull
     private Ingangstyper avserIngang;
+    @NonNull
     private ZonedDateTime from;
     private ZonedDateTime tom;
 
-    public Yrkande( UUID id, int version, Collection<Beslut> avserBeslut,
-                    Collection<SakfragaStallningstagande> avserSakfragaStallningstagande,
-                    List<RollIYrkande> rollerIYrkandet, List<Handlaggning> hanterasIHandlaggningar,
-                    Beslut avserBesvarAvBeslut, Yrkandestatus yrkandeStatus, Avsiktstyp avsikt,
-                    ZonedDateTime yrkandeDatum, Ingangstyper avserIngang, ZonedDateTime from, ZonedDateTime tom )
+    public Yrkande( @NonNull UUID id, int version, @NonNull Collection<Beslut> avserBeslut,
+                    @NonNull Collection<SakfragaStallningstagande> avserSakfragaStallningstagande,
+                    @NonNull List<RollIYrkande> rollerIYrkandet, @NonNull List<Handlaggning> hanterasIHandlaggningar,
+                    Beslut avserBesvarAvBeslut, @NonNull Yrkandestatus yrkandeStatus, @NonNull Avsiktstyp avsikt,
+                    @NonNull ZonedDateTime yrkandeDatum, @NonNull Ingangstyper avserIngang,
+                    @NonNull ZonedDateTime from, ZonedDateTime tom )
     {
         this.id = Objects.requireNonNull( id, "id can't be null" );
         this.version = version;
@@ -70,11 +82,6 @@ public class Yrkande implements DataModel
     public Optional<Beslut> getAvserBesvarAvBeslut()
     {
         return Optional.ofNullable( avserBesvarAvBeslut );
-    }
-
-    public Optional<Avsiktstyp> getAvsikt()
-    {
-        return Optional.ofNullable( avsikt );
     }
 
     public Optional<ZonedDateTime> getTom()

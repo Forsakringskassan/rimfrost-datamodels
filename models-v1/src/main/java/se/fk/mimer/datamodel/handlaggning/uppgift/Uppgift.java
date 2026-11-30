@@ -1,7 +1,7 @@
 package se.fk.mimer.datamodel.handlaggning.uppgift;
 
-import lombok.AllArgsConstructor;
 import lombok.Getter;
+import lombok.NonNull;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
 import lombok.extern.jackson.Jacksonized;
@@ -18,31 +18,30 @@ import java.util.UUID;
 @Getter
 @Setter
 @SuperBuilder
-public class Uppgift extends Basuppgift
+public non-sealed class Uppgift extends Basuppgift
 {
-    private UUID id;
-    private int version;
+    @NonNull
     private ZonedDateTime planeradTillTS;
     private ZonedDateTime utfordTS;
+    @NonNull
     private Uppgiftsstatustyp uppgiftsstatus;
+    @NonNull
     private FSSAInformationstyp fssaInfo;
+    @NonNull
     private Uppgiftsspecifikation avserUppgiftsspecifikation;
     private String aktivitetId;
+    @NonNull
     private List<Uppgiftsdata> underlag;
+    @NonNull
     private List<Uppgiftsdata> resultat;
     private Regelutfall utfall;
 
-    public Uppgift( UUID id, int version, ZonedDateTime planeradTillTS, ZonedDateTime utfordTS,
-                    Uppgiftsstatustyp uppgiftsstatus,
-                    FSSAInformationstyp fssaInfo, Uppgiftsspecifikation avserUppgiftsspecifikation,
-                    String aktivitetId, List<Uppgiftsdata> underlag, List<Uppgiftsdata> resultat, Regelutfall utfall )
+    public Uppgift( @NonNull ZonedDateTime planeradTillTS, ZonedDateTime utfordTS,
+                    @NonNull Uppgiftsstatustyp uppgiftsstatus,
+                    @NonNull FSSAInformationstyp fssaInfo, @NonNull Uppgiftsspecifikation avserUppgiftsspecifikation,
+                    String aktivitetId, @NonNull List<Uppgiftsdata> underlag, @NonNull List<Uppgiftsdata> resultat,
+                    Regelutfall utfall )
     {
-        this.id = Objects.requireNonNull( id, "id can't be null" );
-        this.version = version;
-        if(version < 1)
-        {
-            throw new IllegalArgumentException("version can't be less than 1");
-        }
         this.planeradTillTS = Objects.requireNonNull( planeradTillTS, "planeradTillTS can't be null" );
         this.utfordTS = utfordTS;
         this.uppgiftsstatus = Objects.requireNonNull( uppgiftsstatus, "uppgiftsstatus can't be null" );
@@ -50,8 +49,8 @@ public class Uppgift extends Basuppgift
         this.avserUppgiftsspecifikation = Objects.requireNonNull( avserUppgiftsspecifikation,
                 "avserUppgiftsspecifikation can't be null" );
         this.aktivitetId = aktivitetId;
-        this.underlag = underlag;
-        this.resultat = resultat;
+        this.underlag = Objects.requireNonNull( underlag, "underlag can't be null" );
+        this.resultat = Objects.requireNonNull( resultat, "resultat can't be null" );
         this.utfall = utfall;
     }
 

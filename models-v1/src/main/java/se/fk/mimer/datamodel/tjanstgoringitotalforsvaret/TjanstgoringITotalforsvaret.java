@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.tjanstgoringitotalforsvaret;
+import lombok.NonNull;
 import se.fk.mimer.datamodel.DataModel;
 
 import lombok.Builder;
@@ -23,46 +24,57 @@ import java.util.UUID;
 @Builder
 public class TjanstgoringITotalforsvaret implements DataModel
 {
+    @NonNull
     private UUID id;
     private int version;
+    @NonNull
     private Persontyp avserPerson;
     private TjanstgoringITotalforsvaret ersatterTjanstgoringITotalforsvaret;
+    @NonNull
     private TjanstgoringITotalforsvaretTjanstgoringstyp tjanstgoringstyp;
+    @NonNull
     private TjanstgoringITotalforsvaretPlikttyp plikttyp;
+    @NonNull
     private TjanstgoringITotalforsvaretOrdertyp ordertyp;
+    @NonNull
     private TjanstgoringITotalforsvaretLivscykelstatus livscykelstatus;
+    @NonNull
     private ZonedDateTime tjanstgoringFrom;
+    @NonNull
     private ZonedDateTime tjanstgoringTom;
+    @NonNull
     private Organisationsenhet avserOrganisationsenhet;
 
     public TjanstgoringITotalforsvaret(
-            UUID id,
+            @NonNull UUID id,
             int version,
-            Persontyp avserPerson,
+            @NonNull Persontyp avserPerson,
             TjanstgoringITotalforsvaret ersatterTjanstgoringITotalforsvaret,
-            TjanstgoringITotalforsvaretTjanstgoringstyp tjanstgoringstyp,
-            TjanstgoringITotalforsvaretPlikttyp plikttyp,
-            TjanstgoringITotalforsvaretOrdertyp ordertyp,
-            TjanstgoringITotalforsvaretLivscykelstatus livscykelstatus,
-            ZonedDateTime tjanstgoringFrom,
-            ZonedDateTime tjanstgoringTom,
-            Organisationsenhet avserOrganisationsenhet
+            @NonNull TjanstgoringITotalforsvaretTjanstgoringstyp tjanstgoringstyp,
+            @NonNull TjanstgoringITotalforsvaretPlikttyp plikttyp,
+            @NonNull TjanstgoringITotalforsvaretOrdertyp ordertyp,
+            @NonNull TjanstgoringITotalforsvaretLivscykelstatus livscykelstatus,
+            @NonNull ZonedDateTime tjanstgoringFrom,
+            @NonNull ZonedDateTime tjanstgoringTom,
+            @NonNull Organisationsenhet avserOrganisationsenhet
     )
     {
-        this.id = Objects.requireNonNull( id, "id can't be blank" );
+        this.id = Objects.requireNonNull( id, "id can't be null" );
+        if( version < 1 )
+        {
+            throw new IllegalArgumentException( "version can't be less than 1" );
+        }
         this.version = version;
         this.avserPerson = Objects.requireNonNull( avserPerson, "avserPerson can't be blank" );
         this.ersatterTjanstgoringITotalforsvaret = ersatterTjanstgoringITotalforsvaret;
-
         this.tjanstgoringstyp = Objects.requireNonNull( tjanstgoringstyp, "tjanstgoringstyp can't be null" );
         this.plikttyp = Objects.requireNonNull( plikttyp, "plikttyp can't be null" );
         this.ordertyp = Objects.requireNonNull( ordertyp, "ordertyp can't be null" );
         this.livscykelstatus = Objects.requireNonNull( livscykelstatus, "livscykelstatus can't be null" );
-
         this.tjanstgoringFrom = Objects.requireNonNull( tjanstgoringFrom, "tjanstgoringFrom can't be blank" );
         this.tjanstgoringTom = Objects.requireNonNull( tjanstgoringTom, "tjanstgoringTom can't be blank" );
         this.avserOrganisationsenhet = Objects.requireNonNull( avserOrganisationsenhet, "avserOrganisationsenhet " +
-                "can't be blank" );
+                "can't be null" );
     }
 
     public Optional<TjanstgoringITotalforsvaret> getTjanstgoringITotalforsvaret()

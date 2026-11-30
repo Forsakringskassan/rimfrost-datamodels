@@ -1,6 +1,7 @@
 package se.fk.mimer.datamodel.handlaggning.uppgift;
-import se.fk.mimer.datamodel.DataModel;
 
+import lombok.NonNull;
+import se.fk.mimer.datamodel.DataModel;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
@@ -15,12 +16,13 @@ import java.util.Objects;
 @Builder
 public class Regelutfall implements DataModel
 {
+    @NonNull
     private Regelutfallstyp typ;
     private String varde;
 
-    public Regelutfall(Regelutfallstyp typ, String varde)
+    public Regelutfall( @NonNull Regelutfallstyp typ, String varde )
     {
-        this.typ = Objects.requireNonNull(typ, "typ can't be null");
+        this.typ = Objects.requireNonNull( typ, "typ can't be null" );
         this.varde = varde;
     }
 }

@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.0
+
+- Datum: 2026-11-25
+- Branch: `feature/DST-460-nonnull-verifiering-i-datamodellerna`
+
+**Ändringar**
+- Flera 'tom'-fält är inte längre nullable, främst märkbart i SakfragaStallningstagande.tom().
+
+**Nytt**
+- NonNull verifiering under compile, dvs bygget failar nu om ett NonNull markerat fält är lämnat som null någonstans. Tyvärr finns inte biblioteken för att få feedback direkt vid kodning uppe på FKs Nexus.
 
 ## 1.0.11
 

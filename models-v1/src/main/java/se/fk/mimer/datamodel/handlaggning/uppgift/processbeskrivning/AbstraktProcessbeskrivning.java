@@ -1,6 +1,7 @@
 package se.fk.mimer.datamodel.handlaggning.uppgift.processbeskrivning;
-import se.fk.mimer.datamodel.DataModel;
 
+import lombok.NonNull;
+import se.fk.mimer.datamodel.DataModel;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
@@ -18,37 +19,51 @@ import java.util.List;
 @Builder
 public class AbstraktProcessbeskrivning implements DataModel
 {
+    @NonNull
     private String id;
+    @NonNull
     private String bpmnUrl;
+    @NonNull
     private String namn;
+    @NonNull
     private String beskrivning;
+    @NonNull
     private List<Handlaggningsspecifikation> avserHandlaggningsspecifikation;
+    @NonNull
     private List<Aktivitet> harAktiviteter;
 
-    public AbstraktProcessbeskrivning(String id, String bpmnUrl, String namn, String beskrivning, List<Handlaggningsspecifikation> avserHandlaggningsspecifikation, List<Aktivitet> harAktiviteter)
+    public AbstraktProcessbeskrivning( @NonNull String id, @NonNull String bpmnUrl, @NonNull String namn,
+                                       @NonNull String beskrivning,
+                                       @NonNull List<Handlaggningsspecifikation> avserHandlaggningsspecifikation,
+                                       @NonNull List<Aktivitet> harAktiviteter )
     {
-        this.id = Objects.requireNonNull(id, "id can't be null");
-        if(id.isBlank())
+        this.id = Objects.requireNonNull( id, "id can't be null" );
+        if( id.isBlank() )
         {
-            throw new IllegalArgumentException("id can't be blank");
+            throw new IllegalArgumentException( "id can't be blank" );
         }
-        this.bpmnUrl = Objects.requireNonNull(bpmnUrl, "bpmnUrl can't be null");
-        if(bpmnUrl.isBlank())
+        this.bpmnUrl = Objects.requireNonNull( bpmnUrl, "bpmnUrl can't be null" );
+        if( bpmnUrl.isBlank() )
         {
-            throw new IllegalArgumentException("bpmnUrl can't be blank");
+            throw new IllegalArgumentException( "bpmnUrl can't be blank" );
         }
-        this.namn = Objects.requireNonNull(namn, "namn can't be null");
-        if(namn.isBlank())
+        this.namn = Objects.requireNonNull( namn, "namn can't be null" );
+        if( namn.isBlank() )
         {
-            throw new IllegalArgumentException("namn can't be blank");
+            throw new IllegalArgumentException( "namn can't be blank" );
         }
-        this.beskrivning = Objects.requireNonNull(beskrivning, "beskrivning can't be null");
-        this.avserHandlaggningsspecifikation = Objects.requireNonNull( avserHandlaggningsspecifikation, "avserHandlaggningsspecifikation can't be null");
-        if(avserHandlaggningsspecifikation.isEmpty())
+        this.beskrivning = Objects.requireNonNull( beskrivning, "beskrivning can't be null" );
+        this.avserHandlaggningsspecifikation = Objects.requireNonNull( avserHandlaggningsspecifikation,
+                "avserHandlaggningsspecifikation can't be null" );
+        if( avserHandlaggningsspecifikation.isEmpty() )
         {
-            throw new IllegalArgumentException("avserHandlaggningsspecifikation can't be blank");
+            throw new IllegalArgumentException( "avserHandlaggningsspecifikation can't be empty" );
         }
-        this.harAktiviteter = harAktiviteter;
+        this.harAktiviteter = Objects.requireNonNull( harAktiviteter );
+        if( harAktiviteter.isEmpty() )
+        {
+            throw new IllegalArgumentException( "harAktiviteter can't be empty" );
+        }
     }
 
     public boolean addAktivitet( String aktivitetId, String namn, String beskrivning )

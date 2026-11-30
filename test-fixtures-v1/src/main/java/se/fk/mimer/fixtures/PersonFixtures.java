@@ -67,7 +67,9 @@ public class PersonFixtures
     {
         if( ENSKILD_NARINGSIDKARE == null )
         {
-            ENSKILD_NARINGSIDKARE = EnskildNaringsidkare.builder().build();
+            ENSKILD_NARINGSIDKARE = EnskildNaringsidkare.builder()
+                    .id( CompleteFixtureIDValues.ENSKILD_NARINGSIDKARE_ID )
+                    .build();
         }
         return ENSKILD_NARINGSIDKARE;
     }

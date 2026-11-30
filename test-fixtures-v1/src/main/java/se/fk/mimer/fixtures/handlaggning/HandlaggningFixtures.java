@@ -8,6 +8,8 @@ import se.fk.mimer.fixtures.AnvandareFixtures;
 import se.fk.mimer.fixtures.utils.CompleteFixtureIDValues;
 import se.fk.mimer.fixtures.utils.TestValues;
 
+import java.util.List;
+
 public class HandlaggningFixtures
 {
     private HandlaggningFixtures() {}
@@ -25,6 +27,7 @@ public class HandlaggningFixtures
                     .bpmnUrl( "http://example.com" )
                     .namn( "testSpec" )
                     .beskrivning( "Testbeskrivning för testande under tester." )
+                    .anvanderUppgiftsspecifikationer( List.of( UppgiftFixtures.createUppgiftsspecifikation() ) )
                     .build();
         }
         return HANDLAGGNINGSSPECIFIKATION;

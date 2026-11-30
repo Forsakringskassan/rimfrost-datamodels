@@ -1,6 +1,7 @@
 package se.fk.mimer.datamodel.person;
-import se.fk.mimer.datamodel.DataModel;
 
+import lombok.NonNull;
+import se.fk.mimer.datamodel.DataModel;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
@@ -15,10 +16,11 @@ import java.util.UUID;
 @Builder
 public class Individ implements DataModel
 {
+    @NonNull
     private UUID id;
 
-    public Individ(UUID id)
+    public Individ( @NonNull UUID id )
     {
-        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.id = Objects.requireNonNull( id, "id can't be null" );
     }
 }

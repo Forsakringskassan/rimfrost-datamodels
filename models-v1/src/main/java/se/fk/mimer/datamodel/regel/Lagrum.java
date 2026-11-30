@@ -2,6 +2,7 @@ package se.fk.mimer.datamodel.regel;
 
 import com.fasterxml.jackson.annotation.JsonSubTypes;
 import lombok.Getter;
+import lombok.NonNull;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
 import se.fk.mimer.datamodel.DataModel;
@@ -17,18 +18,13 @@ import java.util.UUID;
         @JsonSubTypes.Type( value = Punkt.class, name = "Punkt" ),
         @JsonSubTypes.Type( value = Stycke.class, name = "Stycke" )
 } )
-public abstract class Lagrum implements DataModel
+public sealed abstract class Lagrum implements DataModel permits ParagrafArtikel, Punkt, Stycke
 {
+    @NonNull
     private UUID id;
-    private String individId;
 
-    public Lagrum(UUID id, String individId)
+    public Lagrum( @NonNull UUID id )
     {
         this.id = Objects.requireNonNull( id, "id can't be null" );
-        this.individId = Objects.requireNonNull(individId, "individId can't be null");
-        if(individId.isBlank())
-        {
-            throw new IllegalArgumentException("individId can't be blank");
-        }
     }
 }

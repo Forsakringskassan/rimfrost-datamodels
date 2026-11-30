@@ -13,12 +13,12 @@ import java.util.Objects;
 @SuperBuilder
 public class StallningstagenBosattningOchEllerArbeteISverige extends StallningstagandeIHandlaggningen
 {
-    private Boolean bosatt;
-    private Boolean arbetar;
+    private boolean bosatt;
+    private boolean arbetar;
 
-    public StallningstagenBosattningOchEllerArbeteISverige(Boolean bosatt, Boolean arbetar)
+    public StallningstagenBosattningOchEllerArbeteISverige( boolean bosatt, boolean arbetar )
     {
-        this.bosatt = Objects.requireNonNull(bosatt,"bosatt can't be null");
-        this.arbetar = Objects.requireNonNull(arbetar,"arbetar can't be null");
+        this.bosatt = bosatt;
+        this.arbetar = arbetar;
     }
 }

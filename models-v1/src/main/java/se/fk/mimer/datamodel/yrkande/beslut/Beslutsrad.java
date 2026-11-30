@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.yrkande.beslut;
+import lombok.NonNull;
 import se.fk.mimer.datamodel.DataModel;
 
 import lombok.Builder;
@@ -18,25 +19,37 @@ import java.util.Objects;
 @Builder
 public class Beslutsrad implements DataModel
 {
+    @NonNull
     private UUID id;
     private int version;
+    @NonNull
     private List<UUID> avserSakfragaStallningstaganden;
+    @NonNull
     private Beslutstyp beslutstyp;
     private Beslutsutfallstyp beslutsutfallstyp;
     private Avslutstyp avslutstyp;
 
-    public Beslutsrad( UUID id, int version , List<UUID> avserSakfragaStallningstaganden, Beslutstyp beslutstyp, Beslutsutfallstyp beslutsutfallstyp, Avslutstyp avslutstyp)
+    public Beslutsrad( @NonNull UUID id, int version,@NonNull List<UUID> avserSakfragaStallningstaganden, @NonNull Beslutstyp beslutstyp, Beslutsutfallstyp beslutsutfallstyp, Avslutstyp avslutstyp)
     {
         this.id = Objects.requireNonNull(id, "id can't be null");
+        if( version < 1 )
+        {
+            throw new IllegalArgumentException( "version can't be less than 1" );
+        }
         this.version = version;
         this.avserSakfragaStallningstaganden = Objects.requireNonNull(avserSakfragaStallningstaganden, "avserSakfragaStallningstaganden can't be null");
-        this.beslutstyp = beslutstyp;
-        this.beslutsutfallstyp = Objects.requireNonNull(beslutsutfallstyp, "beslutsutfallstyp can't be null");
-        this.avslutstyp = Objects.requireNonNull(avslutstyp, "avslutstyp can't be null");
+        this.beslutstyp = Objects.requireNonNull( beslutstyp, "beslutstyp can't be null" );
+        this.beslutsutfallstyp = beslutsutfallstyp;
+        this.avslutstyp = avslutstyp;
     }
 
-    public Optional<Beslutstyp> getBeslutstyp()
+    public Optional<Beslutsutfallstyp> getBeslutsutfallstyp()
     {
-        return Optional.ofNullable( beslutstyp );
+        return Optional.ofNullable( beslutsutfallstyp );
+    }
+
+    public Optional<Avslutstyp> getAvslutstyp()
+    {
+        return Optional.ofNullable( avslutstyp );
     }
 }

@@ -1,6 +1,6 @@
 package se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden;
-import se.fk.mimer.datamodel.DataModel;
 
+import lombok.NonNull;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
@@ -13,13 +13,15 @@ import java.util.Objects;
 @SuperBuilder
 public abstract class StallningstagandeIHandlaggningen extends SakfragaStallningstagande
 {
+    @NonNull
     private Stallningstagande stallningstagande;
 
-    public StallningstagandeIHandlaggningen(Stallningstagande stallningstagande)
+    public StallningstagandeIHandlaggningen( @NonNull Stallningstagande stallningstagande )
     {
-        this.stallningstagande = Objects.requireNonNull(stallningstagande,"stallningstagande can't be null");
+        this.stallningstagande = Objects.requireNonNull( stallningstagande, "stallningstagande can't be null" );
     }
 
-    protected StallningstagandeIHandlaggningen() {
+    protected StallningstagandeIHandlaggningen()
+    {
     }
 }

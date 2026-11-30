@@ -13,12 +13,14 @@ import java.util.Objects;
 @SuperBuilder
 public class StallningstagenKvalificeringForVissaBosattningsbaseradeFormaner extends StallningstagandeIHandlaggningen
 {
-    private Boolean kvalificerad;
-    private Boolean overgangsbestammelsenGaller;
 
-    public StallningstagenKvalificeringForVissaBosattningsbaseradeFormaner(Boolean kvalificerad, Boolean overgangsbestammelsenGaller)
+    private boolean kvalificerad;
+    private boolean overgangsbestammelsenGaller;
+
+    public StallningstagenKvalificeringForVissaBosattningsbaseradeFormaner( boolean kvalificerad,
+                                                                            boolean overgangsbestammelsenGaller )
     {
-        this.kvalificerad = Objects.requireNonNull(kvalificerad, "kvalificerad can't be null");
-        this.overgangsbestammelsenGaller = Objects.requireNonNull(overgangsbestammelsenGaller, "overgangsbestammelsenGaller can't be null");
+        this.kvalificerad = kvalificerad;
+        this.overgangsbestammelsenGaller = overgangsbestammelsenGaller;
     }
 }

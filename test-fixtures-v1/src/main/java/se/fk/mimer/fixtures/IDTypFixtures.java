@@ -25,6 +25,7 @@ public class IDTypFixtures
                     .version( 1 )
                     .idTyp( IDTyper.KUNDID )
                     .varde( "1942011014444" )
+                    .avserOrganisation( Organisationer.FORSAKRINGSKASSAN )
                     .build();
         }
         return ID_TYP_KUNDID;
@@ -54,6 +55,7 @@ public class IDTypFixtures
                     .version( 1 )
                     .idTyp( IDTyper.PERSONNUMMER )
                     .varde( "19420101-4444" )
+                    .avserOrganisation( Organisationer.FORSAKRINGSKASSAN )
                     .build();
         }
         return ID_TYP_PERSONNUMMER;
@@ -68,6 +70,7 @@ public class IDTypFixtures
                     .version( 1 )
                     .idTyp( IDTyper.ORGANISATIONSNUMMER )
                     .varde( "123456-7890" )
+                    .avserOrganisation( Organisationer.FORSAKRINGSKASSAN )
                     .build();
         }
         return ID_TYP_ORGANISATIONSNUMMER;

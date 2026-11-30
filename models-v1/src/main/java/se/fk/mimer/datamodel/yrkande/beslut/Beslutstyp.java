@@ -1,6 +1,7 @@
 package se.fk.mimer.datamodel.yrkande.beslut;
-import se.fk.mimer.datamodel.DataModel;
 
+import lombok.NonNull;
+import se.fk.mimer.datamodel.DataModel;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
@@ -16,12 +17,14 @@ import java.util.UUID;
 @Builder
 public class Beslutstyp implements DataModel
 {
+    @NonNull
     private UUID id;
+    @NonNull
     private Versionsbeslutstyper versionsbesluttyp;
 
-    public Beslutstyp(UUID id, Versionsbeslutstyper versionsbesluttyp)
+    public Beslutstyp( @NonNull UUID id, @NonNull Versionsbeslutstyper versionsbesluttyp )
     {
-        this.id = Objects.requireNonNull(id, "id can't be null");
-        this.versionsbesluttyp = Objects.requireNonNull(versionsbesluttyp, "versionsbesluttyp can't be null");
+        this.id = Objects.requireNonNull( id, "id can't be null" );
+        this.versionsbesluttyp = Objects.requireNonNull( versionsbesluttyp, "versionsbesluttyp can't be null" );
     }
 }

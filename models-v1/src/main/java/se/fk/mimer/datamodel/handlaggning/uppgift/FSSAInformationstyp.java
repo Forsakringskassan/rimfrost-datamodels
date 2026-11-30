@@ -1,6 +1,7 @@
 package se.fk.mimer.datamodel.handlaggning.uppgift;
-import se.fk.mimer.datamodel.DataModel;
 
+import lombok.NonNull;
+import se.fk.mimer.datamodel.DataModel;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
@@ -16,18 +17,20 @@ import java.util.UUID;
 @Builder
 public class FSSAInformationstyp implements DataModel
 {
+    @NonNull
     private UUID id;
     private int version;
+    @NonNull
     private FSSAInformationstyper fssaInfo;
 
-    public FSSAInformationstyp(UUID id, int version, FSSAInformationstyper fssaInfo)
+    public FSSAInformationstyp( @NonNull UUID id, int version, @NonNull FSSAInformationstyper fssaInfo )
     {
-        this.id = Objects.requireNonNull(id, "id can't be null");
-        this.version = version;
-        if(version < 1)
+        this.id = Objects.requireNonNull( id, "id can't be null" );
+        if( version < 1 )
         {
-            throw new IllegalArgumentException("version can't be less than 1");
+            throw new IllegalArgumentException( "version can't be less than 1" );
         }
-        this.fssaInfo = Objects.requireNonNull(fssaInfo, "fssaInfo can't be null");
+        this.version = version;
+        this.fssaInfo = Objects.requireNonNull( fssaInfo, "fssaInfo can't be null" );
     }
 }

@@ -1,6 +1,7 @@
 package se.fk.mimer.datamodel.inkomst.anstallning;
-import se.fk.mimer.datamodel.DataModel;
 
+import lombok.NonNull;
+import se.fk.mimer.datamodel.DataModel;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
@@ -16,14 +17,20 @@ import java.util.UUID;
 @Builder
 public class AvtaladLoneformanstyp implements DataModel
 {
+    @NonNull
     private UUID id;
     private int version;
+    @NonNull
     private Loneformaner loneforman;
 
-    public AvtaladLoneformanstyp(UUID id, int version, Loneformaner loneforman)
+    public AvtaladLoneformanstyp( @NonNull UUID id, int version, @NonNull Loneformaner loneforman )
     {
-       this.id = Objects.requireNonNull(id, "id can't be null");
-       this.version = Objects.requireNonNull( version, "version can't be null" );
-       this.loneforman = Objects.requireNonNull(loneforman, "loneforman can't be null");
+        this.id = Objects.requireNonNull( id, "id can't be null" );
+        if( version < 1 )
+        {
+            throw new IllegalArgumentException( "version can't be less than 1" );
+        }
+        this.version = version;
+        this.loneforman = Objects.requireNonNull( loneforman, "loneforman can't be null" );
     }
 }

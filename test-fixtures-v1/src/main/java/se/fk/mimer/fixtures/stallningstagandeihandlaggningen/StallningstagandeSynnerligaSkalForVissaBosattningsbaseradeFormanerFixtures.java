@@ -1,6 +1,7 @@
 package se.fk.mimer.fixtures.stallningstagandeihandlaggningen;
 import se.fk.mimer.datamodel.sakfragastallningstagande.stallningstaganden.StallningstagandeSynnerligaSkalForVissaBosattningsbaseradeFormaner;
 import se.fk.mimer.fixtures.PersonFixtures;
+import se.fk.mimer.fixtures.StallningstagandeFixtures;
 import se.fk.mimer.fixtures.regel.RegelFixtures;
 import se.fk.mimer.fixtures.utils.CompleteFixtureIDValues;
 import se.fk.mimer.fixtures.utils.TestValues;
@@ -29,6 +30,7 @@ public class StallningstagandeSynnerligaSkalForVissaBosattningsbaseradeFormanerF
                             .version(1)
                             .from(TestValues.now().minusDays(9))
                             .tom(TestValues.now())
+                            .stallningstagande( StallningstagandeFixtures.createStallningstagande() )
                             .yrkandestatus(YrkandeFixtures.createYrkandestatus())
                             .avserPersontyper(List.of(PersonFixtures.createPersontyp()))
                             .faststallsForYrkande(CompleteFixtureIDValues.YRKANDE_ID)

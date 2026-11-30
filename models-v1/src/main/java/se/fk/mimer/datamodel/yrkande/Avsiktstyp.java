@@ -1,7 +1,7 @@
 package se.fk.mimer.datamodel.yrkande;
-import se.fk.mimer.datamodel.DataModel;
 
-import lombok.AllArgsConstructor;
+import lombok.NonNull;
+import se.fk.mimer.datamodel.DataModel;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
@@ -12,19 +12,25 @@ import java.util.Objects;
 import java.util.UUID;
 
 @Jacksonized
-@AllArgsConstructor
 @Getter
 @Setter
 @Builder
 public class Avsiktstyp implements DataModel
 {
+    @NonNull
     private UUID id;
     private int version;
+    @NonNull
     private Avsiktstyper avsiktstyp;
 
-    public Avsiktstyp( UUID id,  Avsiktstyper avsiktstyp)
+    public Avsiktstyp( @NonNull UUID id, int version, @NonNull Avsiktstyper avsiktstyp )
     {
-        this.id = Objects.requireNonNull(id, "id can't be null");
-        this.avsiktstyp = Objects.requireNonNull(avsiktstyp, "avsiktstyp can't be null");
+        this.id = Objects.requireNonNull( id, "id can't be null" );
+        if( version < 1 )
+        {
+            throw new IllegalArgumentException( "version can't be less than 1" );
+        }
+        this.version = version;
+        this.avsiktstyp = Objects.requireNonNull( avsiktstyp, "avsiktstyp can't be null" );
     }
 }

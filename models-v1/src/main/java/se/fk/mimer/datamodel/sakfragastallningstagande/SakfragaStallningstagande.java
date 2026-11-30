@@ -2,6 +2,7 @@ package se.fk.mimer.datamodel.sakfragastallningstagande;
 
 import com.fasterxml.jackson.annotation.JsonSubTypes;
 import lombok.Getter;
+import lombok.NonNull;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
 import se.fk.mimer.datamodel.DataModel;
@@ -22,12 +23,11 @@ import se.fk.mimer.datamodel.yrkande.Yrkandestatus;
 import java.time.ZonedDateTime;
 import java.util.Collection;
 import java.util.Objects;
-import java.util.Optional;
 import java.util.UUID;
 
 @Setter
 @Getter
-@SuperBuilder
+@SuperBuilder( toBuilder = true )
 @JsonSubTypes( {
         @JsonSubTypes.Type( value = Ersattning.class, name = "Ersattning" ),
         @JsonSubTypes.Type( value = RattenTillPeriod.class, name = "RattenTillPeriod" ),
@@ -47,34 +47,48 @@ import java.util.UUID;
 } )
 public abstract class SakfragaStallningstagande implements DataModel
 {
+    @NonNull
     private UUID id;
     private int version;
+    @NonNull
     private ZonedDateTime from;
+    @NonNull
     private ZonedDateTime tom;
+    @NonNull
     private Yrkandestatus yrkandestatus;
+    @NonNull
     private Collection<Persontyp> avserPersontyper;
+    @NonNull
     private UUID faststallsForYrkande;
+    @NonNull
     private Collection<Regel> godkandRegler;
+    @NonNull
     private Collection<Regel> avslagPaGrundAvRegler;
 
-    public SakfragaStallningstagande(UUID id, int version, ZonedDateTime from,ZonedDateTime tom, Yrkandestatus yrkandestatus,Collection<Persontyp> avserPersontyper, UUID faststallsForYrkande, Collection<Regel> godkandRegler, Collection<Regel> avslagPaGrundAvRegler)
+    public SakfragaStallningstagande( @NonNull UUID id, int version, @NonNull ZonedDateTime from,
+                                      @NonNull ZonedDateTime tom, @NonNull Yrkandestatus yrkandestatus,
+                                      @NonNull Collection<Persontyp> avserPersontyper,
+                                      @NonNull UUID faststallsForYrkande, @NonNull Collection<Regel> godkandRegler,
+                                      @NonNull Collection<Regel> avslagPaGrundAvRegler )
     {
-        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.id = Objects.requireNonNull( id, "id can't be null" );
+        if( version < 1 )
+        {
+            throw new IllegalArgumentException( "version can't be less than 1" );
+        }
         this.version = version;
-        this.from = Objects.requireNonNull(from, "from can't be null");
-        this.tom = tom;
-        this.yrkandestatus = Objects.requireNonNull(yrkandestatus, "yrkandestatus can't be null");
-        this.avserPersontyper = Objects.requireNonNull(avserPersontyper, "avserPersontyper can't be null");
-        this.faststallsForYrkande = Objects.requireNonNull(faststallsForYrkande, "faststallsForYrkande can't be null");
-        this.godkandRegler = Objects.requireNonNull(godkandRegler, "godkandRegler can't be null");
-        this.avslagPaGrundAvRegler = Objects.requireNonNull(avslagPaGrundAvRegler, "avslagPaGrundAvRegler can't be null");
+        this.from = Objects.requireNonNull( from, "from can't be null" );
+        this.tom = Objects.requireNonNull( tom, "tom can't be null" );
+        this.yrkandestatus = Objects.requireNonNull( yrkandestatus, "yrkandestatus can't be null" );
+        this.avserPersontyper = Objects.requireNonNull( avserPersontyper, "avserPersontyper can't be null" );
+        this.faststallsForYrkande = Objects.requireNonNull( faststallsForYrkande, "faststallsForYrkande can't be " +
+                "null" );
+        this.godkandRegler = Objects.requireNonNull( godkandRegler, "godkandRegler can't be null" );
+        this.avslagPaGrundAvRegler = Objects.requireNonNull( avslagPaGrundAvRegler, "avslagPaGrundAvRegler can't be " +
+                "null" );
     }
 
-    protected SakfragaStallningstagande() {
-    }
-
-    public Optional<ZonedDateTime> getTom()
+    protected SakfragaStallningstagande()
     {
-        return Optional.ofNullable( tom );
     }
 }

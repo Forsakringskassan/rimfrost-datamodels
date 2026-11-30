@@ -15,9 +15,9 @@ public class StallningstagandeSynnerligaSkalForVissaBosattningsbaseradeFormaner 
 {
     private boolean synnerligaSkalFinns;
 
-    public StallningstagandeSynnerligaSkalForVissaBosattningsbaseradeFormaner(Boolean synnerligaSkalFinns)
+    public StallningstagandeSynnerligaSkalForVissaBosattningsbaseradeFormaner( boolean synnerligaSkalFinns)
     {
-        this.synnerligaSkalFinns = Objects.requireNonNull(synnerligaSkalFinns, "synnerligaSkalFinns can't be null");
+        this.synnerligaSkalFinns = synnerligaSkalFinns;
     }
 }
 

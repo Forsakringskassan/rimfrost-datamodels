@@ -1,6 +1,7 @@
 package se.fk.mimer.datamodel.inkomst.ersattning;
-import se.fk.mimer.datamodel.DataModel;
 
+import lombok.NonNull;
+import se.fk.mimer.datamodel.DataModel;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
@@ -16,14 +17,20 @@ import java.util.UUID;
 @Builder
 public class Ersattningstyp implements DataModel
 {
+    @NonNull
     private UUID id;
     private int version;
+    @NonNull
     private Ersattningstyper ersattningstyp;
 
-    public Ersattningstyp(UUID id, int version, Ersattningstyper ersattningstyp)
+    public Ersattningstyp( @NonNull UUID id, int version, @NonNull Ersattningstyper ersattningstyp )
     {
-        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.id = Objects.requireNonNull( id, "id can't be null" );
+        if( version < 1 )
+        {
+            throw new IllegalArgumentException( "version can't be less than 1" );
+        }
         this.version = version;
-        this. ersattningstyp = Objects.requireNonNull(ersattningstyp,"ersattningstyp can't be null");
+        this.ersattningstyp = Objects.requireNonNull( ersattningstyp, "ersattningstyp can't be null" );
     }
 }

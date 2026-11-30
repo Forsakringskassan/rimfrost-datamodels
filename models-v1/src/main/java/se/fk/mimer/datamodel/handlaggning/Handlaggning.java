@@ -1,6 +1,7 @@
 package se.fk.mimer.datamodel.handlaggning;
-import se.fk.mimer.datamodel.DataModel;
 
+import lombok.NonNull;
+import se.fk.mimer.datamodel.DataModel;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
@@ -18,12 +19,17 @@ import java.util.UUID;
 @SuperBuilder
 public class Handlaggning implements DataModel
 {
+    @NonNull
     private UUID id;
     private int version;
+    @NonNull
     private Handlaggningsspecifikation avserHandlaggningsspecifikation;
     private Anvandare avserBesvarAvAnvandare;
+    @NonNull
     private HandlaggningsIDTyp handlaggningsIDTyp;
+    @NonNull
     private String handlaggningsIdVarde;
+    @NonNull
     private ZonedDateTime skapadTS;
     private ZonedDateTime avslutadTS;
 
@@ -32,31 +38,31 @@ public class Handlaggning implements DataModel
         return Optional.ofNullable( avserBesvarAvAnvandare );
     }
 
-    public Optional<String> getHandlaggningsIdVarde()
-    {
-        return Optional.ofNullable( handlaggningsIdVarde );
-    }
-
     public Optional<ZonedDateTime> getAvslutadTS()
     {
         return Optional.ofNullable( avslutadTS );
     }
 
-    public Handlaggning( UUID id, int version, Handlaggningsspecifikation avserHandlaggningsspecifikation, HandlaggningsIDTyp handlaggningsIDTyp, String handlaggningsIdVarde, ZonedDateTime skapadTS)
+    public Handlaggning( @NonNull UUID id, int version,
+                         @NonNull Handlaggningsspecifikation avserHandlaggningsspecifikation,
+                         @NonNull HandlaggningsIDTyp handlaggningsIDTyp, @NonNull String handlaggningsIdVarde,
+                         @NonNull ZonedDateTime skapadTS )
     {
-        this.id = Objects.requireNonNull(id, "id can't be null");
-        if(version < 1)
+        this.id = Objects.requireNonNull( id, "id can't be null" );
+        if( version < 1 )
         {
-            throw new IllegalArgumentException("version can't be less than 1");
+            throw new IllegalArgumentException( "version can't be less than 1" );
         }
         this.version = version;
-        this.avserHandlaggningsspecifikation = Objects.requireNonNull(avserHandlaggningsspecifikation, "avserHandlaggningsspecifikation can't be null");
-        this.handlaggningsIDTyp = Objects.requireNonNull( handlaggningsIDTyp, "handlaggningsIdTyp can't be null");
-        this.handlaggningsIdVarde = Objects.requireNonNull(handlaggningsIdVarde, "handlaggningsIdVarde can't be null");
-        if(handlaggningsIdVarde.isBlank())
+        this.avserHandlaggningsspecifikation = Objects.requireNonNull( avserHandlaggningsspecifikation,
+                "avserHandlaggningsspecifikation can't be null" );
+        this.handlaggningsIDTyp = Objects.requireNonNull( handlaggningsIDTyp, "handlaggningsIdTyp can't be null" );
+        this.handlaggningsIdVarde = Objects.requireNonNull( handlaggningsIdVarde, "handlaggningsIdVarde can't be " +
+                "null" );
+        if( handlaggningsIdVarde.isBlank() )
         {
-            throw new IllegalArgumentException("handlaggningsIdVarde can't be blank");
+            throw new IllegalArgumentException( "handlaggningsIdVarde can't be blank" );
         }
-        this.skapadTS = Objects.requireNonNull(skapadTS, "skapadTS can't be null");
+        this.skapadTS = Objects.requireNonNull( skapadTS, "skapadTS can't be null" );
     }
 }

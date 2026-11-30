@@ -1,6 +1,7 @@
 package se.fk.mimer.datamodel.anvandare;
-import se.fk.mimer.datamodel.DataModel;
 
+import lombok.NonNull;
+import se.fk.mimer.datamodel.DataModel;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
@@ -17,11 +18,15 @@ import java.util.UUID;
 @Builder
 public class Team implements DataModel
 {
+    @NonNull
     private UUID id;
     private int version;
     private String namn;
+    @NonNull
     private Teamtyp teamtyp;
+    @NonNull
     private Organisationsenhet tillhorOrganisationsenhet;
+    @NonNull
     private UUID kontaktAnvandare;
 
     public Optional<String> getNamn()
@@ -29,13 +34,19 @@ public class Team implements DataModel
         return Optional.ofNullable( namn );
     }
 
-    public Team(UUID id, int version, String namn, Teamtyp teamtyp, Organisationsenhet tillhorOrganisationsenhet, UUID kontaktAnvandare)
+    public Team( @NonNull UUID id, int version, String namn, @NonNull Teamtyp teamtyp,
+                 @NonNull Organisationsenhet tillhorOrganisationsenhet, @NonNull UUID kontaktAnvandare )
     {
-        this.id = Objects.requireNonNull(id, "id can't be null");
+        this.id = Objects.requireNonNull( id, "id can't be null" );
+        if( version < 1 )
+        {
+            throw new IllegalArgumentException( "version can't be less than 1" );
+        }
         this.version = version;
         this.namn = namn;
-        this.teamtyp = Objects.requireNonNull(teamtyp, "teamtyp can't be null");
-        this.tillhorOrganisationsenhet = Objects.requireNonNull(tillhorOrganisationsenhet, "tillhorOrganisationsenhet can't be null");
-        this.kontaktAnvandare = Objects.requireNonNull(kontaktAnvandare, "kontaktAnvandare can't be null");
+        this.teamtyp = Objects.requireNonNull( teamtyp, "teamtyp can't be null" );
+        this.tillhorOrganisationsenhet = Objects.requireNonNull( tillhorOrganisationsenhet,
+                "tillhorOrganisationsenhet can't be null" );
+        this.kontaktAnvandare = Objects.requireNonNull( kontaktAnvandare, "kontaktAnvandare can't be null" );
     }
 }

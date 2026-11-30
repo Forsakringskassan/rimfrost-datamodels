@@ -1,40 +1,46 @@
 package se.fk.mimer.datamodel.regel;
-import se.fk.mimer.datamodel.DataModel;
 
 import lombok.Getter;
+import lombok.NonNull;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
 import lombok.extern.jackson.Jacksonized;
 
 import java.util.Objects;
+import java.util.Optional;
 import java.util.UUID;
 
 @Jacksonized
 @Getter
 @Setter
 @SuperBuilder
-public class Punkt extends Lagrum
+public non-sealed class Punkt extends Lagrum
 {
-    public Punkt( UUID id, String individId, String punktSekvens, String punktBeskrivning, String referensTillAnnanForfattning )
+    public Punkt( @NonNull UUID id, @NonNull String punktSekvens,
+                  @NonNull String punktBeskrivning, String referensTillAnnanForfattning )
     {
-        super( id, individId );
-        this.punktSekvens = Objects.requireNonNull(punktSekvens, "punktSekvens can't be null");
-        if(punktSekvens.isBlank())
+        super( id );
+        this.punktSekvens = Objects.requireNonNull( punktSekvens, "punktSekvens can't be null" );
+        if( punktSekvens.isBlank() )
         {
-            throw new IllegalArgumentException("punktSekvens can't be blank");
+            throw new IllegalArgumentException( "punktSekvens can't be blank" );
         }
-        this.punktBeskrivning = Objects.requireNonNull(punktBeskrivning, "punktBeskrivning can't be null");
-        if(punktBeskrivning.isBlank())
+        this.punktBeskrivning = Objects.requireNonNull( punktBeskrivning, "punktBeskrivning can't be null" );
+        if( punktBeskrivning.isBlank() )
         {
-            throw new IllegalArgumentException("punktBeskrivning can't be blank");
+            throw new IllegalArgumentException( "punktBeskrivning can't be blank" );
         }
-        this.referensTillAnnanForfattning = Objects.requireNonNull(referensTillAnnanForfattning, "referensTillAnnanForfattning can't be null");
-        if(referensTillAnnanForfattning.isBlank())
-        {
-            throw new IllegalArgumentException("referensTillAnnanForfattning can't be blank");
-        }
+        this.referensTillAnnanForfattning = referensTillAnnanForfattning;
     }
+
+    @NonNull
     private String punktSekvens;
+    @NonNull
     private String punktBeskrivning;
     private String referensTillAnnanForfattning;
+
+    public Optional<String> getReferensTillAnnanForfattning()
+    {
+        return Optional.ofNullable( referensTillAnnanForfattning );
+    }
 }

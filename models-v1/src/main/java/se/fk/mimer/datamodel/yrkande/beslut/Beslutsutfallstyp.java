@@ -1,4 +1,5 @@
 package se.fk.mimer.datamodel.yrkande.beslut;
+import lombok.NonNull;
 import se.fk.mimer.datamodel.DataModel;
 
 import lombok.AllArgsConstructor;
@@ -12,19 +13,25 @@ import java.util.Objects;
 import java.util.UUID;
 
 @Jacksonized
-@AllArgsConstructor
 @Getter
 @Setter
 @Builder
 public class Beslutsutfallstyp implements DataModel
 {
+    @NonNull
     private UUID id;
     private int version;
+    @NonNull
     private Beslutsutfall beslutsutfall;
 
-    public Beslutsutfallstyp(UUID id, Beslutsutfall beslutsutfall)
+    public Beslutsutfallstyp(@NonNull UUID id, int version, @NonNull Beslutsutfall beslutsutfall)
     {
         this.id = Objects.requireNonNull(id, "id can't be null");
+        if( version < 1 )
+        {
+            throw new IllegalArgumentException( "version can't be less than 1" );
+        }
+        this.version = version;
         this.beslutsutfall = Objects.requireNonNull(beslutsutfall, "beslutsutfall can't be null");
     }
 }

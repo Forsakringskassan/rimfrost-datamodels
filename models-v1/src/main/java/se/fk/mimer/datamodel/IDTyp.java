@@ -2,6 +2,7 @@ package se.fk.mimer.datamodel;
 
 import lombok.Builder;
 import lombok.Getter;
+import lombok.NonNull;
 import lombok.Setter;
 import lombok.extern.jackson.Jacksonized;
 import se.fk.mimer.datamodel.referensdata.IDTyper;
@@ -17,26 +18,32 @@ import java.util.Objects;
 @Builder
 public class IDTyp implements DataModel
 {
+    @NonNull
     private UUID id;
     private int version;
+    @NonNull
     private IDTyper idTyp;
+    @NonNull
     private String varde;
+    @NonNull
     private Organisationer avserOrganisation;
 
-    public Optional<Organisationer> getAvserOrganisation()
+    public IDTyp( @NonNull UUID id, int version, @NonNull IDTyper idTyp, @NonNull String varde,
+                  @NonNull Organisationer avserOrganisation )
     {
-        return Optional.ofNullable( avserOrganisation );
-    }
-    public IDTyp(UUID id, int version, IDTyper idTyp,String varde, Organisationer avserOrganisation)
-    {
-        this.id = Objects.requireNonNull(id, "id can't be null");
-        this.version = version;
-        this.idTyp = Objects.requireNonNull(idTyp, "idTyp can't be null");
-        this.varde = Objects.requireNonNull(varde, "varde can't be null");
-        if (varde.isBlank()) {
-            throw new IllegalArgumentException("varde can't be blank");
+        this.id = Objects.requireNonNull( id, "id can't be null" );
+        if( version < 1 )
+        {
+            throw new IllegalArgumentException( "version can't be less than 1" );
         }
-        this.avserOrganisation = avserOrganisation;
+        this.version = version;
+        this.idTyp = Objects.requireNonNull( idTyp, "idTyp can't be null" );
+        this.varde = Objects.requireNonNull( varde, "varde can't be null" );
+        if( varde.isBlank() )
+        {
+            throw new IllegalArgumentException( "varde can't be blank" );
+        }
+        this.avserOrganisation = Objects.requireNonNull( avserOrganisation );
     }
 
 

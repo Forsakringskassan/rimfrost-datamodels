@@ -1,34 +1,39 @@
 package se.fk.mimer.datamodel.regel;
-import se.fk.mimer.datamodel.DataModel;
 
 import lombok.Getter;
+import lombok.NonNull;
 import lombok.Setter;
 import lombok.experimental.SuperBuilder;
 import lombok.extern.jackson.Jacksonized;
 
 import java.util.Objects;
+import java.util.Optional;
 import java.util.UUID;
 
 @Jacksonized
 @Getter
 @Setter
 @SuperBuilder
-public class Stycke extends Lagrum
+public non-sealed class Stycke extends Lagrum
 {
-    public Stycke( UUID id, String individId, String styckeBeskrivning, String referensTillAnnanForfattning )
+    public Stycke( @NonNull UUID id, String styckeBeskrivning,
+                   String referensTillAnnanForfattning )
     {
-        super( id, individId );
-        this.styckeBeskrivning = Objects.requireNonNull(styckeBeskrivning,"styckeBeskrivning can't be null");
-        if(styckeBeskrivning.isBlank())
+        super( id );
+        this.styckeBeskrivning = Objects.requireNonNull( styckeBeskrivning, "styckeBeskrivning can't be null" );
+        if( styckeBeskrivning.isBlank() )
         {
-            throw new IllegalArgumentException("styckeBeskrivning can't be null");
+            throw new IllegalArgumentException( "styckeBeskrivning can't be null" );
         }
-        this.referensTillAnnanForfattning = Objects.requireNonNull(referensTillAnnanForfattning, "referensTillAnnanForfattning can't be null");
-        if(referensTillAnnanForfattning.isBlank())
-        {
-            throw new IllegalArgumentException("referensTillAnnanForfattning can't be null");
-        }
+        this.referensTillAnnanForfattning = referensTillAnnanForfattning;
     }
+
+    @NonNull
     private String styckeBeskrivning;
     private String referensTillAnnanForfattning;
+
+    public Optional<String> getReferensTillAnnanForfattning()
+    {
+        return Optional.ofNullable( referensTillAnnanForfattning );
+    }
 }

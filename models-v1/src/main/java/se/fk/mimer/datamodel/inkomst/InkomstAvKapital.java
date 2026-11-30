@@ -11,7 +11,7 @@ import lombok.extern.jackson.Jacksonized;
 @Getter
 @Setter
 @SuperBuilder
-public class InkomstAvKapital extends Inkomst
+public non-sealed class InkomstAvKapital extends Inkomst
 {
     @Builder.Default
     private String inkomstAvKapitalValue = "NOT IMPLEMENTED YET";
