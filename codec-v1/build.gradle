@@ -12,12 +12,12 @@ dependencies {
     implementation(project(":models-v1"))
     testImplementation(project(":test-fixtures-v1"))
 
-    implementation libs.jackson.jdk8
-    implementation libs.hibernate.validator
-    runtimeOnly libs.glassfish.expressly
-    compileOnly libs.lombok
-    annotationProcessor( libs.lombok )
-    testImplementation libs.junit.jupiter
+    implementation "com.fasterxml.jackson.datatype:jackson-datatype-jdk8:${rootProject.ext.jacksonVersion}"
+    implementation "org.hibernate.validator:hibernate-validator:${rootProject.ext.hibernateValidatorVersion}"
+    runtimeOnly "org.glassfish.expressly:expressly:${rootProject.ext.expresslyVersion}"
+    compileOnly "org.projectlombok:lombok:${rootProject.ext.lombokVersion}"
+    annotationProcessor "org.projectlombok:lombok:${rootProject.ext.lombokVersion}"
+    testImplementation "org.junit.jupiter:junit-jupiter:${rootProject.ext.junitVersion}"
 }
 
 tasks.test {
