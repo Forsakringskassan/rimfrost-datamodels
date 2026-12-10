@@ -1,6 +1,12 @@
 pluginManagement {
     repositories {
-        maven { url = uri( downloadURL ) }
+        maven {
+            url = uri("https://maven.pkg.github.com/Forsakringskassan/repository")
+            credentials {
+                username = providers.gradleProperty("GITHUB_ACTOR")
+                password = providers.gradleProperty("GITHUB_TOKEN")
+            }
+        }
     }
     plugins {
         id 'version-catalog'
@@ -12,7 +18,13 @@ dependencyResolutionManagement {
     repositoriesMode = RepositoriesMode.FAIL_ON_PROJECT_REPOS
     repositories {
         mavenLocal()
-        maven { url = uri( downloadURL ) }
+        maven {
+            url = uri("https://maven.pkg.github.com/Forsakringskassan/repository")
+            credentials {
+                username = providers.gradleProperty("GITHUB_ACTOR")
+                password = providers.gradleProperty("GITHUB_TOKEN")
+            }
+        }
     }
     versionCatalogs {
         create( "libs" ) {
