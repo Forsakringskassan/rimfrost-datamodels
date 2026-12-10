@@ -7,9 +7,10 @@ pluginManagement {
                 password = providers.gradleProperty("GITHUB_TOKEN")
             }
         }
+        gradlePluginPortal()
     }
     plugins {
-        id 'version-catalog'
+        id 'org.kordamp.gradle.jandex' version '2.0.0'
     }
 }
 
@@ -18,17 +19,13 @@ dependencyResolutionManagement {
     repositoriesMode = RepositoriesMode.FAIL_ON_PROJECT_REPOS
     repositories {
         mavenLocal()
+        mavenCentral()
         maven {
             url = uri("https://maven.pkg.github.com/Forsakringskassan/repository")
             credentials {
                 username = providers.gradleProperty("GITHUB_ACTOR")
                 password = providers.gradleProperty("GITHUB_TOKEN")
             }
-        }
-    }
-    versionCatalogs {
-        create( "libs" ) {
-            from( "se.fk.rdl:rdl-version-catalog:2.0.3" )
         }
     }
 }

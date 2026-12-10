@@ -1,5 +1,5 @@
 plugins {
-    alias libs.plugins.jandex
+    id 'org.kordamp.gradle.jandex'
     id 'maven-publish'
 }
 
@@ -10,20 +10,17 @@ jar {
 }
 
 dependencies {
-    implementation libs.jackson.datatype
-    implementation libs.jackson.jdk8
-    implementation libs.java.uuid.generator
-    compileOnly libs.lombok
-    annotationProcessor( libs.lombok )
-    testCompileOnly libs.lombok
-    testAnnotationProcessor( libs.lombok )
-    testImplementation platform( libs.junit.bom )
-    testImplementation libs.junit.jupiter
-    testImplementation libs.hibernate.validator
-    testImplementation libs.glassfish.expressly
-    testImplementation platform( libs.mockito.bom )
-    testImplementation libs.mockito
-    testRuntimeOnly libs.junit.plattform
+    implementation "com.fasterxml.jackson.datatype:jackson-datatype-jsr310:${rootProject.ext.jacksonVersion}"
+    implementation "com.fasterxml.jackson.datatype:jackson-datatype-jdk8:${rootProject.ext.jacksonVersion}"
+    implementation "com.fasterxml.uuid:java-uuid-generator:${rootProject.ext.javaUuidGeneratorVersion}"
+    compileOnly "org.projectlombok:lombok:${rootProject.ext.lombokVersion}"
+    annotationProcessor "org.projectlombok:lombok:${rootProject.ext.lombokVersion}"
+    testCompileOnly "org.projectlombok:lombok:${rootProject.ext.lombokVersion}"
+    testAnnotationProcessor "org.projectlombok:lombok:${rootProject.ext.lombokVersion}"
+    testImplementation platform("org.junit:junit-bom:${rootProject.ext.junitVersion}")
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testImplementation "org.hibernate.validator:hibernate-validator:${rootProject.ext.hibernateValidatorVersion}"
+    testImplementation "org.glassfish.expressly:expressly:${rootProject.ext.expresslyVersion}"
 }
 
 publishing {
