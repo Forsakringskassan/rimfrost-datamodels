@@ -41,10 +41,10 @@ publishing {
 
     repositories {
         maven {
-            url = uploadURLReleases
+            url = uri("https://maven.pkg.github.com/Forsakringskassan/repository")
             credentials {
-                username = uploadUser
-                password = uploadPassword
+                username = providers.gradleProperty("GITHUB_ACTOR")
+                password = providers.gradleProperty("GITHUB_TOKEN")
             }
         }
     }
