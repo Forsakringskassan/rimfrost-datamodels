@@ -1,12 +1,4 @@
-ext {
-    jacksonVersion = '2.19.2'
-    javaUuidGeneratorVersion = '5.1.0'
-    junitVersion = '5.11.4'
-    junitPlatformVersion = '1.11.4'
-    lombokVersion = '1.18.38'
-    hibernateValidatorVersion = '9.0.1.Final'
-    expresslyVersion = '6.0.0'
-}
+apply from: "$rootDir/versions.gradle"
 
 subprojects {
     apply plugin: 'java-library'
