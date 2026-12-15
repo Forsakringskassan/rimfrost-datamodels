@@ -1,6 +1,8 @@
 plugins {
     id 'maven-publish'
 }
+apply from: "${rootProject.projectDir}/versions.gradle"
+
 
 jar {
     manifest {

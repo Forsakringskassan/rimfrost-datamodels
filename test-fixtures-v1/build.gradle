@@ -2,6 +2,8 @@ plugins {
     id 'org.kordamp.gradle.jandex'
     id 'maven-publish'
 }
+apply from: "${rootProject.projectDir}/versions.gradle"
+
 
 jar {
     manifest {
