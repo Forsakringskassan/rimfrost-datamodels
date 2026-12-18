@@ -564,7 +564,6 @@ Testdata lagras i:
 
 - **Huvud-README**: [mimer-datamodels README](../README.md)
 - **v1-modelldokumentation**: [models-v1 README](../models-v1/README.md)
-- **Legacy-dokumentation**: [models-legacy README](../models-legacy/README.md)
 - **Changelog**: [Repositoryns changelog](../CHANGELOG.md)
 - **Licens**: [Repositoryns licens](../LICENSE.md)
 

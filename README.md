@@ -18,17 +18,13 @@ Datamodellerna och codecen används både när data levereras till Mimer och nä
 
 ## 🔧 Repositorystruktur
 
-Repositoryt innehåller fyra typer av moduler:
+Repositoryt innehåller tre typer av moduler:
 
-### 1. **Legacy-modeller** (`models-legacy`)
-
-Innehåller äldre datamodeller från tidigare implementationer. Dessa modeller saknar formell schemafamilj-versionering och betraktas som legacy.
-
-### 2. **Versionerade modellfamiljer** (`models-v1`, `models-v2`, etc.)
+### 1. **Versionerade modellfamiljer** (`models-v1`, `models-v2`, etc.)
 
 Varje modul representerar en **schemafamilj**. Modeller inom samma schemafamilj delar samma semantiska kontrakt och version.
 
-### 3. **Versionerade codecs** (`codec-v1`, `codec-v2`, etc.)
+### 2. **Versionerade codecs** (`codec-v1`, `codec-v2`, etc.)
 
 Implementerar serialisering och deserialisering för respektive modellfamilj. Codec ansvarar för:
 
@@ -39,7 +35,7 @@ Implementerar serialisering och deserialisering för respektive modellfamilj. Co
 - encoding av payload
 - tolkning av transportwrappern (`Dataleverans`)
 
-### 4. **Versionerad testdata** (`test-fixtures-v1`)
+### 3. **Versionerad testdata** (`test-fixtures-v1`, `test-fixtures-v2`)
 
 Innehåller testfixtures och verktyg för att skapa testobjekt. Erbjuder:
 
@@ -196,7 +192,6 @@ Detta gör att historiska payloads alltid kan återprocessas även efter att nya
 ## 📚 Dokumentationslänkar
 
 - **[Models v1 Dokumentation](models-v1/README.md)** - Detaljerad dokumentation av v1-modeller, inklusive modellstruktur, beroenden, begränsningar och användningsexempel
-- **[Models-legacy Dokumentation](models-legacy/README.md)** - Dokumentation om legacy-modeller och migrationsguide till v1
 - **[Codec v1 Dokumentation](codec-v1/README.md)** - Dokumentation om serialisering, deserialisering, JSON-LD och hur man använder codec
 - **[Test-fixtures v1 Dokumentation](test-fixtures-v1/README.md)** - Dokumentation om testfixtures, hur man importerar och använder fixtures samt ExampleJsonLoader
 - **[Changelog](CHANGELOG.md)** - Release-historik och ändringar
