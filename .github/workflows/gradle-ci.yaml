@@ -16,7 +16,7 @@ jobs:
     if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     permissions:
-      contents: read
+      contents: write
       packages: write
     env:
       ORG_GRADLE_PROJECT_GITHUB_ACTOR: ${{ secrets.GH_PACKAGES_ACTOR }}
