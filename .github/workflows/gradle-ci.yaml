@@ -19,7 +19,7 @@ jobs:
       contents: read
       packages: write
     env:
-      ORG_GRADLE_PROJECT_GITHUB_ACTOR: ${{ secrets.GH_PACKAGES_USER }}
+      ORG_GRADLE_PROJECT_GITHUB_ACTOR: ${{ secrets.GH_PACKAGES_ACTOR }}
       ORG_GRADLE_PROJECT_GITHUB_TOKEN: ${{ secrets.GH_PACKAGES_TOKEN }}
     steps:
       - uses: actions/checkout@v7
