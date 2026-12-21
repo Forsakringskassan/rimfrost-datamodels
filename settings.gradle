@@ -1,6 +1,6 @@
 pluginManagement {
     plugins {
-        id 'version-catalog'
+        id 'org.kordamp.gradle.jandex' version '2.0.0'
     }
 }
 
@@ -9,6 +9,7 @@ dependencyResolutionManagement {
     repositoriesMode = RepositoriesMode.FAIL_ON_PROJECT_REPOS
     repositories {
         mavenLocal()
+        mavenCentral()
         maven {
             url = uri("https://maven.pkg.github.com/Forsakringskassan/repository")
             credentials {
@@ -17,12 +18,6 @@ dependencyResolutionManagement {
             }
         }
     }
-    versionCatalogs {
-        create( "libs" ) {
-            from( "se.fk.rdl:rdl-version-catalog:2.0.3" )
-            library( "mimer.utils", 'se.fk.rdl:rdl-utils:3.2.5' )
-        }
-    }
 }
 rootProject.name = 'mimer-datamodels'
-include 'models-legacy', 'models-v1', 'codec-v1', 'test-fixtures-v1', 'models-v2', 'codec-v2', 'test-fixtures-v2'
+include 'models-v1', 'codec-v1', 'test-fixtures-v1', 'models-v2', 'codec-v2', 'test-fixtures-v2'

@@ -1,9 +1,11 @@
+apply from: "$rootDir/versions.gradle"
+
 subprojects {
     apply plugin: 'java-library'
     apply plugin: 'jacoco'
 
     dependencies {
-        testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+        testRuntimeOnly "org.junit.platform:junit-platform-launcher:${rootProject.ext.junitPlatformVersion}"
     }
 
     java {
