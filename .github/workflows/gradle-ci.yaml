@@ -11,22 +11,25 @@ jobs:
       packages: read
     uses: Forsakringskassan/.github/.github/workflows/bundle-gradle-ci.yaml@6d3765c6a34d8e8681fd5c86ccc7b4babfbe5fb4 # temp branch
 
-  publish:
-    needs: call-workflow
-    if: github.event_name == 'workflow_dispatch'
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-      packages: write
-    env:
-      ORG_GRADLE_PROJECT_GITHUB_ACTOR: ${{ github.actor }}
-      ORG_GRADLE_PROJECT_GITHUB_TOKEN: ${{ github.token }}
-    steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-java@v6
-        with:
-          distribution: zulu
-          java-version: "21"
-          cache: gradle
-      - name: Publish Gradle artifacts
-        run: ./gradlew --no-daemon publish
+  release:
+    uses: Forsakringskassan/.github/.github/workflows/bundle-gradle-release.yaml@ef33a09b7325753aed06a06d2300f08cd0191532 # main#69
+
+  # publish:
+  #   needs: call-workflow
+  #   if: github.event_name == 'workflow_dispatch'
+  #   runs-on: ubuntu-latest
+  #   permissions:
+  #     contents: write
+  #     packages: write
+  #   env:
+  #     ORG_GRADLE_PROJECT_GITHUB_ACTOR: ${{ github.actor }}
+  #     ORG_GRADLE_PROJECT_GITHUB_TOKEN: ${{ github.token }}
+  #   steps:
+  #     - uses: actions/checkout@v7
+  #     - uses: actions/setup-java@v6
+  #       with:
+  #         distribution: zulu
+  #         java-version: "21"
+  #         cache: gradle
+  #     - name: Publish Gradle artifacts
+  #       run: ./gradlew --no-daemon publish
