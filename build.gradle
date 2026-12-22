@@ -1,6 +1,30 @@
-plugins {
-    id "se.fk.gradle.release" version "1.18.3"
+buildscript {
+    repositories {
+        exclusiveContent {
+            forRepository {
+                maven {
+                    url = uri("https://maven.pkg.github.com/Forsakringskassan/repository")
+                    credentials {
+                        username = project.findProperty("GITHUB_ACTOR") ?: System.getenv("ORG_GRADLE_PROJECT_GITHUB_ACTOR")
+                        password = project.findProperty("GITHUB_TOKEN") ?: System.getenv("ORG_GRADLE_PROJECT_GITHUB_TOKEN")
+                    }
+                }
+            }
+            filter {
+                includeGroup("se.fk.gradle")
+            }
+        }
+        gradlePluginPortal()
+        mavenCentral()
+        mavenLocal()
+    }
+
+    dependencies {
+        classpath "se.fk.gradle:gradle-conventions:1.18.3"
+    }
 }
+
+apply plugin: "se.fk.gradle.release"
 
 releaseExtension {
     releasePostTasks.set(["publish"])
