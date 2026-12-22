@@ -12,6 +12,7 @@ jobs:
     uses: Forsakringskassan/.github/.github/workflows/bundle-gradle-ci.yaml@6d3765c6a34d8e8681fd5c86ccc7b4babfbe5fb4 # temp branch
 
   release:
+    if: github.event_name == 'workflow_dispatch'
     uses: Forsakringskassan/.github/.github/workflows/bundle-gradle-release.yaml@ef33a09b7325753aed06a06d2300f08cd0191532 # main#69
 
   # publish:
